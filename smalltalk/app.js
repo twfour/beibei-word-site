@@ -29,7 +29,7 @@ updateProgress();
 
 resumeButton.addEventListener('click', () => {
   const lastPosition = Number(localStorage.getItem('smalltalk-scroll') || 0);
-  window.scrollTo({ top: lastPosition > 300 ? lastPosition : document.querySelector('#chapter-two').offsetTop, behavior: 'smooth' });
+  window.scrollTo({ top: lastPosition > 300 ? lastPosition : document.querySelector('#chapter-three').offsetTop, behavior: 'smooth' });
 });
 
 document.querySelectorAll('.phrase-card').forEach((card) => {
@@ -298,4 +298,160 @@ completeButton.addEventListener('click', () => {
   localStorage.setItem('smalltalk-chapter-2', 'complete');
   completeButton.classList.add('done');
   completeButton.innerHTML = '第二章已完成 <span>✓</span>';
+});
+
+// Phase 03: storytelling labs
+const storyFields = ['storyBase', 'storyWho', 'storyTurn', 'storyFeeling'].map((id) => document.querySelector(`#${id}`));
+function buildMiniStory() {
+  const [base, who, turn, feeling] = storyFields.map((field) => field.value.trim());
+  const parts = [base, who, turn, feeling].filter(Boolean);
+  const score = Math.round((parts.length / 4) * 100);
+  let story = base || '先写下一件最近发生的小事';
+  if (who) story = `${story.replace(/[。.!！]$/, '')}，${who}`;
+  if (turn) story += `。没想到${turn.replace(/^[，。,.]/, '')}`;
+  if (feeling) story += `。${feeling}`;
+  if (!/[。.!！]$/.test(story)) story += '。';
+  document.querySelector('#storyOutput').textContent = story;
+  document.querySelector('#storyMeter').style.width = `${score}%`;
+  const hints = ['先写下原始回答', '再加一个人物或地点', '现在需要一个变化或意外', '最后补上你的反应', '完成度 100% · 读一遍，删掉不影响画面的词'];
+  document.querySelector('#storyHint').textContent = score === 100 ? hints[4] : `完成度 ${score}% · ${hints[parts.length]}`;
+  storyFields.forEach((field) => localStorage.setItem(`smalltalk-${field.id}`, field.value));
+}
+storyFields.forEach((field) => {
+  const saved = localStorage.getItem(`smalltalk-${field.id}`);
+  if (saved !== null) field.value = saved;
+});
+document.querySelector('#buildStory').addEventListener('click', buildMiniStory);
+
+let chosenEmotion = '';
+document.querySelectorAll('[data-emotion]').forEach((button) => button.addEventListener('click', () => {
+  document.querySelectorAll('[data-emotion]').forEach((item) => item.classList.remove('selected'));
+  button.classList.add('selected');
+  chosenEmotion = button.dataset.emotion;
+}));
+document.querySelector('#check111').addEventListener('click', () => {
+  const action = document.querySelector('#oneAction').value.trim();
+  const sentence = document.querySelector('#oneSentence').value.trim();
+  const result = document.querySelector('#result111');
+  if (!action || !sentence || !chosenEmotion) {
+    result.textContent = `还缺少：${[!action && '一个动作', !sentence && '一句话', !chosenEmotion && '一种情绪'].filter(Boolean).join('、')}。`;
+    return;
+  }
+  const punctuation = (sentence.match(/[。！？.!?]/g) || []).length;
+  const tooLong = sentence.length > 70 || punctuation > 2;
+  result.textContent = tooLong
+    ? `核心情绪是“${chosenEmotion}”，但这句话仍装了太多内容。试着从“${action}”开始，删到 70 字以内。`
+    : `结构成立：动作清楚，目标情绪是“${chosenEmotion}”。现在停下来，让听众决定想追问哪个细节。`;
+});
+
+const spineSteps = [
+  ['从前', '故事开始前，生活原本是什么样？'],
+  ['每天', '当时重复发生的日常或处境是什么？'],
+  ['有一天', '哪件事打破了原来的状态？'],
+  ['因此 ①', '这件事直接导致了什么？'],
+  ['因此 ②', '情况如何进一步升级？'],
+  ['因此 ③', '最后一个阻碍或变化是什么？'],
+  ['终于', '事情怎样解决或到达高潮？'],
+  ['从此', '结束之后，新的状态是什么？']
+];
+let spineIndex = 0;
+let spineValues = JSON.parse(localStorage.getItem('smalltalk-story-spine') || '[]');
+if (!Array.isArray(spineValues)) spineValues = [];
+while (spineValues.length < spineSteps.length) spineValues.push('');
+const spineNav = document.querySelector('.spine-nav');
+
+function saveCurrentSpine() {
+  spineValues[spineIndex] = document.querySelector('#spineInput').value.trim();
+  localStorage.setItem('smalltalk-story-spine', JSON.stringify(spineValues));
+}
+function renderSpine() {
+  document.querySelector('#spineStepLabel').textContent = `${String(spineIndex + 1).padStart(2, '0')} / ${spineSteps[spineIndex][0]}`;
+  document.querySelector('#spinePrompt').textContent = spineSteps[spineIndex][1];
+  document.querySelector('#spineInput').value = spineValues[spineIndex];
+  document.querySelector('#spineCount').textContent = `${spineValues.filter(Boolean).length} / 8 已填写`;
+  document.querySelector('#spinePrev').disabled = spineIndex === 0;
+  document.querySelector('#spineNext').textContent = spineIndex === 7 ? '完成 ✓' : '下一步 →';
+  spineNav.replaceChildren(...spineSteps.map(([label], index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = String(index + 1).padStart(2, '0');
+    button.title = label;
+    if (index === spineIndex) button.classList.add('active');
+    button.addEventListener('click', () => { saveCurrentSpine(); spineIndex = index; renderSpine(); });
+    return button;
+  }));
+  const preview = document.querySelector('#spinePreview');
+  preview.replaceChildren(...spineSteps.map(([label], index) => {
+    const item = document.createElement('li');
+    item.classList.toggle('filled', Boolean(spineValues[index]));
+    item.textContent = spineValues[index] ? `${label}：${spineValues[index]}` : `${label}：—`;
+    return item;
+  }));
+}
+document.querySelector('#spineInput').addEventListener('input', (event) => {
+  const cursor = event.target.selectionStart;
+  spineValues[spineIndex] = event.target.value.trim();
+  localStorage.setItem('smalltalk-story-spine', JSON.stringify(spineValues));
+  renderSpine();
+  document.querySelector('#spineInput').focus();
+  document.querySelector('#spineInput').setSelectionRange(cursor, cursor);
+});
+document.querySelector('#spinePrev').addEventListener('click', () => { saveCurrentSpine(); spineIndex = Math.max(0, spineIndex - 1); renderSpine(); });
+document.querySelector('#spineNext').addEventListener('click', () => { saveCurrentSpine(); spineIndex = Math.min(7, spineIndex + 1); renderSpine(); });
+document.querySelector('#clearSpine').addEventListener('click', () => { spineValues = Array(8).fill(''); localStorage.removeItem('smalltalk-story-spine'); spineIndex = 0; renderSpine(); });
+renderSpine();
+
+const storyQuestions = {
+  weekend: ['“周末最出乎意料的事情是什么？当时发生了什么？”', '给出时间范围和一个明确方向，对方就不必从整整两天里猜该讲什么。'],
+  work: ['“你的工作里，哪一部分最容易让外行误会？有没有发生过特别好笑的事？”', '从职位名称转向真实经历，回答里自然会出现性格和情绪。'],
+  trip: ['“这趟旅行里有没有哪个瞬间和你出发前想象的完全不同？”', '转折是故事最天然的起点，也比“好不好玩”更容易唤起画面。'],
+  day: ['“今天到现在，哪一刻最想让你按下重来键？”', '带一点比喻和情绪方向，可以绕开“挺好的”这种自动回答。']
+};
+document.querySelectorAll('[data-question]').forEach((button) => button.addEventListener('click', () => {
+  document.querySelectorAll('[data-question]').forEach((item) => item.classList.remove('active'));
+  button.classList.add('active');
+  const [question, note] = storyQuestions[button.dataset.question];
+  document.querySelector('#storyQuestion').textContent = question;
+  document.querySelector('#storyQuestionNote').textContent = note;
+}));
+
+const clinicSentences = [
+  ['上周六早上九点，我起床以后先刷了牙，然后喝了一杯和平时一样的咖啡。', true],
+  ['天气有点阴，温度大约十八度，我犹豫了很久该穿哪件外套。', true],
+  ['十点半，我带着刚领养三天的小狗第一次去了宠物公园。', false],
+  ['我松开牵引绳不到五秒，它就冲进一场陌生人的婚礼，叼走了新娘的手捧花。', false],
+  ['我一边追一边道歉，最后全场却开始给它鼓掌。', false],
+  ['回家路上我又买了一杯咖啡，味道还不错。', true]
+];
+const clinicStory = document.querySelector('#clinicStory');
+function renderClinic() {
+  clinicStory.replaceChildren(...clinicSentences.map(([sentence, removable], index) => {
+    const span = document.createElement('span');
+    span.className = 'clinic-sentence';
+    span.textContent = `${sentence} `;
+    span.dataset.removable = String(removable);
+    span.dataset.index = String(index);
+    span.addEventListener('click', () => {
+      span.classList.toggle('removed');
+      const removed = clinicStory.querySelectorAll('.removed').length;
+      document.querySelector('#clinicRemoved').textContent = String(removed);
+      const wrong = [...clinicStory.querySelectorAll('.removed')].some((item) => item.dataset.removable === 'false');
+      document.querySelector('#clinicFeedback').textContent = wrong ? '你删掉了故事的动作或转折。背景可以压缩，但变化发生的瞬间需要保留。' : removed >= 3 ? '很好：现在故事从“小狗第一次去公园”迅速开始，动作、意外和情绪都还在。' : '继续找：哪些句子既没有推动动作，也没有增加情绪？';
+    });
+    return span;
+  }));
+  document.querySelector('#clinicRemoved').textContent = '0';
+}
+document.querySelector('#resetClinic').addEventListener('click', renderClinic);
+renderClinic();
+
+const completeThree = document.querySelector('#completeChapterThree');
+if (localStorage.getItem('smalltalk-chapter-3') === 'complete') {
+  completeThree.classList.add('done');
+  completeThree.innerHTML = '第三章已完成 <span>✓</span>';
+}
+completeThree.addEventListener('click', () => {
+  localStorage.setItem('smalltalk-chapter-3', 'complete');
+  completeThree.classList.add('done');
+  completeThree.innerHTML = '第三章已完成 <span>✓</span>';
 });
