@@ -29,7 +29,7 @@ updateProgress();
 
 resumeButton.addEventListener('click', () => {
   const lastPosition = Number(localStorage.getItem('smalltalk-scroll') || 0);
-  window.scrollTo({ top: lastPosition > 300 ? lastPosition : document.querySelector('#chapter-three').offsetTop, behavior: 'smooth' });
+  window.scrollTo({ top: lastPosition > 300 ? lastPosition : document.querySelector('#chapter-four').offsetTop, behavior: 'smooth' });
 });
 
 document.querySelectorAll('.phrase-card').forEach((card) => {
@@ -455,3 +455,81 @@ completeThree.addEventListener('click', () => {
   completeThree.classList.add('done');
   completeThree.innerHTML = '第三章已完成 <span>✓</span>';
 });
+
+// Phase 04: conversational flow labs
+const motionTopics = {
+  weather: { origin: '“今天雨真大。”', routes: {
+    deeper: ['向深处', '你喜欢雨天，是因为安静，还是因为不用出门？'], specific: ['更具体', '你刚才是在哪一段路被淋到的？'], personal: ['个人经验', '这让我想到有次旅行，连续一周都在下雨。'], related: ['相关话题', '这种天气最适合找一家安静的咖啡店。'], emotion: ['情绪', '大雨会让你烦躁，还是反而觉得放松？'] } },
+  coffee: { origin: '“我每天都要喝咖啡。”', routes: {
+    deeper: ['向深处', '你喜欢的是味道，还是喝咖啡那段暂停的时间？'], specific: ['更具体', '你最常点哪一种？'], personal: ['个人经验', '我第一次喝黑咖啡时，觉得像在喝药。'], related: ['相关话题', '说到咖啡，你会专门为了早餐去一家店吗？'], emotion: ['情绪', '第一口咖啡是不是你一天真正开始的时刻？'] } },
+  commute: { origin: '“我每天通勤一小时。”', routes: {
+    deeper: ['向深处', '这么长的通勤改变了你选择工作的标准吗？'], specific: ['更具体', '你通常坐地铁还是开车？'], personal: ['个人经验', '我以前也有一段很长的通勤，反而听完了很多书。'], related: ['相关话题', '如果可以远程工作，你更想住在城市还是郊区？'], emotion: ['情绪', '每天被拿走两个小时，会不会特别消耗？'] } },
+  movie: { origin: '“我昨晚看了一部电影。”', routes: {
+    deeper: ['向深处', '它有没有改变你对某件事的看法？'], specific: ['更具体', '哪一个镜头你到现在还记得？'], personal: ['个人经验', '我上次看完一部电影，坐在字幕后面很久都没动。'], related: ['相关话题', '你更喜欢电影院，还是在家慢慢看？'], emotion: ['情绪', '看完以后，你最强烈的感觉是什么？'] } }
+};
+const motionLabels = { deeper:'向深处', specific:'更具体', personal:'个人经验', related:'相关话题', emotion:'情绪' };
+let currentMotionTopic = 'weather';
+const motionRoutes = document.querySelector('#motionRoutes');
+function renderMotionLab() {
+  const topic = motionTopics[currentMotionTopic];
+  document.querySelector('#motionOrigin').textContent = topic.origin;
+  motionRoutes.replaceChildren(...Object.entries(topic.routes).map(([key, [label, line]]) => {
+    const button = document.createElement('button'); button.type = 'button'; button.dataset.route = key;
+    button.innerHTML = `<span>${label}</span><b>${line}</b>`;
+    button.addEventListener('click', () => {
+      motionRoutes.querySelectorAll('button').forEach((item) => item.classList.remove('selected')); button.classList.add('selected');
+      document.querySelector('#motionDirection').textContent = label;
+      document.querySelector('#motionLine').textContent = line;
+    }); return button;
+  }));
+  document.querySelector('#motionDirection').textContent = '选择一个方向';
+  document.querySelector('#motionLine').textContent = '不要把话题耗尽，再寻找出口；从第一句开始就留意它能往哪里走。';
+}
+document.querySelectorAll('[data-motion-topic]').forEach((button) => button.addEventListener('click', () => {
+  document.querySelectorAll('[data-motion-topic]').forEach((item) => item.classList.remove('selected')); button.classList.add('selected'); currentMotionTopic = button.dataset.motionTopic; renderMotionLab();
+}));
+document.querySelectorAll('[data-motion]').forEach((button) => button.addEventListener('click', () => {
+  document.querySelector(`[data-route="${button.dataset.motion}"]`)?.click();
+  document.querySelector('.motion-lab')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}));
+renderMotionLab();
+
+const associationWords = ['摩托车','猫','咖啡','火车','海边','雨伞','书店','夜晚','气球','电梯'];
+let associationWordIndex = 0;
+let associationTimerId = null;
+function setAssociationWord() { associationWordIndex = (associationWordIndex + 1) % associationWords.length; document.querySelector('#associationWord').textContent = associationWords[associationWordIndex]; document.querySelector('#associationInput').value = ''; document.querySelector('#associationResult').innerHTML = '<span>完成后，这里会把你的联想变成可用的回应入口。</span>'; }
+document.querySelector('#newAssociationWord').addEventListener('click', setAssociationWord);
+function finishAssociation() {
+  if (associationTimerId) clearInterval(associationTimerId); associationTimerId = null;
+  document.querySelector('#startAssociation').textContent = '再试一次';
+  const words = document.querySelector('#associationInput').value.split(/[，,、\n]+/).map((word) => word.trim()).filter(Boolean).slice(0, 8);
+  const result = document.querySelector('#associationResult');
+  if (!words.length) { result.innerHTML = '<p>先随便写一个联想。速度比“正确”重要。</p>'; return; }
+  const chips = document.createElement('div'); chips.className = 'association-chips';
+  words.forEach((word) => { const button = document.createElement('button'); button.type='button'; button.textContent=word; button.addEventListener('click',()=>{ result.querySelector('p')?.remove(); const p=document.createElement('p'); p.textContent=`可以这样接：“说到${word}，这让我想到……”`; result.append(p); }); chips.append(button); });
+  result.replaceChildren(chips); const p=document.createElement('p'); p.textContent=`你找到了 ${words.length} 条出口。任选一个，都比逼自己留在原话题上更容易。`; result.append(p);
+}
+document.querySelector('#startAssociation').addEventListener('click', () => {
+  if (associationTimerId) { finishAssociation(); return; }
+  let remaining=15; document.querySelector('#associationTime').textContent=String(remaining); document.querySelector('#associationInput').focus(); document.querySelector('#startAssociation').textContent='提前完成';
+  associationTimerId=setInterval(()=>{remaining-=1;document.querySelector('#associationTime').textContent=String(remaining);if(remaining<=0){finishAssociation();document.querySelector('#startAssociation').textContent='再试一次';}},1000);
+});
+
+const responseData = {
+  ski: { H:'我小时候第一次滑雪，整天都在摔跤。',P:'我觉得滑雪最迷人的其实是对速度的控制。',M:'滑雪是不是有点像在山上冲浪？',S:'你滑的是哪一种雪道？',B:'你和谁一起去的？',R:'说到雪山，你也喜欢其他冬季活动吗？',E:'听起来你到现在还很兴奋。',D:'你什么时候开始学滑雪的？',R2:'所以你上周专程去了山里滑雪？' },
+  job: { H:'我上次换工作时，最不习惯的是新的节奏。',P:'我觉得换工作常常是在选择生活方式。',M:'新工作有点像搬进一个还没拆完箱子的家。',S:'第一周最意外的事情是什么？',B:'是什么让你决定离开上一份工作？',R:'新环境会不会也改变你的通勤和作息？',E:'你说起来既期待又有一点紧张。',D:'新团队大概有多少人？',R2:'所以你终于决定开始一份全新的工作？' },
+  dog: { H:'我第一次养狗时，连续几晚都没睡好。',P:'我觉得宠物会重新安排一个人的生活优先级。',M:'领养像是突然多了一位不会说话的室友。',S:'它到家的第一晚做了什么？',B:'你为什么决定现在领养？',R:'养狗以后，你是不是会更常去户外？',E:'你提到它时整个人都变得很开心。',D:'它多大、是什么性格？',R2:'所以这只小狗现在正式成为你的家人了？' },
+  trip: { H:'我第一次独自旅行时，连登机口都找错了。',P:'一个人旅行最珍贵的是不用和别人协商。',M:'独自旅行像把日常生活按下重新启动。',S:'第一站准备去哪里？',B:'是什么让你想要一个人出发？',R:'你会提前计划，还是到了再决定？',E:'听起来你既期待自由，也有点不安。',D:'这次准备去多久？',R2:'所以你下个月要第一次独自出发？' }
+};
+const frameworkGroups = [{code:'HPM',name:'从自己出发',items:[['H','History / 经历'],['P','Philosophy / 观点'],['M','Metaphor / 联想']]},{code:'SBR',name:'从话题出发',items:[['S','Specific / 具体'],['B','Broad / 背景'],['R','Related / 相关']]},{code:'EDR',name:'从对方出发',items:[['E','Emotion / 情绪'],['D','Detail / 细节'],['R2','Restatement / 复述']]}];
+function renderFrameworks(){const wrap=document.querySelector('#acronymGroups');wrap.replaceChildren(...frameworkGroups.map(group=>{const section=document.createElement('section');section.className='acronym-group';section.innerHTML=`<header><b>${group.code}</b><small>${group.name}</small></header>`;group.items.forEach(([key,label])=>{const button=document.createElement('button');button.type='button';button.innerHTML=`<b>${key.replace('2','')}</b><span>${label}</span>`;button.addEventListener('click',()=>{wrap.querySelectorAll('button').forEach(item=>item.classList.remove('selected'));button.classList.add('selected');const prompt=document.querySelector('#responsePrompt').value;document.querySelector('#responseFramework').textContent=`${group.code} · ${label}`;document.querySelector('#responseExample').textContent=`“${responseData[prompt][key]}”`;document.querySelector('#responseWhy').textContent=group.code==='HPM'?'你贡献自己的经历或判断，让对话不变成单方面采访。':group.code==='SBR'?'你继续开发眼前的话题，让对方更容易展开。':'你回应对方的状态与原话，让“被听见”本身推动对话。';});section.append(button)});return section;}));}
+document.querySelector('#responsePrompt').addEventListener('change',()=>{document.querySelector('#responseFramework').textContent='选择一种回应框架';document.querySelector('#responseExample').textContent='九种方法不是九句标准答案，而是九个思考方向。';document.querySelector('#responseWhy').textContent='轮换使用，才能避免只谈自己或只盘问对方。';renderFrameworks();});renderFrameworks();
+
+document.querySelectorAll('[data-balance]').forEach((button)=>button.addEventListener('click',()=>{const value=button.dataset.balance,needle=document.querySelector('#balanceNeedle'),advice=document.querySelector('#balanceAdvice');needle.style.transform=`rotate(${value==='inward'?-42:value==='outward'?42:0}deg)`;advice.textContent=value==='inward'?'如果你总在提问，补一段自己的经历或观点。连接需要双方都被看见。':value==='outward'?'如果你一直在讲自己，试着复述对方的一句话，再问一个具体细节。':'保持轮换：贡献一点自己，再把注意力交还给对方。';}));
+
+const flowRounds=[{them:'“我最近开始学做面包。”',options:[['HPM','我第一次做面包时，烤出了一块砖。'],['SBR','你第一次做的是哪一种？'],['EDR','听起来你对这件事很投入。']]},{them:'“一开始只是想省钱，后来发现特别解压。”',options:[['HPM','做东西确实像给大脑按下暂停键。'],['SBR','你通常会在什么时候做？'],['EDR','所以你真正喜欢的是那个放松的过程。']]},{them:'“对，而且现在朋友都开始点单了。”',options:[['HPM','这已经从爱好变成小型创业了。'],['SBR','最受欢迎的是哪一种面包？'],['EDR','你说起朋友点单时特别有成就感。']]}];
+let flowIndex=0,flowPoints=0,lastFlow='';const flowLog=document.querySelector('#flowLog'),flowOptions=document.querySelector('#flowOptions');
+function renderFlow(){document.querySelector('#flowScore').textContent=String(flowPoints);if(flowIndex>=flowRounds.length){flowOptions.innerHTML='<div class="branch-result"><b>对话继续向前了。</b><p>最稳定的流动来自不同角度的轮换，而不是连续追问或连续讲自己。</p></div>';localStorage.setItem('smalltalk-chapter-4-practice','complete');return;}const round=flowRounds[flowIndex];const entry=document.createElement('div');entry.className='flow-entry';entry.innerHTML=`<small>对方</small>${round.them}`;flowLog.append(entry);flowOptions.replaceChildren(...round.options.map(([type,line])=>{const button=document.createElement('button');button.type='button';button.innerHTML=`<b>${type}</b> · “${line}”`;button.addEventListener('click',()=>{const mine=document.createElement('div');mine.className='flow-entry';mine.innerHTML=`<small>你 · ${type}</small>${line}`;flowLog.append(mine);flowPoints+=type===lastFlow?1:2;lastFlow=type;flowIndex+=1;renderFlow();});return button;}));}
+function resetFlow(){flowIndex=0;flowPoints=0;lastFlow='';flowLog.replaceChildren();renderFlow();}document.querySelector('#resetFlow').addEventListener('click',resetFlow);resetFlow();
+
+const completeFour=document.querySelector('#completeChapterFour');if(localStorage.getItem('smalltalk-chapter-4')==='complete'){completeFour.classList.add('done');completeFour.innerHTML='第四章已完成 <span>✓</span>';}completeFour.addEventListener('click',()=>{localStorage.setItem('smalltalk-chapter-4','complete');completeFour.classList.add('done');completeFour.innerHTML='第四章已完成 <span>✓</span>';});
