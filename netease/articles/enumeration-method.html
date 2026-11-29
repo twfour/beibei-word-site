@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="枚举法课堂精读：确定枚举对象、范围与筛选条件，理解复杂度和降维优化。">
+  <title>枚举法 · 课堂代码精读</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../enumeration.css">
+</head>
+<body class="enum-article">
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <header class="hero enum-hero" id="top">
+    <nav class="nav"><a class="brand" href="../">CODE / 编程周刊</a><div class="nav-links"><a href="#method">三步法</a><a href="#complexity">复杂度</a><a href="#cases">课堂代码</a><a href="#practice">在线编程</a></div></nav>
+    <div class="hero-grid"><div><p class="kicker">CODE WEEKLY · VOL. 004</p><h1>把所有可能<br><span>试一遍</span></h1></div><div class="hero-note"><p>枚举法 · 讲义与课堂代码合并精读</p><p>枚举也称穷举：逐一列出可能解，检验它是否满足条件。它直观、可靠，关键在于如何枚举得更少。</p></div></div>
+    <div class="stats"><span><b>03</b> 个解题步骤</span><span><b>07</b> 组课堂代码</span><span><b>05</b> 个通用模板</span></div>
+  </header>
+
+  <main>
+    <section class="section" id="method">
+      <div class="section-head"><span>01 / CORE METHOD</span><h2>枚举不是乱试，<br>而是有边界地查找</h2></div>
+      <div class="method-track"><article><b>01</b><span>OBJECT</span><h3>确定枚举对象</h3><p>找出问题中未知、且可以逐一尝试的量。</p></article><i>→</i><article><b>02</b><span>RANGE</span><h3>明确枚举范围</h3><p>下界、上界和闭区间都要来自题目约束。</p></article><i>→</i><article><b>03</b><span>FILTER</span><h3>筛选符合条件的答案</h3><p>对每个候选解做完整验证，采纳或抛弃。</p></article></div>
+      <div class="analogy"><div><small>5 把钥匙</small><strong>开宝箱</strong><p>一把一把试，最多试 5 次。</p></div><div><small>0000 — 9999</small><strong>开密码锁</strong><p>一万种状态有限，总能找到正确密码。</p></div><blockquote>“不重不漏，正确性高”是优点；“暴力低效”是代价。</blockquote></div>
+    </section>
+
+    <section class="section enum-complexity" id="complexity">
+      <div class="section-head"><span>02 / COMPLEXITY</span><h2>循环每多一层，<br>工作量就多一维</h2></div>
+      <div class="complexity-grid"><article><strong>O(1)</strong><h3>常数时间</h3><p>操作次数固定，不随数据规模变化。</p></article><article><strong>O(n)</strong><h3>线性时间</h3><p>一层循环，例如遍历长度为 n 的数组。</p></article><article><strong>O(n²)</strong><h3>平方时间</h3><p>两层枚举，操作次数约为 n²。</p></article><article class="space"><strong>SPACE</strong><h3>O(1) / O(n)</h3><p>固定几个变量是 O(1)；大小为 n 的数组是 O(n)。</p></article></div>
+      <div class="reduce"><div><span>BEFORE</span><b>i × j × k</b><em>O(n³)</em></div><strong>用 <code>k = 100 - i - j</code><br>直接推导第三个未知数</strong><div class="after"><span>AFTER</span><b>i × j</b><em>O(n²)</em></div></div>
+      <p class="rule">讲义结论：若等式有 n 个一次未知数，只需枚举其中 n−1 个，最后一个可以通过等式推导。</p>
+    </section>
+
+    <section class="section" id="cases">
+      <div class="section-head"><span>03 / CLASSROOM CODE</span><h2>七组代码，<br>七种枚举视角</h2></div>
+      <div class="case-list">
+        <article><b>T1</b><div><span>单个数字</span><h3>涂抹一个数字</h3><p>枚举 25450—25459，筛选能被 37 或 67 整除的数。</p></div><code>10 种可能</code></article>
+        <article><b>T2</b><div><span>两个未知数</span><h3>填数字</h3><p>枚举 i、j 的 9×9 种组合，按位权拆解多位数，再验证等式。</p></div><code>i != j</code></article>
+        <article><b>T3</b><div><span>顺序去重</span><h3>完美立方数</h3><p>用 b≤c≤d 缩小重复排列，用 flag 标记是否找到解。</p></div><code>3 层循环</code></article>
+        <article><b>T4</b><div><span>多约束筛选</span><h3>百钱买百鸡</h3><p>数量、金额和小鸡数是 3 的倍数，三个条件必须同时满足。</p></div><code>&amp;&amp;</code></article>
+        <article><b>T5</b><div><span>降维 + 计数</span><h3>参数化百鸡问题</h3><p>只枚举公鸡和母鸡，小鸡数由总数推导，cnt 统计方案。</p></div><code>k = m-i-j</code></article>
+        <article><b>T6</b><div><span>枚举 + 最值</span><h3>存放宝石</h3><p>用 3 颗和 5 颗的盒子装满 n 颗宝石，minn 保留最少盒子数。</p></div><code>min(best, now)</code></article>
+        <article><b>T7</b><div><span>枚举 + 递推</span><h3>车站</h3><p>枚举第 2 站的上车人数，递推后续站点，用已知的第 n−1 站人数验证。</p></div><code>guess + simulate</code></article>
+      </div>
+    </section>
+
+    <section class="section enum-templates">
+      <div class="section-head"><span>04 / FIVE TEMPLATES</span><h2>从具体代码，<br>抽出可复用骨架</h2></div>
+      <div class="template-grid"><article><b>01</b><h3>单层枚举</h3><p>一个未知数，循环内直接判断。</p></article><article><b>02</b><h3>多层枚举</h3><p>多个未知数，每层对应一个维度。</p></article><article><b>03</b><h3>枚举 + 最值</h3><p>用 best 和 min / max 持续更新。</p></article><article><b>04</b><h3>枚举 + 计数</h3><p>每找到一个合法解，cnt++。</p></article><article><b>05</b><h3>枚举 + 标记</h3><p>flag 记录是否找到过答案。</p></article></div>
+    </section>
+
+    <section class="portal" id="practice">
+      <div class="portal-head"><div><span>05 / C++ PLAYGROUND</span><h2>课堂代码</h2></div><p>以下 7 份源码均整理自《枚举法—课堂代码详解》。可修改代码与标准输入，再使用 GCC 13.2 / C++17 编译运行。</p></div>
+      <div class="portal-shell"><aside id="challenge-list" aria-label="选择课堂代码"></aside><div class="workspace"><div class="workbar"><div><i></i><i></i><i></i><span id="file-name">painted_digit.cpp</span><em>GCC 13.2 · C++17</em></div><div class="editor-actions"><button id="reset-code">恢复源码</button><button id="copy-code">复制代码</button></div></div><label class="sr-only" for="portal-code">C++ 源代码编辑器</label><textarea class="editor" id="portal-code" spellcheck="false" aria-label="C++ 源代码编辑器"></textarea></div><div class="terminal"><label for="stdin">标准输入 / STDIN</label><textarea id="stdin" spellcheck="false"></textarea><button class="run" id="run-code"><span>▶</span> 编译并运行</button><div class="output-head"><span>输出 / OUTPUT</span><span id="run-status">READY</span></div><pre id="output" aria-live="polite">等待运行…</pre><p class="hint"><span id="input-hint"></span><br>代码会发送到在线 GCC 沙箱，请勿输入隐私信息。</p></div></div>
+    </section>
+  </main>
+  <footer><a href="../">← 编程周刊</a><p>整理自《枚举法讲义》与《枚举法—课堂代码详解》 · 共 17 页</p><a href="#top">回到顶部 ↑</a></footer>
+  <script src="../enumeration.js"></script>
+</body>
+</html>
