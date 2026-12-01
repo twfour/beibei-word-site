@@ -468,6 +468,39 @@ function escapeHtml(text) {
   return text.replace(/[&<>"']/g, character => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;" })[character]);
 }
 
+function formatDocumentText(text) {
+  const blocks = [];
+  let paragraph = "";
+  const flushParagraph = () => {
+    if (!paragraph) return;
+    blocks.push(`<p class="document-paragraph">${escapeHtml(paragraph)}</p>`);
+    paragraph = "";
+  };
+
+  text.split("\n").map(line => line.trim()).filter(Boolean).forEach(line => {
+    if (/^[①②③④⑤⑥⑦⑧⑨⑩]|^以下是|^兹将|^附：/.test(line)) {
+      flushParagraph();
+      blocks.push(`<h3 class="document-subheading">${escapeHtml(line)}</h3>`);
+      return;
+    }
+    if (line === "维") {
+      flushParagraph();
+      blocks.push('<p class="document-lead">维</p>');
+      return;
+    }
+    if (/^(惠件处|注释|说明)[：，]/.test(line)) {
+      flushParagraph();
+      blocks.push(`<p class="document-meta">${escapeHtml(line)}</p>`);
+      return;
+    }
+
+    paragraph += line;
+    if (/[。！？；：”』）]$/.test(line)) flushParagraph();
+  });
+  flushParagraph();
+  return blocks.join("");
+}
+
 function appendChapterCover() {
   const tocHeading = document.createElement("div");
   tocHeading.className = "toc-section chapter-toc-section";
@@ -515,7 +548,7 @@ function renderDocumentSection({ heading, slug, subtitle, documents }) {
       <p class="page-kicker">${sectionName} ${number} / ${String(documents.length).padStart(2, "0")}</p>
       <article class="source-transcript">
         <div class="letter-heading"><span>${number}</span><div><small>DOCUMENT CATEGORY</small><h2>${documentItem.title}</h2></div></div>
-        <div class="source-lines">${escapeHtml(documentItem.text)}</div>
+        <div class="source-lines document-content">${formatDocumentText(documentItem.text)}</div>
       </article>`;
     lettersRoot.appendChild(page);
 
