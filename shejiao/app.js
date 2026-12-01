@@ -459,6 +459,10 @@ function renderLetterSection({ heading, slug, subtitle, english, items }) {
 
 renderLetterSection({ heading: "第三节 · 邀约", slug: "invitation", subtitle: "小酌赏月 · 避暑赏菊 · 饯别远游", english: "INVITATION LETTER", items: invitations });
 renderLetterSection({ heading: "第四节 · 思慕", slug: "longing", subtitle: "四时怀友 · 远近相思 · 师友眷念", english: "LETTER OF REMEMBRANCE", items: longings });
+renderLetterSection({ heading: "第五节 · 庆贺", slug: "celebration", subtitle: "诞育之喜 · 祝寿贺年 · 吉庆相颂", english: "CONGRATULATORY LETTER", items: celebrations });
+renderLetterSection({ heading: "第六节 · 吊唁", slug: "condolence", subtitle: "慎终追远 · 吊唁慰问 · 节哀珍摄", english: "CONDOLENCE LETTER", items: condolences });
+renderLetterSection({ heading: "第七节 · 馈赠", slug: "gift", subtitle: "端午中秋 · 岁末馈赠 · 薄物寄情", english: "GIFT LETTER", items: gifts });
+renderLetterSection({ heading: "第八节 · 感谢", slug: "thanks", subtitle: "受荐致谢 · 病中承问 · 感佩于怀", english: "LETTER OF THANKS", items: thanksLetters });
 
 const book = document.querySelector("#book");
 const pages = [...book.querySelectorAll(".page")];
