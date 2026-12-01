@@ -464,6 +464,73 @@ renderLetterSection({ heading: "第六节 · 吊唁", slug: "condolence", subtit
 renderLetterSection({ heading: "第七节 · 馈赠", slug: "gift", subtitle: "端午中秋 · 岁末馈赠 · 薄物寄情", english: "GIFT LETTER", items: gifts });
 renderLetterSection({ heading: "第八节 · 感谢", slug: "thanks", subtitle: "受荐致谢 · 病中承问 · 感佩于怀", english: "LETTER OF THANKS", items: thanksLetters });
 
+function escapeHtml(text) {
+  return text.replace(/[&<>"']/g, character => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;" })[character]);
+}
+
+function appendChapterCover() {
+  const tocHeading = document.createElement("div");
+  tocHeading.className = "toc-section chapter-toc-section";
+  tocHeading.textContent = "第五章 · 喜事文书";
+  tocItems.appendChild(tocHeading);
+
+  const cover = document.createElement("section");
+  cover.className = "page section-cover-page chapter-cover-page";
+  cover.id = "chapter-5-cover";
+  cover.innerHTML = `<div class="section-cover-copy"><div class="section-no">第五章</div><h2>喜事文书</h2><p>婚嫁礼仪 · 祝寿文章 · 原书分页校录</p></div>`;
+  lettersRoot.appendChild(cover);
+
+  const button = document.createElement("button");
+  button.className = "toc-link";
+  button.dataset.target = cover.id;
+  button.textContent = "第五章卷首";
+  tocItems.appendChild(button);
+}
+
+function renderSourceSection({ heading, slug, subtitle, pages }) {
+  const tocHeading = document.createElement("div");
+  tocHeading.className = "toc-section";
+  tocHeading.textContent = heading;
+  tocItems.appendChild(tocHeading);
+
+  const [sectionNumber, sectionName] = heading.split(" · ");
+  const cover = document.createElement("section");
+  cover.className = "page section-cover-page";
+  cover.id = `${slug}-cover`;
+  cover.innerHTML = `<div class="section-cover-copy"><div class="section-no">${sectionNumber}</div><h2>${sectionName}</h2><p>${subtitle}</p></div>`;
+  lettersRoot.appendChild(cover);
+
+  const coverButton = document.createElement("button");
+  coverButton.className = "toc-link";
+  coverButton.dataset.target = cover.id;
+  coverButton.textContent = `${sectionNumber}卷首`;
+  tocItems.appendChild(coverButton);
+
+  pages.forEach((sourcePage, index) => {
+    const number = String(index + 1).padStart(2, "0");
+    const page = document.createElement("section");
+    page.className = "page source-transcript-page";
+    page.id = `${slug}-page-${sourcePage.printed}-${index + 1}`;
+    page.innerHTML = `
+      <p class="page-kicker">${sectionName} · 原书第 ${sourcePage.printed} 页</p>
+      <article class="source-transcript">
+        <div class="letter-heading"><span>${number}</span><div><small>ORIGINAL PAGE TRANSCRIPT</small><h2>原书第 ${sourcePage.printed} 页</h2></div></div>
+        <div class="source-lines">${escapeHtml(sourcePage.text)}</div>
+      </article>`;
+    lettersRoot.appendChild(page);
+
+    const button = document.createElement("button");
+    button.className = "toc-link source-page-link";
+    button.dataset.target = page.id;
+    button.innerHTML = `<span>${number}</span>原书第${sourcePage.printed}页`;
+    tocItems.appendChild(button);
+  });
+}
+
+appendChapterCover();
+renderSourceSection({ heading: "第一节 · 婚嫁文书", slug: "marriage-documents", subtitle: "主婚证婚 · 颂词答谢 · 赞文祝文", pages: chapter5MarriagePages });
+renderSourceSection({ heading: "第二节 · 祝寿文书", slug: "birthday-documents", subtitle: "男女寿文 · 双寿寿文 · 征文与写作材料", pages: chapter5BirthdayPages });
+
 const book = document.querySelector("#book");
 const pages = [...book.querySelectorAll(".page")];
 const tocLinks = [...document.querySelectorAll(".toc-link")];
