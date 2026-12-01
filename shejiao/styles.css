@@ -70,7 +70,6 @@ button{font:inherit}
 .document-paragraph{margin:0 0 1.15em;text-indent:2em;text-align:justify;text-justify:inter-ideograph}
 .document-subheading{margin:2em 0 .9em;padding:10px 14px;border-left:4px solid var(--red);background:#f4ecde;color:var(--red-dark);font-size:19px;line-height:1.6}
 .document-subheading:first-child{margin-top:0}
-.document-lead{margin:1.5em 0;text-align:center;color:var(--red-dark);font-size:28px;font-weight:800;letter-spacing:.8em}
 .document-meta{margin:1.4em 0;padding:12px 16px;border:1px dashed var(--line);border-radius:10px;background:#fbf5e9;color:var(--muted);font-size:15px}
 .reference-material{display:grid;gap:34px}
 .reference-section{overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#fffdf8}

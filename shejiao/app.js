@@ -519,8 +519,7 @@ function formatDocumentText(text, title = "") {
       return;
     }
     if (line === "维") {
-      flushParagraph();
-      blocks.push('<p class="document-lead">维</p>');
+      paragraph += "维";
       return;
     }
     if (/^(惠件处|注释|说明)[：，]/.test(line)) {
