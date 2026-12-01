@@ -139,6 +139,156 @@ const letters = [
   }
 ];
 
+const greetings = [
+  {
+    title: "春别至夏通候信",
+    address: "某某仁兄阁下：",
+    paragraphs: [
+      "春初握别，梅柳争妍①。曾几何时，而夏葵又向日矣。此维履祉集吉，谭祺迎祥，以欣以颂。弟餐饭如恒，足纾锦注。上月因有要务，曾至××处一行。本拟绕道奉访，藉倾积悃。后以他事牵率②，未能如愿。把晤又不知在何日也。前承委办搜集多种云南植物标本，兹已照样办到，交邮寄上。即祈查收。并希示覆为荷。专此布陈。",
+      "敬颂时绥，诸维爱照不备。"
+    ],
+    sign: "弟×谨启　　月　日",
+    notes: [["争妍", "竞争美丽。"], ["牵率", "牵制之意。"]]
+  },
+  {
+    title: "夏别至秋通候信",
+    address: "某某仁兄先生大鉴：",
+    paragraphs: [
+      "忆别芳标，时方初夏。弹指①间而金风②瑟瑟③，黄叶萧萧④矣。辰维履祉胜常，谭祺集吉，定洽颂忱。弟故态依然，愧无可述。光阴虚掷，马齿徒增。以视足下之大才槃槃⑤，相去奚啻宵壤。昨晤长河君，述及大驾将临此间。如有定期，务祈早日示知，俾得迎迓⑥江干⑦。藉图畅叙也。专此奉候。临颖依依。",
+      "顺请台安，诸维爱照不宣。"
+    ],
+    sign: "弟××谨启　　月　日",
+    notes: [
+      ["弹指", "喻时间的快速。见《吕氏春秋》：“二十瞬为一弹指。”"],
+      ["金风", "秋风。见张协诗：“金风扇素节。”"],
+      ["瑟瑟", "风的声音。见梁简文帝诗：“耳闻风瑟瑟。”"],
+      ["萧萧", "风吹落叶声。见《史记》：“风萧萧兮易水寒。”"],
+      ["槃槃", "音盘，盛大的样子。"],
+      ["迓", "迎。"],
+      ["江干", "江畔。见苏辙赋：“吐离鸾于江干。”"]
+    ]
+  },
+  {
+    title: "秋别至冬通候信",
+    address: "某某吾兄台右：",
+    paragraphs: [
+      "忆昔白云红叶，相与叙谈于风亭月榭间，秋兴殊觉不浅也。光阴荏苒①，一转瞬而腊雪纷飞矣。近维佳祉绥和，潭祺畅茂，至以为颂。弟压线②年年，依然故我。回思昔年旧雨③，都能表见一时，能无愧然。所幸颓躯粗适，足以自慰。想故人闻之，当必为发一噱④也。昨阅报章，知阁下创下业迹，成效卓著⑤，大为社会所称颂。引领远望，健羡何如。尚希惠示近状，以慰拳拳⑥，不胜盼祷之至。专此布候。即请台安。"
+    ],
+    sign: "",
+    notes: [
+      ["荏苒", "时间渐渐过去。"],
+      ["压线", "概称缝纫的事情。见秦韬玉诗：“苦恨年年压金线，为他人作嫁衣裳。”意思是说年年依人宇下。"],
+      ["旧雨", "见杜甫诗小序：“寻常车马之客，旧雨来，今雨不来。”后人用来喻旧友。"],
+      ["噱", "哭。"],
+      ["卓著", "卓，高的意思；卓著，等于显赫。"],
+      ["拳拳", "恳切的意思。见《汉书》：“不胜拳拳。”"]
+    ]
+  },
+  {
+    title: "冬别至春通候信",
+    address: "某某仁兄足下：",
+    paragraphs: [
+      "忆别芝仪，雪飞六出①。转瞬间而江梅堤柳，漏泄春光矣。辰维顺时纳福，遇事成祥，定符鄙颂。弟闲关索处②，郁郁寡欢。春树暮云③，不尽江东④之感。清风明月，每同元度⑤之思。不知何时，重叙旧情，相与剪烛⑥西窗，而畅谈衷曲也。专肃奉候。",
+      "敬颂台绥。惟希垂爱，余不一一。"
+    ],
+    sign: "",
+    notes: [
+      ["六出", "指雪花的六角。见《韩诗外传》：“凡草木花多五出，雪花独六出。”"],
+      ["索处", "意是单独居住，不与朋友群居。"],
+      ["春树暮云", "见杜甫《春日忆李白》诗：“渭北春天树，江东日暮云。”今用作思念远方友人之词。"],
+      ["江东", "见本注第三条。"],
+      ["元度", "宋时蔡卞名叫元度，著有《平诗名物解》。"],
+      ["剪烛", "喻相对夜谈。见唐诗：“共剪西窗烛，重与细论文。”"]
+    ]
+  },
+  {
+    title: "与未会者通候信",
+    address: "某某先生座右：",
+    paragraphs: [
+      "久钦骏望，莫挹①鸿仪，时系寸丹②，难宣尺素③。敬维鼎祺安燕，履祉吉羊。仰企高风，弥倾私颂。弟鱼鱼④末学⑤，鹿鹿⑥庸材。徒蚁慕⑦以情殷，奈刘邦困而道阻。窃怀麇席⑧，此时尚未识荆⑨。引领龙门⑩，何日方能御李⑪。倘蒙赐教，许知音⑫，俾得亲承月光风之诲，庶几释蒹葭⑬秋水之思。专肃奉候。",
+      "履请台安。"
+    ],
+    sign: "",
+    notes: [
+      ["挹", "接近之意。"], ["寸丹", "寸心。"], ["尺素", "生绢；古人写文章或书信用的长一尺左右的绢帛，此喻信纸。"],
+      ["鱼鱼", "喻拘谨的样子。"], ["末学", "自称谦词。见《陈书》：“末学小生。”"], ["鹿鹿", "与碌碌通，凡庸之意。"],
+      ["蚁慕", "仰慕之意。"], ["麇席", "麇，音群，兽名，鹿类。群麇每有进退，以麇尾为标准；麇席喻众人仰慕之人，是个敬词。"],
+      ["识荆", "见《李白上韩荆州书》：“生不用封万户侯，但愿一识韩荆州。”故今日喻初见其人为识荆。"],
+      ["龙门", "见《后汉书·李膺传》：“士有被其容接者，名为登龙门。”喻声望很高。"],
+      ["御李", "见《后汉书》：“亦尝就谒李膺，因为其御，既还喜曰：今日得御李君矣。”后来便以“御李”为敬慕贤者的词。"],
+      ["知音", "即知己。"], ["蒹葭", "蒹音兼，葭音嘉。见《诗经》：“蒹葭苍苍，白露为霜。所谓伊人，在水一方。”用作怀念故人的词。"]
+    ]
+  },
+  {
+    title: "与久别者通候信",
+    address: "某某吾兄执事：",
+    paragraphs: [
+      "十年契阔，万里睽违①。每忆丰标，无日不神驰左右也。前接华翰，藉悉与居集福，潭府凝庥②，不胜欣慰。只以鱼雁③鲜逢，稽迟裁答，至今犹觉歉然。承询外洋之事，诚不堪以告知己。弟自到北美，谋事无成。转辗夤缘④，迄难就绪。幸少习岐黄⑤，悬壶⑥自给，驹光⑦迅速，不觉十有一年。岁月蹉跎⑧，依然故我。而抛妻别子，郁结徒增。想执事堂上椿萱⑨并茂，阶前兰玉⑩同芳。天伦乐事，何快如之。以视某某求死不得、求归不能者，何啻霄壤之隔乎。兹因鸿鳞之便，藉此稍申积悃。",
+      "并颂文绥。"
+    ],
+    sign: "弟××上言　　月　日",
+    postscript: "令尊世伯大人前，尚祈代叩钧安。",
+    notes: [
+      ["睽违", "分离。"], ["凝庥", "庇荫、保护。"], ["鱼雁", "喻书信。见戴复古诗：“天边鱼雁几浮沉。”"],
+      ["夤缘", "夤音寅；攀缘，依附他人以求进身之意。见韩愈诗：“青云无路难夤缘。”"],
+      ["岐黄", "医家的祖师，指岐伯与黄帝。"], ["悬壶", "喻以医为业。"], ["驹光", "即光阴。"],
+      ["蹉跎", "蹉音磋；蹉跎，意即错过。"], ["椿萱", "喻父母。"], ["兰玉", "对友人子弟的美称。"]
+    ]
+  },
+  {
+    title: "与新交者通候信",
+    address: "某某先生台览：",
+    paragraphs: [
+      "自识芝颜，深聆兰诲。客途倾盖①，顿成莫逆②之交。旅次③寻盟④，遂订金兰⑤之契。第恨阳关⑥迢递，各自东西。秋水伊人⑦，谁能遣此。盖人生感情之所萦，诚有一日不能去诸怀者。倘荷在远不遗，念旧如新，尚希时惠雅教，以慰下怀。专布奉候。",
+      "并请大安。"
+    ],
+    sign: "",
+    notes: [
+      ["倾盖", "喻旅途相遇，并车对语，两盖相切而不倾。见《论语》：“孔子之郯，遭程子于途，倾盖而语终日，甚相亲。”"],
+      ["莫逆", "喻同心相合。"], ["旅次", "旅客所居的地方。"], ["寻盟", "重申旧约。见《左传》：“今吾子曰，必寻盟，若可寻也，亦可寒也。”"],
+      ["金兰", "朋友相契合者喻称金兰。见《易经》：“二人同心，其利断金；同心之言，其臭如兰。”"],
+      ["阳关", "送别时所唱的歌曲。见唐王维诗：“劝君更尽一杯酒，西出阳关无故人。”"],
+      ["秋水伊人", "见《诗经》：“蒹葭苍苍，白露为霜。所谓伊人，在水一方。”后以秋水伊人为思念之词。"]
+    ]
+  },
+  {
+    title: "与旧交者通候信",
+    address: "某某仁兄惠鉴：",
+    paragraphs: [
+      "久疏音问，良以尘俗无可告陈。忝①在深知，当能原情而略迹也。辰维鼎祺迪吉，履候延绥，无任欣颂。弟羁作客，壹是②如常。异地新知，难通肺腑。欲求如足下之交称莫逆者，渺不可得。今思昔，惆怅③何如。惟是千里寸心，天必假缘之一日。倘蒙不遗在远，时惠好音，耸开茅塞④，而慰下怀。其感激讵有穷尽耶。",
+      "专函奉候。顺颂时祺。维爱不备。"
+    ],
+    sign: "",
+    notes: [["忝", "自谦词，等于说辱。"], ["壹是", "即一切。见《大学》：“自天子以至于庶人，壹是皆以修身为本。”"], ["惆怅", "悲哀之意。见《楚辞》：“惆怅兮而私自怜。”"], ["茅塞", "喻人心为物欲所蔽。见《孟子》：“今茅塞子之心矣。”"]]
+  },
+  {
+    title: "与同学通候信",
+    address: "某某同学文几：",
+    paragraphs: [
+      "久隔丰姿，复疏音问。每怀雅度，莫罄①神驰。比维履祉增绥，文祺纳吉，允洽颂忱。弟离校以后，因奉亲命在近就学。当即入某校毕业。新交固不乏人，而欲求性情相得、学优品端如阁下者，实难其选。爰是落月停云，触目皆增别绪。未知西窗剪烛，何日细论前文。课余倘荷不弃，尚祈时惠好音。俾离索之感，或可稍减一二焉。专函奉候。",
+      "顺颂学绥。"
+    ],
+    sign: "同学弟××上言　　月　日",
+    notes: [["罄", "音磬，尽的意思。"]]
+  },
+  {
+    title: "与同事通候信",
+    address: "某某仁兄执事：",
+    paragraphs: [
+      "自别光仪，时萦梦毂①。比维箕祺履祉，辟大吉羊为颂。弟栗碌如恒，毫无善状。刻闻执事获×××公司之代理权，竭力推销，又于某处开设分号，推广营业，足见执事之长袖善舞②，迥异寻常。定能胜算预操，大吉利市③。想昔日备承关爱，深感同舟共济④之情。此时还希彼此声气联络，消息⑤互通。庶几各货市面行情，不致有所隔膜也。专此布候。",
+      "敬颂台安。"
+    ],
+    sign: "",
+    notes: [
+      ["毂", "音谷，车轮中心圆木，即辐所凑的地方。"],
+      ["长袖善舞", "喻有所凭借。见《韩非子》：“鄙谚曰：长袖善舞，多钱善贾。”意思是说，有资财的人，便于经商。"],
+      ["利市", "贸易获得的益处。见《易经》：“利市三倍。”"],
+      ["同舟共济", "喻利害相共。见《后汉书》：“共舆而驰，同舟共济。”"],
+      ["消息", "音信。"]
+    ]
+  }
+];
+
 const lettersRoot = document.querySelector("#letters");
 const tocItems = document.querySelector("#toc-items");
 
@@ -155,6 +305,52 @@ letters.forEach((letter, index) => {
         <p class="address">${letter.address}</p>
         ${letter.paragraphs.map(paragraph => `<p>${paragraph}</p>`).join("")}
         <p class="signature">${letter.sign}</p>
+      </article>
+      <aside class="annotations">
+        <div class="annotation-heading"><span>注</span><div><small>ANNOTATIONS</small><h3>原书注释</h3></div></div>
+        <ol>${letter.notes.map(([term, explanation]) => `<li><strong>${term}</strong><p>${explanation}</p></li>`).join("")}</ol>
+      </aside>
+    </div>`;
+  lettersRoot.appendChild(section);
+
+  const button = document.createElement("button");
+  button.className = "toc-link";
+  button.dataset.target = section.id;
+  button.innerHTML = `<span>${number}</span>${letter.title.replace(/信$/, "")}`;
+  tocItems.appendChild(button);
+});
+
+const secondTocHeading = document.createElement("div");
+secondTocHeading.className = "toc-section";
+secondTocHeading.textContent = "第二节 · 通候";
+tocItems.appendChild(secondTocHeading);
+
+const secondCover = document.createElement("section");
+secondCover.className = "page section-cover-page";
+secondCover.id = "greetings-cover";
+secondCover.innerHTML = `<div class="section-cover-copy"><div class="section-no">第二节</div><h2>通候</h2><p>四时问候 · 新旧交谊 · 同窗同事</p></div>`;
+lettersRoot.appendChild(secondCover);
+
+const secondCoverButton = document.createElement("button");
+secondCoverButton.className = "toc-link";
+secondCoverButton.dataset.target = "greetings-cover";
+secondCoverButton.textContent = "第二节卷首";
+tocItems.appendChild(secondCoverButton);
+
+greetings.forEach((letter, index) => {
+  const number = String(index + 1).padStart(2, "0");
+  const section = document.createElement("section");
+  section.className = "page letter-page";
+  section.id = `greeting-${index + 1}`;
+  section.innerHTML = `
+    <p class="page-kicker">通候 ${number} / 10</p>
+    <div class="letter-layout">
+      <article class="letter-original">
+        <div class="letter-heading"><span>${number}</span><div><small>COURTESY LETTER</small><h2>${letter.title}</h2></div></div>
+        <p class="address">${letter.address}</p>
+        ${letter.paragraphs.map(paragraph => `<p>${paragraph}</p>`).join("")}
+        ${letter.sign ? `<p class="signature">${letter.sign}</p>` : ""}
+        ${letter.postscript ? `<p class="postscript">${letter.postscript}</p>` : ""}
       </article>
       <aside class="annotations">
         <div class="annotation-heading"><span>注</span><div><small>ANNOTATIONS</small><h3>原书注释</h3></div></div>
