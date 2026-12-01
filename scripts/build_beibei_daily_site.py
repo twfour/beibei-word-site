@@ -29,6 +29,9 @@ POS_ATOM_PATTERN = r"(?:n|v|adj|adv|prep|phr|conj|exclamation|abbr)"
 POS_PATTERN = rf"{POS_ATOM_PATTERN}(?:\.(?:,\s*|\s+){POS_ATOM_PATTERN})*"
 
 TOOLTIP_OVERRIDES_BY_DATE: dict[str, dict[str, str]] = {
+    "20261130": {
+        "file": "申报；提交（税务）",
+    },
     "20261105": {
         "on course to do sth": "有望；很可能",
         "have the makings of": "具备……的条件",
@@ -413,6 +416,9 @@ TRANSLATION_OVERRIDES_BY_DATE: dict[str, list[str]] = {
 # Tight source-text repairs for PDF page markers, broken hyphenation and
 # quotation marks that survive the generic paragraph cleanup.
 ORIGINAL_REPLACEMENTS_BY_DATE: dict[str, dict[str, str]] = {
+    "20261130": {
+        "They may try to kill you. Anthropic": "They may try to kill you.",
+    },
     "20261104": {
         "campaigning time to other races": "campaigning time to other races.",
     },
@@ -2295,6 +2301,7 @@ VOCAB_FALSE_POSITIVES_BY_DATE: dict[str, set[str]] = {
     # 20261118 uses "air/naval/guerrilla warfare" as an example inside the
     # warfare card. In 20261121, by contrast, "air" is a real verb card.
     "20261118": {"air"},
+    "20261128": {"a thorny question"},
 }
 
 
@@ -3892,6 +3899,23 @@ def vocabulary_context(vocab: dict[str, str], paragraphs: list[dict[str, str]]) 
 # separate from the older one-off corrections so future audits can identify
 # which defects the regression checks are expected to prevent.
 AUDIT_VOCAB_CORRECTIONS_BY_DATE: dict[str, dict[str, dict[str, str]]] = {
+    "20261130": {
+        "uncle sam": {
+            "definition": "山姆大叔（指美国或美国政府）",
+            "definition_en": "a way of referring to the United States or the US government",
+            "example": "He owed $20,000 in tax to Uncle Sam. 他欠美国政府两万美元税款。",
+        },
+    },
+    "20261128": {
+        "hook sb": {
+            "term": "hook up (to sth) / hook sb/sth up (to sth)",
+            "pos": "phr.",
+            "phonetic": "",
+            "definition": "连接到电子设备（或电源、互联网）；接通",
+            "definition_en": "to connect someone or something to electronic equipment, a power supply or the Internet",
+            "example": "She was then hooked up to an IV drip. 接着就给她接上了静脉滴注。",
+        },
+    },
     "20261005": {
         "prospectus": {
             "example": "...a prospectus for a new issue of stock. ……新发行股票的招股说明书。",
@@ -4304,6 +4328,8 @@ LAYOUT_TRANSLATION_PARAGRAPHS: dict[str, set[int]] = {
     "20261029": set(range(1, 100)),
     "20261102": set(range(1, 100)),
     "20261104": set(range(1, 100)),
+    "20261128": set(range(1, 100)),
+    "20261130": set(range(1, 100)),
 }
 
 

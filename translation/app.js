@@ -1,3 +1,305 @@
+const november30Exercises = [
+  {
+    chinese: "Anthropic 成立不足六年，估值却已经超过一万亿美元。",
+    answer: "Anthropic is less than six years old, yet it is already worth more than one trillion dollars.",
+    core: "be worth more than",
+    meaning: "价值超过……",
+    vocabulary: [
+      { word: "worth", ipa: "/wɜːrθ/", meaning: "价值……的" },
+      { word: "trillion", ipa: "/ˈtrɪljən/", meaning: "万亿" },
+      { word: "already", ipa: "/ɔːlˈredi/", meaning: "已经" }
+    ],
+    keywords: "成立不足六年 less than six years old · 却 yet · 已经 already · 价值超过 is worth more than · 一万亿美元 one trillion dollars",
+    frame: "... is less than ... old, yet it is already worth more than ...",
+    note: "yet 连接两个形成反差的分句；be worth 表示‘价值为’。",
+    analysis: "找谓语：is / is，两套主系表骨架。yet 把‘公司很年轻’与‘估值极高’连接成转折。",
+    syntaxDiagram: { label: "句子结构图", note: "yet 连接转折并列句", mainLabel: "分句 A", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Anthropic", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "系动词", tokens: [{ text: "is", kind: "verb" }] },
+      { type: "object", mark: "P", label: "表语", tokens: [{ text: "less than six years old", kind: "noun" }] }
+    ], branches: [{ kind: "parallel", label: "分句 B", relation: "yet · 转折", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "it", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "系动词", tokens: [{ text: "is", kind: "verb" }] },
+      { type: "object", mark: "P", label: "表语", tokens: [{ text: "already worth more than one trillion dollars", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "并列与转折", href: "/grammar/chapter-13.html#logic" }, { label: "主系表", href: "/grammar/chapter-09.html#linking" }],
+    source: "Anthropic is not even six years old, but the company has already pulled off the biggest listing ever and is worth over $1trn."
+  },
+  {
+    chinese: "东印度公司是历史上与 Anthropic 最接近的参照物。",
+    answer: "The East India Company may be the closest historical parallel to Anthropic.",
+    core: "a parallel to",
+    meaning: "与……相似的事物；参照物",
+    vocabulary: [
+      { word: "historical", ipa: "/hɪˈstɔːrɪkəl/", meaning: "历史上的" },
+      { word: "parallel", ipa: "/ˈpærəlel/", meaning: "相似之处；参照物" },
+      { word: "closest", ipa: "/ˈkloʊsɪst/", meaning: "最接近的" }
+    ],
+    keywords: "东印度公司 the East India Company · 可能是 may be · 历史上最接近的 the closest historical · 参照物 parallel · 与Anthropic to Anthropic",
+    frame: "... may be the closest historical parallel to ...",
+    note: "may be 表示较谨慎的判断；parallel to 是固定搭配。",
+    analysis: "这是主系表结构：The East India Company（S）+ may be（V）+ the closest historical parallel（P）；to Anthropic 说明比较对象。",
+    syntaxDiagram: { label: "句子结构图", note: "简单句 · SVP", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "The East India Company", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "系动词", tokens: [{ text: "may be", kind: "verb" }] },
+      { type: "object", mark: "P", label: "表语", tokens: [{ text: "the closest historical parallel", kind: "noun" }, { text: "to Anthropic", kind: "marker" }] }
+    ] },
+    grammarLinks: [{ label: "主系表", href: "/grammar/chapter-09.html#linking" }, { label: "介词短语", href: "/grammar/chapter-06.html#phrase" }],
+    source: "Perhaps the closest historical parallel, then, is the East India Company (EIC)."
+  },
+  {
+    chinese: "这家公司不仅征税，还控制着一支庞大的军队。",
+    answer: "The company not only collected taxes but also controlled a huge army.",
+    core: "not only ... but also ...",
+    meaning: "不但……而且……",
+    vocabulary: [
+      { word: "collect", ipa: "/kəˈlekt/", meaning: "征收；收集" },
+      { word: "tax", ipa: "/tæks/", meaning: "税；税款" },
+      { word: "army", ipa: "/ˈɑːrmi/", meaning: "军队" }
+    ],
+    keywords: "这家公司 the company · 不仅 not only · 征税 collected taxes · 而且 but also · 控制 controlled · 庞大的军队 a huge army",
+    frame: "The company not only ... but also ...",
+    note: "not only 与 but also 连接两个地位相同的过去时谓语。",
+    analysis: "主语是 The company；collected taxes 与 controlled a huge army 是两组并列的谓宾结构。",
+    syntaxDiagram: { label: "句子结构图", note: "not only ... but also ... 并列谓语", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "The company", kind: "noun" }] },
+      { type: "verb", mark: "V1", label: "谓语 A", tokens: [{ text: "not only collected", kind: "verb" }] },
+      { type: "object", mark: "O1", label: "宾语 A", tokens: [{ text: "taxes", kind: "noun" }] },
+      { type: "verb", mark: "V2", label: "谓语 B", tokens: [{ text: "but also controlled", kind: "verb" }] },
+      { type: "object", mark: "O2", label: "宾语 B", tokens: [{ text: "a huge army", kind: "noun" }] }
+    ] },
+    grammarLinks: [{ label: "并列结构", href: "/grammar/chapter-13.html#parallel" }, { label: "五种基本句型", href: "/grammar/chapter-09.html#five" }],
+    source: "It collected taxes and controlled an army twice the size of the British one."
+  },
+  {
+    chinese: "东印度公司滥用权力后，英国政府逐步收回了它的权力。",
+    answer: "After the EIC abused its power, the British government gradually took its powers away.",
+    core: "take ... away",
+    meaning: "拿走；收回……",
+    vocabulary: [
+      { word: "abuse", ipa: "/əˈbjuːz/", meaning: "滥用" },
+      { word: "gradually", ipa: "/ˈɡrædʒuəli/", meaning: "逐步地" },
+      { word: "government", ipa: "/ˈɡʌvərnmənt/", meaning: "政府" }
+    ],
+    keywords: "在……之后 after · 滥用权力 abused its power · 英国政府 the British government · 逐步 gradually · 收回 took ... away · 它的权力 its powers",
+    frame: "After ... abused ..., ... gradually took ... away.",
+    note: "after 引出时间状语从句；take sth away 表示‘拿走、收回某物’。",
+    analysis: "找谓语：abused / took，两套骨架。主句是 the British government + took + its powers away；after 从句交代先发生的原因背景。",
+    syntaxDiagram: { label: "句子结构图", note: "after 时间状语从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "the British government", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "gradually took", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "its powers away", kind: "noun" }] }
+    ], branches: [{ kind: "embedded", label: "after · 时间从句", relation: "说明先发生的事情", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "the EIC", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "abused", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "its power", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "状语从句", href: "/grammar/chapter-12.html#adverbial" }, { label: "短语动词", href: "/grammar/chapter-06.html#phrase" }],
+    source: "But the British government slowly took away its powers by reforming corporate governance in 1773, imposing state officials on the board in 1784 and taking over the EIC’s territories and army in 1858."
+  },
+  {
+    chinese: "两家公司都拥有巨大权力，却无法完全控制自己的代理人。",
+    answer: "Both companies have enormous power, but they cannot fully control their agents.",
+    core: "both ...",
+    meaning: "两者都……",
+    vocabulary: [
+      { word: "enormous", ipa: "/ɪˈnɔːrməs/", meaning: "巨大的" },
+      { word: "control", ipa: "/kənˈtroʊl/", meaning: "控制" },
+      { word: "agent", ipa: "/ˈeɪdʒənt/", meaning: "代理人；智能体" }
+    ],
+    keywords: "两家公司 both companies · 拥有 have · 巨大权力 enormous power · 但是 but · 无法完全控制 cannot fully control · 代理人 their agents",
+    frame: "Both ... have ..., but they cannot fully control ...",
+    note: "both 修饰复数主语；but 连接事实与限制。",
+    analysis: "两个分句都是 SVO：Both companies + have + enormous power；they + cannot control + their agents。",
+    syntaxDiagram: { label: "句子结构图", note: "but 连接两个并列分句", mainLabel: "分句 A", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Both companies", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "have", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "enormous power", kind: "noun" }] }
+    ], branches: [{ kind: "parallel", label: "分句 B", relation: "but · 转折", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "they", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "cannot fully control", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "their agents", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "并列与转折", href: "/grammar/chapter-13.html#logic" }, { label: "情态动词", href: "/grammar/chapter-08.html#modal" }],
+    source: "For both companies share a design flaw: enormous power with an enormous principal-agent problem."
+  },
+  {
+    chinese: "如果人工智能造成严重事故，美国政府很可能会出手干预。",
+    answer: "If AI causes a serious accident, the American government will probably step in.",
+    core: "step in",
+    meaning: "介入；出手干预",
+    vocabulary: [
+      { word: "accident", ipa: "/ˈæksɪdənt/", meaning: "事故" },
+      { word: "probably", ipa: "/ˈprɑːbəbli/", meaning: "很可能" },
+      { word: "step in", ipa: "/step ɪn/", meaning: "介入；干预" }
+    ],
+    keywords: "如果 if · 人工智能 AI · 造成 causes · 严重事故 a serious accident · 美国政府 the American government · 很可能 will probably · 出手干预 step in",
+    frame: "If ... causes ..., ... will probably step in.",
+    note: "真实条件句中，if 从句用一般现在时，主句用 will 表示可能结果。",
+    analysis: "if 从句是 AI + causes + a serious accident；主句是 the American government + will step in。",
+    syntaxDiagram: { label: "句子结构图", note: "if 条件状语从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "the American government", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "will probably step in", kind: "verb" }] }
+    ], branches: [{ kind: "embedded", label: "if · 条件从句", relation: "说明政府干预的条件", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "AI", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "causes", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "a serious accident", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "条件状语从句", href: "/grammar/chapter-12.html#adverbial" }, { label: "情态动词", href: "/grammar/chapter-08.html#modal" }],
+    source: "Is there any doubt that Uncle Sam will step in if one of Anthropic’s agents causes a power outage or a nuclear accident?"
+  }
+];
+
+const november28Exercises = [
+  {
+    chinese: "人工智能能解决复杂问题，但机器人仍难以完成简单的体力任务。",
+    answer: "AI can solve complex problems, but robots still struggle with simple physical tasks.",
+    core: "struggle with",
+    meaning: "难以应付……",
+    vocabulary: [
+      { word: "complex", ipa: "/kəmˈpleks/", meaning: "复杂的" },
+      { word: "struggle", ipa: "/ˈstrʌɡl/", meaning: "艰难应对" },
+      { word: "physical", ipa: "/ˈfɪzɪkəl/", meaning: "身体的；体力的" }
+    ],
+    keywords: "人工智能 AI · 能解决 can solve · 复杂问题 complex problems · 但是 but · 机器人 robots · 仍难以完成 still struggle with · 简单体力任务 simple physical tasks",
+    frame: "AI can solve ..., but robots still struggle with ...",
+    note: "but 连接能力上的鲜明对比；struggle with 后接困难的事情。",
+    analysis: "分句 A 是 AI + can solve + complex problems；分句 B 是 robots + struggle with + simple physical tasks。",
+    syntaxDiagram: { label: "句子结构图", note: "but 连接对比并列句", mainLabel: "分句 A", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "AI", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "can solve", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "complex problems", kind: "noun" }] }
+    ], branches: [{ kind: "parallel", label: "分句 B", relation: "but · 对比", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "robots", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "still struggle with", kind: "verb" }] },
+      { type: "object", mark: "O", label: "介词宾语", tokens: [{ text: "simple physical tasks", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "并列与转折", href: "/grammar/chapter-13.html#logic" }, { label: "情态动词", href: "/grammar/chapter-08.html#modal" }],
+    source: "Large language models ... may have helped prove the Riemann hypothesis ... but their cousins in the physical world still struggle to fold a bedsheet."
+  },
+  {
+    chinese: "机器人能力正在快速提高，而硬件价格正在大幅下降。",
+    answer: "Robots are improving quickly, while hardware prices are falling sharply.",
+    core: "while ...",
+    meaning: "与此同时；而……",
+    vocabulary: [
+      { word: "improve", ipa: "/ɪmˈpruːv/", meaning: "提高；改善" },
+      { word: "hardware", ipa: "/ˈhɑːrdwer/", meaning: "硬件" },
+      { word: "sharply", ipa: "/ˈʃɑːrpli/", meaning: "急剧地" }
+    ],
+    keywords: "机器人 robots · 正在快速提高 are improving quickly · 而 while · 硬件价格 hardware prices · 正在大幅下降 are falling sharply",
+    frame: "... are improving quickly, while ... are falling sharply.",
+    note: "while 连接两个同时发生、方向相反的变化；两边都用现在进行时。",
+    analysis: "两套骨架分别是 Robots + are improving 和 hardware prices + are falling；副词说明变化速度。",
+    syntaxDiagram: { label: "句子结构图", note: "while 连接两个同步变化", mainLabel: "分句 A", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Robots", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "are improving quickly", kind: "verb" }] }
+    ], branches: [{ kind: "parallel", label: "分句 B", relation: "while · 同时对照", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "hardware prices", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "are falling sharply", kind: "verb" }] }
+    ] }] },
+    grammarLinks: [{ label: "并列与对照", href: "/grammar/chapter-13.html#logic" }, { label: "进行时", href: "/grammar/chapter-15.html#continuous" }],
+    source: "General-purpose robots are getting better, fast ... And hardware prices are cratering."
+  },
+  {
+    chinese: "人工智能提供大脑，机器人身体提供与之配套的体力。",
+    answer: "AI provides the brains, and a robotic body provides the matching strength.",
+    core: "provide ...",
+    meaning: "提供……",
+    vocabulary: [
+      { word: "provide", ipa: "/prəˈvaɪd/", meaning: "提供" },
+      { word: "robotic", ipa: "/roʊˈbɑːtɪk/", meaning: "机器人的" },
+      { word: "strength", ipa: "/streŋθ/", meaning: "力量；体力" }
+    ],
+    keywords: "人工智能 AI · 提供 provides · 大脑 the brains · 机器人身体 a robotic body · 配套的体力 the matching strength",
+    frame: "AI provides ..., and a robotic body provides ...",
+    note: "and 连接两个结构相同的 SVO 分句；两个主语都是单数，所以用 provides。",
+    analysis: "两个分句形成平行结构：AI / a robotic body 是主语，provides 是谓语，后面分别接宾语。",
+    syntaxDiagram: { label: "句子结构图", note: "and 连接平行 SVO", mainLabel: "分句 A", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "AI", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "provides", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "the brains", kind: "noun" }] }
+    ], branches: [{ kind: "parallel", label: "分句 B", relation: "and · 并列", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "a robotic body", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "provides", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "the matching strength", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "并列结构", href: "/grammar/chapter-13.html#parallel" }, { label: "主谓一致", href: "/grammar/chapter-08.html#agreement" }],
+    source: "AI will bring the brains ... A robotic body will bring the accompanying brawn."
+  },
+  {
+    chinese: "未来五到十五年，首批人形机器人可能会进入美国家庭。",
+    answer: "The first humanoid robots could enter American homes within five to fifteen years.",
+    core: "within ... years",
+    meaning: "在……年之内",
+    vocabulary: [
+      { word: "humanoid", ipa: "/ˈhjuːmənɔɪd/", meaning: "人形机器人" },
+      { word: "enter", ipa: "/ˈentər/", meaning: "进入" },
+      { word: "within", ipa: "/wɪˈðɪn/", meaning: "在……之内" }
+    ],
+    keywords: "首批 the first · 人形机器人 humanoid robots · 可能 could · 进入 enter · 美国家庭 American homes · 未来五到十五年内 within five to fifteen years",
+    frame: "The first ... could enter ... within ... years.",
+    note: "could 表示可能性，后接动词原形；within 表示不超过某段时间。",
+    analysis: "这是 SVO：The first humanoid robots（S）+ could enter（V）+ American homes（O）；时间状语放在句末。",
+    syntaxDiagram: { label: "句子结构图", note: "简单句 · SVO", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "The first humanoid robots", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "could enter", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "American homes", kind: "noun" }] },
+      { type: "object", mark: "A", label: "时间状语", tokens: [{ text: "within five to fifteen years", kind: "marker" }] }
+    ] },
+    grammarLinks: [{ label: "情态动词", href: "/grammar/chapter-08.html#modal" }, { label: "状语的位置", href: "/grammar/chapter-07.html#adverb" }],
+    source: "The first million humanoids could hit American laundry rooms and kitchens within the next 5 to 15 years, forecasters reckon."
+  },
+  {
+    chinese: "机器人不仅会冲击办公室工作，也会冲击许多蓝领工作。",
+    answer: "Robots will disrupt not only office work but also many blue-collar jobs.",
+    core: "not only ... but also ...",
+    meaning: "不但……而且……",
+    vocabulary: [
+      { word: "disrupt", ipa: "/dɪsˈrʌpt/", meaning: "扰乱；冲击" },
+      { word: "office work", ipa: "/ˈɔːfɪs wɜːrk/", meaning: "办公室工作" },
+      { word: "blue-collar", ipa: "/ˌbluː ˈkɑːlər/", meaning: "蓝领的" }
+    ],
+    keywords: "机器人 robots · 将冲击 will disrupt · 不仅 not only · 办公室工作 office work · 而且 but also · 蓝领工作 blue-collar jobs",
+    frame: "Robots will disrupt not only ... but also ...",
+    note: "not only ... but also ... 在这里连接两个并列宾语。",
+    analysis: "主干是 Robots + will disrupt；office work 与 many blue-collar jobs 是由固定结构连接的并列宾语。",
+    syntaxDiagram: { label: "句子结构图", note: "SVO · 并列宾语", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Robots", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "will disrupt", kind: "verb" }] },
+      { type: "object", mark: "O", label: "并列宾语", tokens: [{ text: "not only office work", kind: "noun" }, { text: "but also many blue-collar jobs", kind: "noun" }] }
+    ] },
+    grammarLinks: [{ label: "并列结构", href: "/grammar/chapter-13.html#parallel" }, { label: "五种基本句型", href: "/grammar/chapter-09.html#five" }],
+    source: "At a minimum, robots invert one of the laziest presumptions in today’s AI conversation: that only cognitive work will be disrupted."
+  },
+  {
+    chinese: "机器人可能让许多商品更便宜，但也可能使社会更加不平等。",
+    answer: "Robots may make many goods cheaper, but they may also make society more unequal.",
+    core: "make ... + adjective",
+    meaning: "使……变得……",
+    vocabulary: [
+      { word: "goods", ipa: "/ɡʊdz/", meaning: "商品" },
+      { word: "cheaper", ipa: "/ˈtʃiːpər/", meaning: "更便宜的" },
+      { word: "unequal", ipa: "/ʌnˈiːkwəl/", meaning: "不平等的" }
+    ],
+    keywords: "机器人 robots · 可能 may · 让许多商品 make many goods · 更便宜 cheaper · 但是 but · 也可能 may also · 使社会 make society · 更不平等 more unequal",
+    frame: "Robots may make ... cheaper, but they may also make ... more unequal.",
+    note: "make + 宾语 + 形容词表示‘使……变得……’；but 连接两种相反结果。",
+    analysis: "两个分句都使用 make 的 SVOC 结构：many goods / society 是宾语，cheaper / more unequal 是宾补。",
+    syntaxDiagram: { label: "句子结构图", note: "but 连接两组 SVOC", mainLabel: "结果 A", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Robots", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "may make", kind: "verb" }] },
+      { type: "object", mark: "O+C", label: "宾语 + 宾补", tokens: [{ text: "many goods", kind: "noun" }, { text: "cheaper", kind: "marker" }] }
+    ], branches: [{ kind: "parallel", label: "结果 B", relation: "but · 转折", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "they", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "may also make", kind: "verb" }] },
+      { type: "object", mark: "O+C", label: "宾语 + 宾补", tokens: [{ text: "society", kind: "noun" }, { text: "more unequal", kind: "marker" }] }
+    ] }] },
+    grammarLinks: [{ label: "宾语补足语", href: "/grammar/chapter-09.html#object-complement" }, { label: "并列与转折", href: "/grammar/chapter-13.html#logic" }],
+    source: "Many more goods and services would go the way of the T-shirt, as mass production makes them abundant ... An alternative is a highly unequal economy."
+  }
+];
+
 const november27Exercises = [
   {
     chinese: "深圳峰会几乎没有取得成果，却释放了一个令人不安的信号。",
@@ -1836,6 +2138,22 @@ const november13Exercises = [
 ];
 
 const translationProcesses = {
+  "20261130": [
+    { grammar: "用 yet 连接两个主系表分句，突出公司年龄与估值的反差。", words: "less than six years old（不足六年）、be worth（价值为）、one trillion dollars（一万亿美元）。", order: "先写公司年龄，再用 yet 转向它已经达到的估值。" },
+    { grammar: "用 may be 表示谨慎判断；parallel to 说明与谁相似。", words: "historical（历史上的）、closest（最接近的）、parallel（参照物）。", order: "先确定东印度公司作主语，再写判断和比较对象。" },
+    { grammar: "用 not only ... but also ... 连接两个过去时动作。", words: "collect taxes（征税）、control（控制）、a huge army（庞大军队）。", order: "先写征税，再平行补上控制军队。" },
+    { grammar: "after 引出先发生的事情；主句用 take ... away。", words: "abuse power（滥用权力）、gradually（逐步地）、take away（收回）。", order: "先交代公司滥权，再写英国政府逐步收权。" },
+    { grammar: "用 but 连接‘拥有权力’和‘无法控制’两项相反事实。", words: "both companies（两家公司）、enormous power（巨大权力）、agents（代理人）。", order: "先写共有的权力，再转折写共有的控制难题。" },
+    { grammar: "真实条件句中 if 从句用一般现在时，主句用 will。", words: "cause an accident（造成事故）、probably（很可能）、step in（出手干预）。", order: "先写事故条件，再写美国政府可能采取的行动。" }
+  ],
+  "20261128": [
+    { grammar: "用 but 连接两种能力的对比；can 后接动词原形。", words: "solve（解决）、complex problem（复杂问题）、struggle with（难以应付）。", order: "先写 AI 能做什么，再写机器人仍做不好什么。" },
+    { grammar: "while 连接两个同时发生、方向相反的现在进行时变化。", words: "improve（提高）、hardware price（硬件价格）、fall sharply（大幅下降）。", order: "先写能力提高，再对照价格下降。" },
+    { grammar: "用 and 连接结构相同的两个 SVO 分句，单数主语都配 provides。", words: "provide（提供）、robotic body（机器人身体）、matching strength（配套体力）。", order: "按‘AI—大脑、身体—体力’形成平行表达。" },
+    { grammar: "could 表示可能性，后接 enter 原形；within 放在句末作时间状语。", words: "humanoid robot（人形机器人）、enter（进入）、within（在……之内）。", order: "先写谁可能进入哪里，最后补时间范围。" },
+    { grammar: "not only ... but also ... 连接两个并列宾语。", words: "disrupt（冲击）、office work（办公室工作）、blue-collar job（蓝领工作）。", order: "先搭出 Robots will disrupt，再并列两类工作。" },
+    { grammar: "make + 宾语 + 形容词；but 连接两种相反的可能结果。", words: "goods（商品）、cheaper（更便宜）、unequal（不平等）。", order: "先写商品价格的好处，再转向社会分配的风险。" }
+  ],
   "20261127": [
     { grammar: "用but连接两个过去时分句，形成‘成果少、信号强’的转折。", words: "summit（峰会）、achieve little（几乎没有成果）、sinister message（不祥信号）。", order: "先写峰会取得的成果，再用but转向它释放的信号。" },
     { grammar: "call on + 宾语 + to do；两个动作由and并列。", words: "middle powers（中等强国）、work together（合作）、free...from...（使……摆脱……）。", order: "先写卡尼呼吁谁，再依次写合作和摆脱依赖两个目标。" },
@@ -2876,6 +3194,24 @@ const november3Exercises = [
 
 const issues = [
   {
+    date: "20261130",
+    displayDate: "2026.11.30",
+    title: "万亿巨头，<br>历史警钟",
+    optionTitle: "万亿巨头，历史警钟",
+    summary: "用6句话理解 Anthropic 为何像东印度公司，以及企业权力、代理失控和政府干预之间的关系。",
+    storageKey: "beibei-translation-20261130-v1",
+    exercises: november30Exercises
+  },
+  {
+    date: "20261128",
+    displayDate: "2026.11.28",
+    title: "AI获得身体，<br>经济重写",
+    optionTitle: "AI获得身体，经济重写",
+    summary: "用6句话梳理人形机器人为何加速到来，以及它们将怎样改变家庭、工作、价格和社会分配。",
+    storageKey: "beibei-translation-20261128-v1",
+    exercises: november28Exercises
+  },
+  {
     date: "20261127",
     displayDate: "2026.11.27",
     title: "大国围桌，<br>中等强国突围",
@@ -3076,6 +3412,16 @@ const issues = [
 ];
 
 const coreExamples = {
+  "be worth more than": { sentence: "The old painting is worth more than we expected.", translation: "这幅古画的价值比我们预想的更高。" },
+  "a parallel to": { sentence: "This event has a clear parallel to an earlier crisis.", translation: "这件事与早先的一场危机有明显的相似之处。" },
+  "not only ... but also ...": { sentence: "The club not only reads books but also performs plays.", translation: "这个社团不仅读书，还会表演戏剧。" },
+  "take ... away": { sentence: "The teacher took the broken chair away.", translation: "老师把坏椅子搬走了。" },
+  "both ...": { sentence: "Both answers are correct.", translation: "两个答案都是正确的。" },
+  "step in": { sentence: "A teacher stepped in before the argument became a fight.", translation: "争论变成打架之前，一位老师出面干预了。" },
+  "struggle with": { sentence: "Many students struggle with this maths problem.", translation: "许多学生觉得这道数学题很难。" },
+  "provide ...": { sentence: "Trees provide shade on hot days.", translation: "树木在炎热的日子里提供阴凉。" },
+  "within ... years": { sentence: "The new railway will open within three years.", translation: "这条新铁路将在三年内开通。" },
+  "make ... + adjective": { sentence: "Daily practice can make your English stronger.", translation: "每天练习能让你的英语更扎实。" },
   "send a message": { sentence: "Her calm reply sent a clear message to the team.", translation: "她冷静的回答向团队传递了一个清晰的信号。" },
   "call on ... to ...": { sentence: "The teacher called on everyone to work together.", translation: "老师呼吁大家共同合作。" },
   "turn ... into reality": { sentence: "Careful planning can turn an idea into reality.", translation: "周密的计划可以把想法变成现实。" },
