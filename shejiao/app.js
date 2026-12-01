@@ -487,7 +487,7 @@ function appendChapterCover() {
   tocItems.appendChild(button);
 }
 
-function renderSourceSection({ heading, slug, subtitle, pages }) {
+function renderDocumentSection({ heading, slug, subtitle, documents }) {
   const tocHeading = document.createElement("div");
   tocHeading.className = "toc-section";
   tocHeading.textContent = heading;
@@ -506,30 +506,30 @@ function renderSourceSection({ heading, slug, subtitle, pages }) {
   coverButton.textContent = `${sectionNumber}卷首`;
   tocItems.appendChild(coverButton);
 
-  pages.forEach((sourcePage, index) => {
+  documents.forEach((documentItem, index) => {
     const number = String(index + 1).padStart(2, "0");
     const page = document.createElement("section");
-    page.className = "page source-transcript-page";
-    page.id = `${slug}-page-${sourcePage.printed}-${index + 1}`;
+    page.className = "page source-transcript-page document-category-page";
+    page.id = `${slug}-${index + 1}`;
     page.innerHTML = `
-      <p class="page-kicker">${sectionName} · 原书第 ${sourcePage.printed} 页</p>
+      <p class="page-kicker">${sectionName} ${number} / ${String(documents.length).padStart(2, "0")}</p>
       <article class="source-transcript">
-        <div class="letter-heading"><span>${number}</span><div><small>ORIGINAL PAGE TRANSCRIPT</small><h2>原书第 ${sourcePage.printed} 页</h2></div></div>
-        <div class="source-lines">${escapeHtml(sourcePage.text)}</div>
+        <div class="letter-heading"><span>${number}</span><div><small>DOCUMENT CATEGORY</small><h2>${documentItem.title}</h2></div></div>
+        <div class="source-lines">${escapeHtml(documentItem.text)}</div>
       </article>`;
     lettersRoot.appendChild(page);
 
     const button = document.createElement("button");
-    button.className = "toc-link source-page-link";
+    button.className = "toc-link document-category-link";
     button.dataset.target = page.id;
-    button.innerHTML = `<span>${number}</span>原书第${sourcePage.printed}页`;
+    button.innerHTML = `<span>${number}</span>${documentItem.title}`;
     tocItems.appendChild(button);
   });
 }
 
 appendChapterCover();
-renderSourceSection({ heading: "第一节 · 婚嫁文书", slug: "marriage-documents", subtitle: "主婚证婚 · 颂词答谢 · 赞文祝文", pages: chapter5MarriagePages });
-renderSourceSection({ heading: "第二节 · 祝寿文书", slug: "birthday-documents", subtitle: "男女寿文 · 双寿寿文 · 征文与写作材料", pages: chapter5BirthdayPages });
+renderDocumentSection({ heading: "第一节 · 婚嫁文书", slug: "marriage-documents", subtitle: "主婚证婚 · 颂词答谢 · 赞文祝文", documents: chapter5MarriageDocuments });
+renderDocumentSection({ heading: "第二节 · 祝寿文书", slug: "birthday-documents", subtitle: "男女寿文 · 双寿寿文 · 征文与写作材料", documents: chapter5BirthdayDocuments });
 
 const book = document.querySelector("#book");
 const pages = [...book.querySelectorAll(".page")];
