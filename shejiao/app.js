@@ -289,6 +289,49 @@ const greetings = [
   }
 ];
 
+const invitations = [
+  {
+    title: "畅叙谈心邀人小酌信", address: "某某仁兄惠鉴：",
+    paragraphs: ["不见英姿，又经匝月，只以俗尘纷集，未获时候起居。然秋雨梧桐，桃花潭水，此心缱绻①。未尝不寤寐萦之也。仄音使来，承询近状，令人感愧良多。日来稍觉清闲，拟与二三知己，畅叙谈心，藉慰离索，未知足下其许我否耶。兹择于某日某时在舍特备小酌。奉邀台驾。千祈从早光临。毋却为荷。专此函订。", "敬颂时绥。"],
+    sign: "弟×××谨启　　月　日", notes: [["缱绻", "眷恋而不能舍之意。"]]
+  },
+  {
+    title: "畅游山寺邀人避暑信", address: "某某仁兄台鉴：",
+    paragraphs: ["许久不见叔度①，令人鄙吝复萌。日来炎暑相侵，冰山未琢。虽闭关而谢客，每因热而思风。前过×山，与寺僧闲话松下，促膝南轩，乐而忘返。是处清泉匝地，密树参天。浮吴质②之瓜，清凉沁③肺。听生公④之德，温润涤肠。洵洞天之福地，亦暑热之欢场。吾兄欲避暑纳凉，舍此莫若也。尚乞枉顾敝庐同往。不胜欢欣之至。专此函约。", "即请夏安。"],
+    sign: "弟×××手启　　月　日", notes: [["叔度", "东汉黄宪字叔度。陈蕃常说：“三日不见黄生，使人鄙吝复生。”后遂作为胸襟高尚的尊称词。"], ["吴质", "三国时魏国济阳人，字季重，才学博通，为建安七子之一，尝与魏文帝为南皮之游。后文帝追思其事，作书致质，有“浮瓜清泉”这句话。"], ["沁", "水渗入之意。"], ["生公", "梁时高僧，尝讲经于虎丘寺，把石头搬来作门徒，石头听了他的道理，竟点起头来。"]]
+  },
+  {
+    title: "良宵寂寞邀人赏月信", address: "某某吾兄文几：",
+    paragraphs: ["秋雨茂陵①，怀人正切。忽奉手书，情意殷拳，感佩无已。值此桂香带露，波影漾②金。小庭夜坐，万念皆清。古人所谓人生几见月当头，好景那堪虚度也。银汉③长明，清辉普照。不游广寒宫④而游黑甜乡⑤，独不被嫦娥⑥窃笑乎。幸乘兴而来，举杯共赏。且在座多系知交，可不拘拘于仪节也。千祈勿却为祷。专此奉邀。即候驾临。", "并颂刻安。"],
+    sign: "", notes: [["茂陵", "在今陕西兴平县东北，司马相如病免后居住在这里。"], ["漾", "水摇动的样子。"], ["银汉", "天河。见温庭筠诗：“银汉横空万象秋。”"], ["广寒宫", "据说唐明皇与申天师鸿都客在八月十五日晚上同游月中，月宫题“广寒清虚之府”等字。"], ["黑甜乡", "与酣睡一词相同。见苏轼诗：“一枕黑甜乡。”"], ["嫦娥", "古代的仙人。见《搜神记》：“羿请不死之药于西王母，嫦娥窃之以奔月。”"]]
+  },
+  {
+    title: "预备酒肴邀友人赏菊信", address: "某某仁兄大鉴：",
+    paragraphs: ["霜催白雁，酒熟黄花。岁月匆匆，又见题糕①时节矣。辰维起居佳胜为颂。昨闻某处篱菊已放，采采如金，亭亭似鹄。令人对之，荡涤尘襟。幸有杖头钱②足沽一醉，不需王弘③之送，亦不必如杜公④之赊。请于某时一往过之，藉资赏鉴。倘黄昏风雨，满地堆金，未免负此好友也。尚希从早移玉，不胜感盼之至。专函奉邀。", "即候日祉。"],
+    sign: "弟×××手启　　月　日", notes: [["题糕", "见《邵氏见闻后录》：“刘梦得尝作九日诗，欲用糕字，思六经中无此字，辍而不为。”故后来宋祁诗有“刘郎不肯题糕字，虚负诗中一代豪”句。"], ["杖头钱", "沽酒的钱。见《世说》：“阮宣子常常步行，以百钱挂杖头，至店便独醉畅。”"], ["王弘", "南朝时宋人，王导的曾孙，字休元，少年时好学，以清恬知名，曾送酒与陶渊明。"], ["杜公", "指唐朝杜甫。"]]
+  },
+  {
+    title: "病后无聊邀人手谈信", address: "某某老哥惠鉴：",
+    paragraphs: ["不亲麈教，倏忽多时。当此长日无聊，未卜作何消遣。缅怀丰采，企盼良殷。弟为二竖所困，呻吟①床褥者几十日。近虽强为行动，而步履维艰。百无聊赖，为此拟邀二三知己，畅叙手谈②，藉解岑寂。足下倘有意乎，请于明午驾临一叙。幸勿扫兴③。是所切盼。为沏奉邀。临池神往。顺颂日祉。维爱不宣。"],
+    sign: "弟×××手启　　月　日", notes: [["呻吟", "因病痛而发出的声音。"], ["手谈", "本指围棋，俗亦作斗牌解。"], ["扫兴", "谓败人之兴趣。"]]
+  },
+  {
+    title: "同学远游饯别信", address: "某某学兄研席：",
+    paragraphs: ["久违雅教，怀想殊殷。兹闻文旌①，将有他国之行。飞腾云路，大展经纶。足慰丈夫壮志，固可庆可贺事也。然某等自与足下一堂聚首，荏苒②数年。砚席相共，琴樽③雅集。得切磋④之益，握朋簪⑤之欢。乃一旦海天辽阔，远隔鸿仪。闻载途之骊歌⑥，觉中情之怅望。兹定于明日午刻，谨具杯酒，公饯荣行。务祈勿却为荷。专函奉订。", "敬请台安。"],
+    sign: "", notes: [["文旌", "对于准备出行之人的敬称。不直指其人，称其道引的仪仗。见何景明诗：“文旌暂过时。”"], ["荏苒", "指时间而言。"], ["琴樽", "喻文雅人的宴会。见杜审言诗：“琴樽横宴集，岩谷卧词场。”"], ["切磋", "见《诗经》：“如切如磋。”喻共同研究学问。"], ["朋簪", "喻朋友合聚。见《易经》：“勿疑朋盍簪。”"], ["骊歌", "告别的歌曲。见刘孝绰诗：“爱客待骊歌。”"]]
+  }
+];
+
+const longings = [
+  { title: "春日思慕友人信", address: "某某仁兄先生台鉴：", paragraphs: ["南国①春深，东风入律。当此杨柳依依之日，正切神驰眷恋之思。探幽览胜，骑骏马以当前。问俗寻芳，指杏花②而沽酒。人生行乐，无逾此时矣。窃维吾兄意气倜傥③，有风流才伐。应物而不滞，亦久已而有规。第俗虑萦怀，尘根④未尽。仰高风而弥切，愧从游之无成。对此芳辰，敬候春祉。诸维垂盼，无任神驰。"], sign: "弟×××手启　　月　日", notes: [["南国", "泛指江汉一带。见《诗经》：“滔滔江汉，南国之纪。”但今日却引伸为南中国的所辖区域。"], ["杏花", "谓酒家，意从唐人诗“遥指杏花村”句而来。"], ["倜傥", "倜音替，傥音倘，不羁的意思。见《晋书》：“瑰伟倜傥，不拘细行。”"], ["尘根", "即六尘六根，也就是世务的意思。"]] },
+  { title: "夏日思慕友人信", address: "某某仁兄足下：", paragraphs: ["小憩①柳荫，却卧瓜皮之艇②。留连水榭③，就荐雪藕之冰。对此柳线牵愁之日，不少心轮梦毂④之劳。遥想吾兄及时行乐，顺序兴怀。揭碧筒⑤而酌，雅饮清风。观莲蕊之芳，香花馥郁。以视弟之奔走风尘，不禁汗如浆矣。因风修候，只颂台绥。临楮神驰，欲言不尽。"], sign: "弟×××手启　　月　日", notes: [["憩", "休息叫做憩。"], ["瓜皮艇", "杭州西湖中的一种小舟，名叫瓜皮艇。见欧阳彦珍诗：“瓜皮船子送琵琶。”"], ["榭", "音谢，台有屋叫做榭。"], ["心轮梦毂", "心中想念，在梦寐时，犹如车轮那样旋转不停。"], ["碧筒", "魏郑公尝率宾僚避暑，取荷叶盛酒，剥叶与柄通，屈茎如象鼻，传递吸酒，叫做碧筒杯。"]] },
+  { title: "秋日思慕友人信", address: "某某仁兄执事：", paragraphs: ["金风①涂暑，银汉②横秋。对此蒹葭露白之时，颇生共地同岑之想。读枯枝叶之已零，疲客心易惊之句，未尝不叹古人善写人情。维吾兄雅度照人，高风振世。弟苦无凌风之翼，徒增萧瑟之怀。瞻望云天，曷胜蕴结③。迢迢良友，何以慰之耶。匆泐数行，伏维珍重。顺候日祉。不尽所言。"], sign: "弟×××手启　　月　日", notes: [["金风", "就是秋风。见张协诗：“金风扇素节。”"], ["银汉", "即天河。见温庭筠诗：“银汉横空万象秋。”"], ["蕴结", "想极也开解不了。见《诗经》：“我心蕴结兮。”"]] },
+  { title: "冬日思慕友人信", address: "某某仁兄台鉴：", paragraphs: ["暌隔芳标，计已九月。忆于春光骀荡①时，与吾兄驰骋紫陌红尘②中。观杨柳之嫩，羡桃花之浓。既曲流水之觞③，复醉汾乡之酒④。相对连翩，其乐无穷。讵思之间斗柄亥指⑤，日驭北行⑥，空气严凝，北风凛冽⑦矣。眷怀知己，寤寐为劳。怅望云山，伏维珍卫。临池依恋。", "并颂台绥。"], sign: "弟×××书启　　月　日", notes: [["骀荡", "柔软的样子。"], ["紫陌红尘", "喻春日郊外的风景。见刘禹锡诗：“紫陌红尘拂面来。”"], ["曲水流觞", "见《晋书》：“昔周公卜洛邑，因流水以泛酒，故逸诗曰，羽觞随波。”"], ["汾酒", "产于山西汾水境内的酒，含酒精颇多，著名于世界。"], ["斗柄亥指", "斗柄指北斗七星中的第五、第六、第七三星；斗柄亥指，就是说这颗星指向亥方，时入冬令，故称十月做斗柄亥指。"], ["日驭北行", "冬至后，日至南回归线复向北行，故称日驭北行。"], ["凛冽", "形容寒气猛烈。"]] },
+  { title: "近地思慕友人信", address: "某某老兄大鉴：", paragraphs: ["相距匪遥，而相会之难，一若云山万重，有以间我也。每念昔时斗酒持螯①，追随左右。欢娱之情，宛在目前。曾几何时，已室迩人遐矣。把臂②无期，寸心如结。引瞻光宇，亲炙③何时。公余有暇，尚祈时惠数行，毋使我终日倚槛也。临颖神驰。敬颂时祉。并候起居百益。"], sign: "弟×××手启　　月　日", notes: [["持螯", "螯音敖，蟹足的第一对，持螯引申为吃蟹。见《晋书·毕卓传》：“右手持酒，左手持蟹螯。”"], ["把臂", "交臂互持，表示亲密的意思。见《后汉书》：“别把臂言誓。”今人把会面叫做把臂。"], ["亲炙", "亲承教诲的意思。"]] },
+  { title: "远地思慕友人信", address: "某某先生阁下：", paragraphs: ["山川修阻，恨无缩地①之方。花月研辉，弥切伊人②之感。十年旧雨，万里睽违。瞻注云天，曷胜切怛③。遥想福祉享佳，与时俱进，定洽私颂。弟浪游燕北，怅望金台④；飘泊江南，感怀梅岭⑤。蜡三径以就荒，慨一身之将老，殊觉愧对故人也。把臂何时，徒深菀结⑥。聊便寄意，不尽所云。", "敬颂时绥，维希爱照。"], sign: "弟×××手启　　月　日", notes: [["缩地", "化远为近之意。见《神仙传》：“费长房有神术，能缩地脉，千里在目宛然。”"], ["伊人", "伊即他，有那个人的意思。见《诗经》：“所谓伊人，在水一方。”"], ["切怛", "悲痛之意。见《李陵书》：“只令人悲增切怛耳。”"], ["金台", "即黄金台，在北京东南。后人因慕燕昭王的黄金台，遂在这里筑台。金台夕照为北京八景之一。"], ["梅岭", "山名，在江西境，即大庾岭。因唐张九龄开凿新径，岭上多植梅，故得梅岭的名字。"], ["菀结", "菀音宛。菀结，团结的意思。"]] },
+  { title: "教师思慕同学信", address: "某某同学兄研右：", paragraphs: ["自睽道范，恒切心仪。比维文祉清嘉，履祺畅适，定洽颂忱。弟风尘奔走，衣食是谋。碌碌数年，一无表见。回溯往昔，风雨同床，赏奇析疑，其乐何极。而足下学贯中西，沟通新旧。莘莘学子，胥赖陶成①。以视弟之滥竽②讲斋，自误误人，贤不肖之相去为何如耶。近日校章有无变更，便中尚希惠我数行，以慰远系。专此敬请学安。"], sign: "弟×××谨启　　月　日", notes: [["陶成", "造就的意思。即造就人才，像陶泥那样能造成器物。"], ["滥竽", "没有才能而居其地位。"]] }
+];
+
 const lettersRoot = document.querySelector("#letters");
 const tocItems = document.querySelector("#toc-items");
 
@@ -365,6 +408,57 @@ greetings.forEach((letter, index) => {
   button.innerHTML = `<span>${number}</span>${letter.title.replace(/信$/, "")}`;
   tocItems.appendChild(button);
 });
+
+function renderLetterSection({ heading, slug, subtitle, english, items }) {
+  const tocHeading = document.createElement("div");
+  tocHeading.className = "toc-section";
+  tocHeading.textContent = heading;
+  tocItems.appendChild(tocHeading);
+
+  const [sectionNumber, sectionName] = heading.split(" · ");
+  const cover = document.createElement("section");
+  cover.className = "page section-cover-page";
+  cover.id = `${slug}-cover`;
+  cover.innerHTML = `<div class="section-cover-copy"><div class="section-no">${sectionNumber}</div><h2>${sectionName}</h2><p>${subtitle}</p></div>`;
+  lettersRoot.appendChild(cover);
+
+  const coverButton = document.createElement("button");
+  coverButton.className = "toc-link";
+  coverButton.dataset.target = cover.id;
+  coverButton.textContent = `${sectionNumber}卷首`;
+  tocItems.appendChild(coverButton);
+
+  items.forEach((letter, index) => {
+    const number = String(index + 1).padStart(2, "0");
+    const section = document.createElement("section");
+    section.className = "page letter-page";
+    section.id = `${slug}-${index + 1}`;
+    section.innerHTML = `
+      <p class="page-kicker">${sectionName} ${number} / ${String(items.length).padStart(2, "0")}</p>
+      <div class="letter-layout">
+        <article class="letter-original">
+          <div class="letter-heading"><span>${number}</span><div><small>${english}</small><h2>${letter.title}</h2></div></div>
+          <p class="address">${letter.address}</p>
+          ${letter.paragraphs.map(paragraph => `<p>${paragraph}</p>`).join("")}
+          ${letter.sign ? `<p class="signature">${letter.sign}</p>` : ""}
+        </article>
+        <aside class="annotations">
+          <div class="annotation-heading"><span>注</span><div><small>ANNOTATIONS</small><h3>原书注释</h3></div></div>
+          <ol>${letter.notes.map(([term, explanation]) => `<li><strong>${term}</strong><p>${explanation}</p></li>`).join("")}</ol>
+        </aside>
+      </div>`;
+    lettersRoot.appendChild(section);
+
+    const button = document.createElement("button");
+    button.className = "toc-link";
+    button.dataset.target = section.id;
+    button.innerHTML = `<span>${number}</span>${letter.title.replace(/信$/, "")}`;
+    tocItems.appendChild(button);
+  });
+}
+
+renderLetterSection({ heading: "第三节 · 邀约", slug: "invitation", subtitle: "小酌赏月 · 避暑赏菊 · 饯别远游", english: "INVITATION LETTER", items: invitations });
+renderLetterSection({ heading: "第四节 · 思慕", slug: "longing", subtitle: "四时怀友 · 远近相思 · 师友眷念", english: "LETTER OF REMEMBRANCE", items: longings });
 
 const book = document.querySelector("#book");
 const pages = [...book.querySelectorAll(".page")];
