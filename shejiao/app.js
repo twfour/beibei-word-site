@@ -468,7 +468,42 @@ function escapeHtml(text) {
   return text.replace(/[&<>"']/g, character => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;" })[character]);
 }
 
-function formatDocumentText(text) {
+function formatReferenceMaterial(text) {
+  const sectionMarker = "②郡望佳话";
+  const [calendarSource, surnameSource = ""] = text.split(sectionMarker);
+
+  function renderReferenceSection(title, source, dataStartPattern) {
+    const lines = source.replace(/^①岁序异名\s*/, "").split("\n").map(line => line.trim()).filter(Boolean);
+    const dataStart = lines.findIndex(line => dataStartPattern.test(line));
+    const proseLines = dataStart >= 0 ? lines.slice(0, dataStart) : lines;
+    const dataLines = dataStart >= 0 ? lines.slice(dataStart) : [];
+    let prose = "";
+    const proseBlocks = [];
+    proseLines.forEach(line => {
+      prose += line;
+      if (/[。！？]$/.test(line)) {
+        proseBlocks.push(`<p>${escapeHtml(prose)}</p>`);
+        prose = "";
+      }
+    });
+    if (prose) proseBlocks.push(`<p>${escapeHtml(prose)}</p>`);
+
+    return `
+      <section class="reference-section">
+        <h3><span>${title.slice(0, 1)}</span>${escapeHtml(title.slice(1))}</h3>
+        <div class="reference-intro">${proseBlocks.join("")}</div>
+        <div class="reference-rows">${dataLines.map(line => `<div class="reference-row">${escapeHtml(line)}</div>`).join("")}</div>
+      </section>`;
+  }
+
+  return `<div class="reference-material">
+    ${renderReferenceSection("①岁序异名", calendarSource, /^(岁干|岁支|春|夏|秋|冬)/)}
+    ${renderReferenceSection("②郡望佳话", surnameSource, /^(赵天水|[\u4e00-\u9fff]{1,4}\s*[\u4e00-\u9fff]{2,5}\s)/)}
+  </div>`;
+}
+
+function formatDocumentText(text, title = "") {
+  if (title === "寿文写作材料") return formatReferenceMaterial(text);
   const blocks = [];
   let paragraph = "";
   const flushParagraph = () => {
@@ -548,7 +583,7 @@ function renderDocumentSection({ heading, slug, subtitle, documents }) {
       <p class="page-kicker">${sectionName} ${number} / ${String(documents.length).padStart(2, "0")}</p>
       <article class="source-transcript">
         <div class="letter-heading"><span>${number}</span><div><small>DOCUMENT CATEGORY</small><h2>${documentItem.title}</h2></div></div>
-        <div class="source-lines document-content">${formatDocumentText(documentItem.text)}</div>
+        <div class="source-lines document-content">${formatDocumentText(documentItem.text, documentItem.title)}</div>
       </article>`;
     lettersRoot.appendChild(page);
 
