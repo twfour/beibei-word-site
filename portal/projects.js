@@ -57,14 +57,13 @@ window.QINYIBIN_PROJECTS = [
     category: "人文",
     url: "https://chinese.qinyibin.com/",
     domain: "chinese.qinyibin.com",
-    description: "七年级语文、初中写作、名著描写、经典阅读、高考作文与专题学习。",
+    description: "七年级语文、作文书架、名著描写、经典阅读、高考作文与专题学习。",
     color: "#ba7b13",
     subprojects: [
       ["名著描写", "https://chinese.qinyibin.com/mingzhu/"],
       ["经典阅读", "https://chinese.qinyibin.com/classic/"],
-      ["初中语文写作", "https://chinese.qinyibin.com/writing/"],
+      ["作文书架", "https://chinese.qinyibin.com/writing/"],
       ["长征专题", "https://chinese.qinyibin.com/changzheng/"],
-      ["高考作文训练", "https://chinese.qinyibin.com/gaokao/"],
       ["文言书信", "https://chinese.qinyibin.com/shejiao/"],
       ["话术红册", "https://chinese.qinyibin.com/dialogue/"],
       ["行为观察指南", "https://chinese.qinyibin.com/check/"]

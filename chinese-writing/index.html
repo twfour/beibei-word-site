@@ -3,66 +3,72 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="40道初中语文写作题：逐题审题、构思路线与高分示例。">
-  <meta name="theme-color" content="#7e3028">
-  <meta property="og:title" content="初中语文写作练习册 · 贝贝外刊">
+  <meta name="description" content="作文书架：初中作文、高中作文与王鼎钧《讲理》，三种互相补足的写作训练路径。">
+  <meta name="theme-color" content="#20160f">
+  <meta property="og:title" content="作文书架 · 贝贝外刊">
   <meta property="og:url" content="https://chinese.qinyibin.com/writing/">
-  <title>初中语文写作练习册 · 贝贝外刊</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="reviews.css">
+  <title>作文书架 · 贝贝外刊</title>
+  <link rel="stylesheet" href="library.css">
 </head>
-<body id="top">
-  <div class="read-progress" aria-hidden="true"><span id="read-progress"></span></div>
-  <header class="masthead">
-    <a href="https://chinese.qinyibin.com/">QINYIBIN · 语文</a>
-    <span>写作特刊 · 2026.10.30</span>
+<body>
+  <header class="topbar">
+    <a class="brand" href="https://chinese.qinyibin.com/">QINYIBIN · 语文</a>
+    <span>WRITING LIBRARY · 03 VOLUMES</span>
   </header>
 
   <main>
-    <section class="hero">
-      <p class="issue">JUNIOR CHINESE / ISSUE 01</p>
-      <div class="hero-grid">
-        <div>
-          <h1>把生活<br><em>写进纸上</em></h1>
-          <p class="lead">40 道初中语文写作题。不是背范文，而是看清题眼、找到一条写作路线，再用自己的细节落笔。</p>
-        </div>
-        <div class="seal" aria-label="四十道写作题"><strong>40</strong><span>道真题<br>逐题精讲</span></div>
+    <section class="intro">
+      <p class="eyebrow">作文 · 不是一条路</p>
+      <h1>作文书架</h1>
+      <p class="lede">从生活里的一个瞬间，到一篇文章的骨架，再到观点与证据的咬合。选一册，开始今天的写作。</p>
+      <div class="index-line" aria-label="书架内容"><span>叙事</span><i></i><span>思辨</span><i></i><span>讲理</span></div>
+    </section>
+
+    <section class="bookcase" aria-label="作文书架">
+      <div class="shelf-light" aria-hidden="true"></div>
+      <div class="books">
+        <a class="book book-junior" href="junior.html">
+          <span class="book-edge"></span>
+          <span class="book-kicker">JUNIOR · 01</span>
+          <strong>初中<br>作文</strong>
+          <span class="rule"></span>
+          <small>40 道真题<br>评分 · 深评 · 重构</small>
+          <b>把生活写进纸上</b>
+        </a>
+
+        <a class="book book-senior" href="https://chinese.qinyibin.com/gaokao/">
+          <span class="book-edge"></span>
+          <span class="book-kicker">SENIOR · 02</span>
+          <strong>高中<br>作文</strong>
+          <span class="rule"></span>
+          <small>审题 · 资料 · 提纲<br>阅卷 · 精修</small>
+          <b>从题目走向思想</b>
+        </a>
+
+        <a class="book book-jiangli" href="jiangli.html">
+          <span class="book-edge"></span>
+          <span class="book-kicker">WANG DINGJUN · 03</span>
+          <strong>讲理</strong>
+          <span class="author">王鼎钧</span>
+          <span class="rule"></span>
+          <small>八个核心思想<br>十八章方法地图</small>
+          <b>让观点站得住</b>
+        </a>
       </div>
-      <div class="hero-notes"><span>审题 / 找准题眼</span><span>构思 / 搭起骨架</span><span>落笔 / 写出细节</span></div>
+      <div class="shelf-board"><span></span></div>
+      <p class="shelf-note">点击书脊，翻开一册</p>
     </section>
 
-    <section class="toolbar" aria-label="题目筛选">
-      <label><span>检索题目</span><input id="search" type="search" placeholder="输入：成长、亲情、朋友……" autocomplete="off"></label>
-      <div id="filters" class="filters"></div>
-      <p id="result-count" aria-live="polite"></p>
-    </section>
-
-    <a class="student-work-feature" href="student-essay.html">
-      <span>NEW · 本人习作</span><strong>《读懂母亲的叮嘱》</strong>
-      <p>期中作文原文、手写原稿与 50 分制点评</p><i>阅读习作 →</i>
-    </a>
-    <a class="student-work-feature" href="jiangli.html">
-      <span>NEW · 作文四书 01</span><strong>王鼎钧《讲理》</strong>
-      <p>八个核心思想、论说文五层骨架与十八章方法地图</p><i>进入阅读页 →</i>
-    </a>
-
-    <div class="reading-layout">
-      <aside class="contents"><p>目录 CONTENTS</p><nav id="question-nav"></nav></aside>
-      <section id="question-list" class="question-list" aria-label="作文题目与示例">
-        <p class="loading">正在翻开练习册……</p>
-      </section>
-    </div>
-
-    <section class="epilogue">
-      <span>写作不是寻找漂亮话</span>
-      <h2>是把一个真实的瞬间，<br>写得让别人也能看见。</h2>
-      <a href="#top">回到页首 ↑</a>
+    <section class="guide">
+      <p>不知道从哪一本开始？</p>
+      <div>
+        <span><b>想写好故事</b>从初中作文开始</span>
+        <span><b>想练思辨表达</b>进入高中作文</span>
+        <span><b>想把道理讲透</b>翻开《讲理》</span>
+      </div>
     </section>
   </main>
-  <footer><span>贝贝外刊 · 中文写作实验室</span><span>Source / 2026年10月30日初中语文写作</span></footer>
-  <script src="materials.js"></script>
-  <script src="novel-rewrites.js"></script>
-  <script src="reviews.js"></script>
-  <script src="app.js"></script>
+
+  <footer><span>贝贝外刊 · 中文写作实验室</span><span>JUNIOR — SENIOR — ARGUMENT</span></footer>
 </body>
 </html>
