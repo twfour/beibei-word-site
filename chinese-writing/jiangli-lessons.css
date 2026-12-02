@@ -1,0 +1,34 @@
+.lessons-intro { max-width:760px; margin:-18px 0 32px; font-size:16px; line-height:1.9; color:#625b51; }
+.lesson-key { display:flex; gap:8px; margin-bottom:18px; }
+.lesson-key span { padding:6px 10px; border:1px solid var(--line); font:10px "DM Mono",monospace; color:var(--muted); }
+.lesson-list { border-top:1px solid var(--ink); }
+.lesson { border-bottom:1px solid var(--line); }
+.lesson summary { list-style:none; display:grid; grid-template-columns:58px 1fr auto; align-items:center; gap:18px; padding:24px 8px; cursor:pointer; }
+.lesson summary::-webkit-details-marker { display:none; }
+.lesson-no { font:22px Georgia,serif; color:var(--red); }
+.lesson-title { display:flex; align-items:baseline; gap:18px; }
+.lesson-title b { font-size:21px; }
+.lesson-title small { font-size:13px; color:var(--muted); }
+.lesson-action { font:10px "DM Mono",monospace; letter-spacing:.1em; color:var(--red); }
+.lesson-action::after { content:" +"; }
+.lesson[open] .lesson-action::after { content:" −"; }
+.lesson[open] summary { background:#e5ded1; }
+.lesson-body { padding:30px 34px 38px 66px; background:var(--white); box-shadow:inset 4px 0 var(--red); }
+.lesson-body section>i { display:block; margin-bottom:9px; font:10px "DM Mono",monospace; letter-spacing:.12em; color:var(--red); font-style:normal; }
+.lesson-body p { margin:0; font-size:14px; line-height:1.9; color:#514b42; }
+.scene { max-width:800px; margin-bottom:22px; }
+.revision { display:grid; grid-template-columns:1fr 32px 1fr; align-items:stretch; margin-bottom:22px; }
+.revision section { padding:22px; border:1px solid var(--line); background:#f4f0e7; }
+.revision>span { align-self:center; text-align:center; color:var(--red); }
+.lesson-bottom { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+.lesson-bottom section { padding-top:18px; border-top:1px solid var(--line); }
+.lesson-bottom .try { padding:18px 20px; background:#efe4d5; border-top:3px solid var(--red); }
+@media (max-width:600px) {
+  .lesson-key { overflow-x:auto; }
+  .lesson summary { grid-template-columns:42px 1fr; padding:20px 4px; }
+  .lesson-title { display:grid; gap:4px; }
+  .lesson-action { display:none; }
+  .lesson-body { padding:24px 18px 28px; }
+  .revision,.lesson-bottom { grid-template-columns:1fr; }
+  .revision>span { transform:rotate(90deg); padding:6px; }
+}
