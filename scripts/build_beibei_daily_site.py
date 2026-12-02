@@ -29,6 +29,36 @@ POS_ATOM_PATTERN = r"(?:n|v|adj|adv|prep|phr|conj|exclamation|abbr)"
 POS_PATTERN = rf"{POS_ATOM_PATTERN}(?:\.(?:,\s*|\s+){POS_ATOM_PATTERN})*"
 
 TOOLTIP_OVERRIDES_BY_DATE: dict[str, dict[str, str]] = {
+    "20261202": {
+        "popularize": "推广；普及",
+        "decamp": "离开；迁往别处",
+        "unveil": "发布；推出",
+        "regulator": "监管机构",
+        "component": "零部件",
+        "commuter": "通勤的；通勤者",
+        "accelerate": "加速",
+        "objection": "异议；反对意见",
+        "element": "一点；部分",
+        "dismiss": "不当回事；不予考虑",
+        "plague": "长期困扰",
+        "cozy": "安逸而缺少竞争的",
+        "insurgent": "新兴挑战者",
+        "crash": "猛然闯入",
+        "cede": "让出；放弃控制权",
+        "lucrative": "利润丰厚的",
+    },
+    "20261201": {
+        "moderate": "变温和；使缓和",
+        "render": "使变得",
+        "surge": "激增；猛增",
+        "aggressive": "激进的；强硬的",
+        "marginal": "边缘的；无足轻重的",
+        "revive": "再次兴起",
+        "pledge": "正式承诺",
+        "plague": "长期困扰",
+        "respectable": "体面的；尚可的",
+        "eject": "赶下台；赶出",
+    },
     "20261130": {
         "file": "申报；提交（税务）",
     },
@@ -416,6 +446,17 @@ TRANSLATION_OVERRIDES_BY_DATE: dict[str, list[str]] = {
 # Tight source-text repairs for PDF page markers, broken hyphenation and
 # quotation marks that survive the generic paragraph cleanup.
 ORIGINAL_REPLACEMENTS_BY_DATE: dict[str, dict[str, str]] = {
+    "20261201": {
+        "Until the day of Spain’s general election Pedro Sánchez, the Socialist prime minister, was insisting that he could defy the polls and pull off a victory. He could not. On November 29th Spain voted to move firmly to the right, ending eight years of government by Mr Sánchez. With the final results now called, the centre-right People’s Party (PP) of Alberto Núñez Feijóo won 132 seats,": (
+            "Until the day of Spain’s general election Pedro Sánchez, the Socialist prime minister, "
+            "was insisting that he could defy the polls and pull off a victory. He could not. On "
+            "November 29th Spain voted to move firmly to the right, ending eight years of "
+            "government by Mr Sánchez. With the final results now called, the centre-right People’s "
+            "Party (PP) of Alberto Núñez Feijóo won 132 seats, with the populist-right Vox winning "
+            "52. If, as seems certain, those parties enter a coalition, they will have a clear majority "
+            "in parliament’s 350-seat lower house, given that Socialists won 116 seats."
+        ),
+    },
     "20261130": {
         "They may try to kill you. Anthropic": "They may try to kill you.",
     },
@@ -4330,6 +4371,8 @@ LAYOUT_TRANSLATION_PARAGRAPHS: dict[str, set[int]] = {
     "20261104": set(range(1, 100)),
     "20261128": set(range(1, 100)),
     "20261130": set(range(1, 100)),
+    "20261201": set(range(1, 100)),
+    "20261202": set(range(1, 100)),
 }
 
 

@@ -1,3 +1,301 @@
+const december2Exercises = [
+  {
+    chinese: "中国已经在多个产业取得领先，航空业可能会成为下一个。",
+    answer: "China has taken the lead in several industries, and aviation may be next.",
+    core: "take the lead",
+    meaning: "取得领先",
+    vocabulary: [
+      { word: "lead", ipa: "/liːd/", meaning: "领先地位" },
+      { word: "industry", ipa: "/ˈɪndəstri/", meaning: "产业；行业" },
+      { word: "aviation", ipa: "/ˌeɪviˈeɪʃn/", meaning: "航空业" }
+    ],
+    keywords: "中国 China · 已经取得领先 has taken the lead · 多个产业 several industries · 航空业 aviation · 可能是下一个 may be next",
+    frame: "China has taken the lead in ..., and ... may be next.",
+    note: "现在完成时表示已经取得并延续至今的结果；and 连接进一步判断。",
+    analysis: "分句 A 是 China + has taken + the lead；in several industries 说明范围。分句 B 是 aviation + may be + next。",
+    syntaxDiagram: { label: "句子结构图", note: "and 连接两个并列分句", mainLabel: "分句 A", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "China", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "has taken", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "the lead in several industries", kind: "noun" }] }
+    ], branches: [{ kind: "parallel", label: "分句 B", relation: "and · 递进", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "aviation", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "系动词", tokens: [{ text: "may be", kind: "verb" }] },
+      { type: "object", mark: "P", label: "表语", tokens: [{ text: "next", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "完成时", href: "/grammar/chapter-15.html#perfect" }, { label: "并列结构", href: "/grammar/chapter-13.html#parallel" }],
+    source: "China has learned and then dominated technology after technology first developed or popularized in Europe ... Now, European planemakers are worried that Beijing is coming for aviation."
+  },
+  {
+    chinese: "CE-25A最多可搭载19名乘客，但仍需要获得安全认证。",
+    answer: "The CE-25A can carry up to 19 passengers, but it still needs safety approval.",
+    core: "up to",
+    meaning: "多达；最多",
+    vocabulary: [
+      { word: "passenger", ipa: "/ˈpæsɪndʒər/", meaning: "乘客" },
+      { word: "approval", ipa: "/əˈpruːvəl/", meaning: "批准；认证" },
+      { word: "carry", ipa: "/ˈkæri/", meaning: "搭载；运送" }
+    ],
+    keywords: "CE-25A the CE-25A · 最多搭载 can carry up to · 19名乘客 19 passengers · 但是 but · 仍需要 still needs · 安全认证 safety approval",
+    frame: "The ... can carry up to ..., but it still needs ...",
+    note: "can 后接动词原形；but 把飞机能力与尚未完成的要求连接起来。",
+    analysis: "两组 SVO：The CE-25A + can carry + passengers；it + needs + safety approval。",
+    syntaxDiagram: { label: "句子结构图", note: "but 连接能力与限制", mainLabel: "分句 A", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "The CE-25A", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "can carry", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "up to 19 passengers", kind: "noun" }] }
+    ], branches: [{ kind: "parallel", label: "分句 B", relation: "but · 转折", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "it", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "still needs", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "safety approval", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "情态动词", href: "/grammar/chapter-08.html#modal" }, { label: "并列与转折", href: "/grammar/chapter-13.html#logic" }],
+    source: "But with the capacity to carry 19 passengers ... COMAC has applied for a type certificate from China’s aviation regulator."
+  },
+  {
+    chinese: "如果中国把电池技术用于飞机，欧洲制造商可能会依赖中国零部件。",
+    answer: "If China applies its battery technology to aircraft, European manufacturers may depend on Chinese components.",
+    core: "apply ... to ...",
+    meaning: "把……应用于……",
+    vocabulary: [
+      { word: "aircraft", ipa: "/ˈerkræft/", meaning: "飞机；航空器" },
+      { word: "manufacturer", ipa: "/ˌmænjuˈfæktʃər/", meaning: "制造商" },
+      { word: "component", ipa: "/kəmˈpoʊnənt/", meaning: "零部件" }
+    ],
+    keywords: "如果 if · 中国 China · 应用电池技术 applies its battery technology · 飞机 to aircraft · 欧洲制造商 European manufacturers · 可能依赖 may depend on · 中国零部件 Chinese components",
+    frame: "If ... applies ... to ..., ... may depend on ...",
+    note: "if 从句用一般现在时，主句用 may 表示可能结果。",
+    analysis: "if 从句是 China + applies + technology；主句是 European manufacturers + may depend on + components。",
+    syntaxDiagram: { label: "句子结构图", note: "if 条件状语从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "European manufacturers", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "may depend on", kind: "verb" }] },
+      { type: "object", mark: "O", label: "介词宾语", tokens: [{ text: "Chinese components", kind: "noun" }] }
+    ], branches: [{ kind: "embedded", label: "if · 条件从句", relation: "说明发生依赖的条件", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "China", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "applies", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "its battery technology to aircraft", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "条件状语从句", href: "/grammar/chapter-12.html#adverbial" }, { label: "介词搭配", href: "/grammar/chapter-06.html#phrase" }],
+    source: "If Chinese suppliers can apply that battery expertise to aircraft technology, European manufacturers may soon find themselves relying on Chinese know-how and components."
+  },
+  {
+    chinese: "中国既拥有庞大的国内市场，也能为航空业提供充足资金。",
+    answer: "China has both a huge home market and enough capital to support its aviation industry.",
+    core: "both ... and ...",
+    meaning: "既……又……",
+    vocabulary: [
+      { word: "capital", ipa: "/ˈkæpɪtəl/", meaning: "资金；资本" },
+      { word: "support", ipa: "/səˈpɔːrt/", meaning: "支持" },
+      { word: "home market", ipa: "/ˌhoʊm ˈmɑːrkɪt/", meaning: "国内市场" }
+    ],
+    keywords: "中国 China · 既有 has both · 庞大国内市场 a huge home market · 又有 and · 充足资金 enough capital · 支持航空业 to support its aviation industry",
+    frame: "China has both ... and enough ... to ...",
+    note: "both ... and ... 连接两个并列宾语；不定式说明资金用途。",
+    analysis: "主干是 China + has + 两个并列宾语；to support... 后置说明 capital 的用途。",
+    syntaxDiagram: { label: "句子结构图", note: "SVO · 并列宾语", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "China", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "has", kind: "verb" }] },
+      { type: "object", mark: "O", label: "并列宾语", tokens: [{ text: "both a huge home market", kind: "noun" }, { text: "and enough capital", kind: "noun" }, { text: "to support its aviation industry", kind: "marker" }] }
+    ] },
+    grammarLinks: [{ label: "并列结构", href: "/grammar/chapter-13.html#parallel" }, { label: "非谓语的岗位", href: "/grammar/chapter-14.html#jobs" }],
+    source: "It will be the world’s largest market for new planes over the next 20 years ... Beijing will make sure there is unlimited capital available for the industry as it develops."
+  },
+  {
+    chinese: "波音和空客长期受到生产延误与创新不足的困扰。",
+    answer: "Boeing and Airbus have long been troubled by production delays and a lack of innovation.",
+    core: "be troubled by",
+    meaning: "受到……困扰",
+    vocabulary: [
+      { word: "production delay", ipa: "/prəˈdʌkʃn dɪˈleɪ/", meaning: "生产延误" },
+      { word: "innovation", ipa: "/ˌɪnəˈveɪʃn/", meaning: "创新" },
+      { word: "lack", ipa: "/læk/", meaning: "缺乏" }
+    ],
+    keywords: "波音和空客 Boeing and Airbus · 长期 have long · 受到困扰 been troubled by · 生产延误 production delays · 创新不足 a lack of innovation",
+    frame: "... have long been troubled by ... and ...",
+    note: "have been troubled 是现在完成时的被动语态，表示问题持续至今。",
+    analysis: "并列主语 Boeing and Airbus 搭配 have；by 后接两个并列的困扰来源。",
+    syntaxDiagram: { label: "句子结构图", note: "现在完成时被动语态", parts: [
+      { type: "subject", mark: "S", label: "并列主语", tokens: [{ text: "Boeing and Airbus", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "have long been troubled by", kind: "verb" }] },
+      { type: "object", mark: "O", label: "介词宾语", tokens: [{ text: "production delays", kind: "noun" }, { text: "and a lack of innovation", kind: "noun" }] }
+    ] },
+    grammarLinks: [{ label: "完成时", href: "/grammar/chapter-15.html#perfect" }, { label: "被动语态", href: "/grammar/chapter-16.html#state" }],
+    source: "Both companies have been plagued by production delays. Likewise, there are few signs of new models, let alone innovations in electric or supersonic planes."
+  },
+  {
+    chinese: "西方不能失去这一关键产业，因此必须尽快采取行动。",
+    answer: "The West cannot lose this critical industry, so it must act as soon as possible.",
+    core: "as soon as possible",
+    meaning: "尽快",
+    vocabulary: [
+      { word: "critical", ipa: "/ˈkrɪtɪkəl/", meaning: "关键的；极其重要的" },
+      { word: "lose", ipa: "/luːz/", meaning: "失去" },
+      { word: "act", ipa: "/ækt/", meaning: "采取行动" }
+    ],
+    keywords: "西方 the West · 不能失去 cannot lose · 关键产业 critical industry · 因此 so · 必须行动 must act · 尽快 as soon as possible",
+    frame: "The West cannot lose ..., so it must act ...",
+    note: "so 连接原因和结果；must 后接动词原形。",
+    analysis: "分句 A 说明不能承受的损失；so 引出分句 B 的必要行动。",
+    syntaxDiagram: { label: "句子结构图", note: "so 连接因果并列句", mainLabel: "原因", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "The West", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "cannot lose", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "this critical industry", kind: "noun" }] }
+    ], branches: [{ kind: "parallel", label: "结果", relation: "so · 因此", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "it", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "must act", kind: "verb" }] },
+      { type: "object", mark: "A", label: "状语", tokens: [{ text: "as soon as possible", kind: "marker" }] }
+    ] }] },
+    grammarLinks: [{ label: "因果关系", href: "/grammar/chapter-13.html#logic" }, { label: "情态动词", href: "/grammar/chapter-08.html#modal" }],
+    source: "The West can’t afford to cede control of such a critical industry ... Whatever the solution is, the West needs to start on it soon."
+  }
+];
+
+const december1Exercises = [
+  {
+    chinese: "西班牙选民结束了桑切斯长达八年的执政。",
+    answer: "Spanish voters ended Sánchez's eight years in power.",
+    core: "end ... years in power",
+    meaning: "结束……年的执政",
+    vocabulary: [
+      { word: "voter", ipa: "/ˈvoʊtər/", meaning: "选民" },
+      { word: "end", ipa: "/end/", meaning: "结束" },
+      { word: "in power", ipa: "/ɪn ˈpaʊər/", meaning: "执政；掌权" }
+    ],
+    keywords: "西班牙选民 Spanish voters · 结束了 ended · 桑切斯的 Sánchez's · 八年执政 eight years in power",
+    frame: "... voters ended ... years in power.",
+    note: "一般过去时概括已经结束的选举结果；所有格说明是谁执政。",
+    analysis: "这是标准 SVO：Spanish voters（S）+ ended（V）+ Sánchez's eight years in power（O）。",
+    syntaxDiagram: { label: "句子结构图", note: "简单句 · SVO", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Spanish voters", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "ended", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "Sánchez's eight years in power", kind: "noun" }] }
+    ] },
+    grammarLinks: [{ label: "五种基本句型", href: "/grammar/chapter-09.html#five" }, { label: "一般过去时", href: "/grammar/chapter-15.html#past" }],
+    source: "On November 29th Spain voted to move firmly to the right, ending eight years of government by Mr Sánchez."
+  },
+  {
+    chinese: "人民党与呼声党合计拥有足够席位，可以组成多数政府。",
+    answer: "The PP and Vox have enough seats to form a majority government.",
+    core: "enough ... to ...",
+    meaning: "有足够的……做……",
+    vocabulary: [
+      { word: "seat", ipa: "/siːt/", meaning: "议席" },
+      { word: "form", ipa: "/fɔːrm/", meaning: "组成；组建" },
+      { word: "majority", ipa: "/məˈdʒɔːrəti/", meaning: "多数" }
+    ],
+    keywords: "人民党与呼声党 the PP and Vox · 拥有 have · 足够席位 enough seats · 组成 to form · 多数政府 a majority government",
+    frame: "... have enough ... to form ...",
+    note: "enough + 名词 + to do 表示数量足以完成某事。",
+    analysis: "主干是 The PP and Vox + have + enough seats；to form... 说明这些席位能够实现的结果。",
+    syntaxDiagram: { label: "句子结构图", note: "SVO · 不定式说明结果", parts: [
+      { type: "subject", mark: "S", label: "并列主语", tokens: [{ text: "The PP and Vox", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "have", kind: "verb" }] },
+      { type: "object", mark: "O+C", label: "宾语 + 补充", tokens: [{ text: "enough seats", kind: "noun" }, { text: "to form a majority government", kind: "marker" }] }
+    ] },
+    grammarLinks: [{ label: "非谓语的岗位", href: "/grammar/chapter-14.html#jobs" }, { label: "主谓一致", href: "/grammar/chapter-08.html#agreement" }],
+    source: "If, as seems certain, those parties enter a coalition, they will have a clear majority in parliament’s 350-seat lower house."
+  },
+  {
+    chinese: "人民党需要依靠呼声党，这使西班牙进入未知领域。",
+    answer: "The PP must depend on Vox, which takes Spain into unknown territory.",
+    core: "depend on",
+    meaning: "依靠；依赖",
+    vocabulary: [
+      { word: "depend", ipa: "/dɪˈpend/", meaning: "依靠；依赖" },
+      { word: "territory", ipa: "/ˈterətɔːri/", meaning: "领域；局面" },
+      { word: "unknown", ipa: "/ˌʌnˈnoʊn/", meaning: "未知的" }
+    ],
+    keywords: "人民党 the PP · 必须依靠 must depend on · 呼声党 Vox · 这 which · 使西班牙进入 takes Spain into · 未知领域 unknown territory",
+    frame: "... must depend on ..., which takes ... into ...",
+    note: "which 引出非限制性定语从句，补充说明前面整个事实的结果。",
+    analysis: "主句是 The PP + must depend on + Vox；which 从句以整个主句事实为先行内容。",
+    syntaxDiagram: { label: "句子结构图", note: "which 补充说明结果", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "The PP", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "must depend on", kind: "verb" }] },
+      { type: "object", mark: "O", label: "介词宾语", tokens: [{ text: "Vox", kind: "noun" }] }
+    ], branches: [{ kind: "embedded", label: "which · 补充从句", relation: "说明前述事实的结果", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "which", kind: "link" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "takes", kind: "verb" }] },
+      { type: "object", mark: "O+A", label: "宾语 + 方向", tokens: [{ text: "Spain", kind: "noun" }, { text: "into unknown territory", kind: "marker" }] }
+    ] }] },
+    grammarLinks: [{ label: "定语从句", href: "/grammar/chapter-12.html#relative" }, { label: "介词搭配", href: "/grammar/chapter-06.html#phrase" }],
+    source: "Their dependence on Vox to reach a majority means the country is moving into the unknown."
+  },
+  {
+    chinese: "两党都想收紧移民管控，但在具体方法上存在分歧。",
+    answer: "Both parties want tighter immigration controls, but they disagree on the methods.",
+    core: "disagree on",
+    meaning: "在……问题上有分歧",
+    vocabulary: [
+      { word: "immigration", ipa: "/ˌɪmɪˈɡreɪʃn/", meaning: "移民" },
+      { word: "tighter", ipa: "/ˈtaɪtər/", meaning: "更严格的" },
+      { word: "method", ipa: "/ˈmeθəd/", meaning: "方法" }
+    ],
+    keywords: "两党 both parties · 想要 want · 更严格的移民管控 tighter immigration controls · 但是 but · 有分歧 disagree · 方法上 on the methods",
+    frame: "Both parties want ..., but they disagree on ...",
+    note: "but 连接共同目标与具体分歧；disagree on 后接争议事项。",
+    analysis: "分句 A 是 Both parties + want + controls；分句 B 是 they + disagree on + the methods。",
+    syntaxDiagram: { label: "句子结构图", note: "but 连接共识与分歧", mainLabel: "共识", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Both parties", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "want", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "tighter immigration controls", kind: "noun" }] }
+    ], branches: [{ kind: "parallel", label: "分歧", relation: "but · 转折", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "they", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "disagree on", kind: "verb" }] },
+      { type: "object", mark: "O", label: "介词宾语", tokens: [{ text: "the methods", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "并列与转折", href: "/grammar/chapter-13.html#logic" }, { label: "介词搭配", href: "/grammar/chapter-06.html#phrase" }],
+    source: "The PP and Vox agree on tightening controls on immigration ... though not by how much or with what methods."
+  },
+  {
+    chinese: "新政府必须在减税、国防开支和住房建设之间取得平衡。",
+    answer: "The new government must balance tax cuts, defence spending and housebuilding.",
+    core: "balance ...",
+    meaning: "平衡……",
+    vocabulary: [
+      { word: "tax cut", ipa: "/ˈtæks kʌt/", meaning: "减税" },
+      { word: "defence spending", ipa: "/dɪˈfens ˌspendɪŋ/", meaning: "国防开支" },
+      { word: "housebuilding", ipa: "/ˈhaʊsˌbɪldɪŋ/", meaning: "住房建设" }
+    ],
+    keywords: "新政府 the new government · 必须平衡 must balance · 减税 tax cuts · 国防开支 defence spending · 住房建设 housebuilding",
+    frame: "The new government must balance ..., ... and ...",
+    note: "must 后接动词原形；三个名词短语并列作宾语。",
+    analysis: "这是 SVO：The new government + must balance + 三个并列宾语。",
+    syntaxDiagram: { label: "句子结构图", note: "简单句 · 三项并列宾语", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "The new government", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "must balance", kind: "verb" }] },
+      { type: "object", mark: "O", label: "并列宾语", tokens: [{ text: "tax cuts", kind: "noun" }, { text: "defence spending", kind: "noun" }, { text: "and housebuilding", kind: "noun" }] }
+    ] },
+    grammarLinks: [{ label: "情态动词", href: "/grammar/chapter-08.html#modal" }, { label: "并列结构", href: "/grammar/chapter-13.html#parallel" }],
+    source: "It will be a balancing act ... The PP wants to cut taxes ... But it is committed to spending more on defence ... Mr Feijóo has pledged to build 1m homes in four years."
+  },
+  {
+    chinese: "桑切斯可能继续领导社会党，但地方选举将决定他的政治前途。",
+    answer: "Sánchez may continue to lead the Socialist Party, but local elections will decide his political future.",
+    core: "continue to",
+    meaning: "继续做……",
+    vocabulary: [
+      { word: "continue", ipa: "/kənˈtɪnjuː/", meaning: "继续" },
+      { word: "local election", ipa: "/ˈloʊkəl ɪˈlekʃn/", meaning: "地方选举" },
+      { word: "political future", ipa: "/pəˈlɪtɪkəl ˈfjuːtʃər/", meaning: "政治前途" }
+    ],
+    keywords: "桑切斯 Sánchez · 可能继续 may continue to · 领导社会党 lead the Socialist Party · 但是 but · 地方选举 local elections · 将决定 will decide · 政治前途 his political future",
+    frame: "... may continue to ..., but ... will decide ...",
+    note: "may 表示可能，will 表示未来结果；but 连接暂时状态与后续考验。",
+    analysis: "两组 SVO：Sánchez + may continue to lead + the party；local elections + will decide + his future。",
+    syntaxDiagram: { label: "句子结构图", note: "but 连接现在可能与未来考验", mainLabel: "当前", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Sánchez", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "may continue to lead", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "the Socialist Party", kind: "noun" }] }
+    ], branches: [{ kind: "parallel", label: "未来", relation: "but · 转折", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "local elections", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "will decide", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "his political future", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "情态动词", href: "/grammar/chapter-08.html#modal" }, { label: "并列与转折", href: "/grammar/chapter-13.html#logic" }],
+    source: "Mr Sánchez seems unlikely to follow the example of past Socialist leaders, who resigned as party leader after losing an election ... regional and local elections, scheduled for May."
+  }
+];
+
 const november30Exercises = [
   {
     chinese: "Anthropic 成立不足六年，估值却已经超过一万亿美元。",
@@ -2138,6 +2436,22 @@ const november13Exercises = [
 ];
 
 const translationProcesses = {
+  "20261202": [
+    { grammar: "用现在完成时概括已经取得的成果；and 连接进一步判断。", words: "take the lead（取得领先）、industry（产业）、aviation（航空业）。", order: "先写中国已经在哪些领域领先，再写航空业可能成为下一个。" },
+    { grammar: "can 表示能力；but 连接已有能力与尚待完成的认证。", words: "carry up to（最多搭载）、passenger（乘客）、safety approval（安全认证）。", order: "先写飞机最多能搭载多少人，再转折写它仍需要安全认证。" },
+    { grammar: "真实条件句中 if 从句用一般现在时，主句用 may 表示可能结果。", words: "apply...to...（把……应用于……）、aircraft（飞机）、depend on（依赖）、component（零部件）。", order: "先写中国应用电池技术这一条件，再写欧洲制造商可能面临的依赖。" },
+    { grammar: "both...and...连接两个并列宾语；不定式说明资金用途。", words: "home market（国内市场）、capital（资金）、support（支持）。", order: "先写中国拥有国内市场，再并列写支持航空业的资金。" },
+    { grammar: "用现在完成时的被动语态表示问题一直持续到现在。", words: "be troubled by（受到……困扰）、production delay（生产延误）、a lack of innovation（创新不足）。", order: "先写波音和空客作并列主语，再列出两项长期问题。" },
+    { grammar: "so 连接原因与结果；must 后接动词原形。", words: "critical industry（关键产业）、act（采取行动）、as soon as possible（尽快）。", order: "先写西方不能失去什么，再用 so 写必须采取的行动。" }
+  ],
+  "20261201": [
+    { grammar: "用一般过去时概括已经完成的选举结果。", words: "voter（选民）、end（结束）、in power（执政）。", order: "先写西班牙选民，再写他们结束了谁的多年执政。" },
+    { grammar: "enough + 名词 + to do 表示数量足以完成某事。", words: "seat（议席）、form（组建）、majority government（多数政府）。", order: "先写两党拥有足够席位，再用不定式写能够组成的政府。" },
+    { grammar: "which 引出非限制性定语从句，补充说明整个主句带来的结果。", words: "depend on（依靠）、unknown territory（未知领域）。", order: "先写人民党必须依靠呼声党，再补充这一事实把西班牙带向何处。" },
+    { grammar: "but 连接共同目标与具体分歧；disagree on 后接争议事项。", words: "tighter immigration controls（更严格的移民管控）、method（方法）。", order: "先写两党的共同目标，再转折写它们在哪方面意见不同。" },
+    { grammar: "must 后接动词原形；三个名词短语并列作宾语。", words: "tax cut（减税）、defence spending（国防开支）、housebuilding（住房建设）。", order: "先写新政府必须平衡，再依次列出三项任务。" },
+    { grammar: "may 表示可能，will 表示未来结果；but 连接暂时状态与后续考验。", words: "continue to（继续）、local election（地方选举）、political future（政治前途）。", order: "先写桑切斯可能继续任职，再写什么将决定他的前途。" }
+  ],
   "20261130": [
     { grammar: "用 yet 连接两个主系表分句，突出公司年龄与估值的反差。", words: "less than six years old（不足六年）、be worth（价值为）、one trillion dollars（一万亿美元）。", order: "先写公司年龄，再用 yet 转向它已经达到的估值。" },
     { grammar: "用 may be 表示谨慎判断；parallel to 说明与谁相似。", words: "historical（历史上的）、closest（最接近的）、parallel（参照物）。", order: "先确定东印度公司作主语，再写判断和比较对象。" },
@@ -3194,6 +3508,24 @@ const november3Exercises = [
 
 const issues = [
   {
+    date: "20261202",
+    displayDate: "2026.12.02",
+    title: "电动飞机起飞，<br>航空竞赛重启",
+    optionTitle: "电动飞机起飞，航空竞赛重启",
+    summary: "用6句话理解中国如何把电池与制造优势带入航空业，以及欧美为何必须尽快回应。",
+    storageKey: "beibei-translation-20261202-v1",
+    exercises: december2Exercises
+  },
+  {
+    date: "20261201",
+    displayDate: "2026.12.01",
+    title: "西班牙右转，<br>桑切斯落幕",
+    optionTitle: "西班牙右转，桑切斯落幕",
+    summary: "用6句话梳理西班牙大选结果、右翼联合政府的政策分歧，以及桑切斯接下来的政治考验。",
+    storageKey: "beibei-translation-20261201-v1",
+    exercises: december1Exercises
+  },
+  {
     date: "20261130",
     displayDate: "2026.11.30",
     title: "万亿巨头，<br>历史警钟",
@@ -3412,6 +3744,15 @@ const issues = [
 ];
 
 const coreExamples = {
+  "take the lead": { sentence: "Our team took the lead in the second half.", translation: "我们队在下半场取得了领先。" },
+  "up to": { sentence: "The hall can hold up to 500 people.", translation: "这个大厅最多可容纳500人。" },
+  "apply ... to ...": { sentence: "We can apply this method to other problems.", translation: "我们可以把这个方法应用到其他问题上。" },
+  "be troubled by": { sentence: "The town has long been troubled by traffic jams.", translation: "这座城镇长期受到交通拥堵的困扰。" },
+  "as soon as possible": { sentence: "Please return the book as soon as possible.", translation: "请尽快归还这本书。" },
+  "end ... years in power": { sentence: "The election ended the party's ten years in power.", translation: "这次选举结束了该党十年的执政。" },
+  "enough ... to ...": { sentence: "We have enough time to finish the task.", translation: "我们有足够时间完成任务。" },
+  "disagree on": { sentence: "The two groups disagree on the best solution.", translation: "两个小组在最佳解决方案上意见不一。" },
+  "balance ...": { sentence: "Students need to balance study and rest.", translation: "学生需要平衡学习与休息。" },
   "be worth more than": { sentence: "The old painting is worth more than we expected.", translation: "这幅古画的价值比我们预想的更高。" },
   "a parallel to": { sentence: "This event has a clear parallel to an earlier crisis.", translation: "这件事与早先的一场危机有明显的相似之处。" },
   "not only ... but also ...": { sentence: "The club not only reads books but also performs plays.", translation: "这个社团不仅读书，还会表演戏剧。" },

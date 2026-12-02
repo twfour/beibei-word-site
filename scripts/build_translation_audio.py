@@ -24,7 +24,7 @@ OUTPUT_DIR = ROOT / "translation" / "audio"
 def exercises_by_date(source: str) -> dict[str, list[dict[str, object]]]:
     blocks: dict[str, list[dict[str, object]]] = {}
     for name, body in re.findall(
-        r"const (november\d+Exercises) = \[(.*?)\n\];",
+        r"const ([a-z]+\d+Exercises) = \[(.*?)\n\];",
         source,
         re.S,
     ):
@@ -57,7 +57,7 @@ def exercises_by_date(source: str) -> dict[str, list[dict[str, object]]]:
 
     result: dict[str, list[dict[str, object]]] = {}
     for date, name in re.findall(
-        r'date:\s*"(\d{8})".*?exercises:\s*(november\d+Exercises)',
+        r'date:\s*"(\d{8})".*?exercises:\s*([a-z]+\d+Exercises)',
         source,
         re.S,
     ):
