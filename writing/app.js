@@ -97,14 +97,14 @@ questions.forEach((q,index)=>{
   article.dataset.search=`${q.cat} ${q.title} ${q.prompt} ${q.model}`.toLowerCase(); article.dataset.category=q.cat;
   article.innerHTML=`<div class="card-head"><span class="number">${number}</span><div><p class="category">${escapeHtml(q.cat)} / PET WRITING</p><h2>${escapeHtml(q.title)}</h2></div></div><div class="brief"><p class="prompt">${escapeHtml(q.prompt)}</p><div class="requirements">${q.req.map(item=>`<span>${escapeHtml(item)}</span>`).join('')}</div></div><div class="answer-wrap"><button class="answer-toggle" type="button" aria-expanded="true" aria-controls="answer-${index+1}"><span>PET 级写作范例</span><span><small>MODEL ANSWER</small> <i>＋</i></span></button><div class="answer" id="answer-${index+1}"><p class="model">${escapeHtml(q.model)}</p><div class="answer-foot"><div class="phrases">${q.phrases.map(item=>`<span>${escapeHtml(item)}</span>`).join('')}</div><button class="copy" type="button">COPY 范文</button></div></div></div>`;
   list.append(article);
-  nav.insertAdjacentHTML('beforeend',`<a href="#q${index+1}" aria-label="第${index+1}题">${number}</a>`);
+  nav.insertAdjacentHTML('beforeend',`<a href="#q${index+1}" data-question="q${index+1}" aria-label="第${index+1}题：${escapeHtml(q.title)}"><span class="rail-number">${number}</span><span class="rail-title">${escapeHtml(q.title)}</span></a>`);
 });
 
 categories.forEach((cat,index)=>filters.insertAdjacentHTML('beforeend',`<button class="filter${index===0?' active':''}" type="button" data-category="${cat}">${cat}</button>`));
 
 function applyFilters(){
   const query=search.value.trim().toLowerCase(); let visible=0;
-  document.querySelectorAll('.question-card').forEach(card=>{const show=(activeCategory==='全部'||card.dataset.category===activeCategory)&&(!query||card.dataset.search.includes(query));card.hidden=!show;if(show)visible++});
+  document.querySelectorAll('.question-card').forEach(card=>{const show=(activeCategory==='全部'||card.dataset.category===activeCategory)&&(!query||card.dataset.search.includes(query));card.hidden=!show;const navLink=nav.querySelector(`[data-question="${card.id}"]`);if(navLink)navLink.hidden=!show;if(show)visible++});
   resultCount.textContent=`${visible} / ${questions.length} 题`;
   document.querySelector('.empty')?.remove();
   if(!visible)list.insertAdjacentHTML('beforeend','<p class="empty">没有找到相关题目，换个关键词试试。</p>');
