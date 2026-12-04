@@ -447,10 +447,10 @@
       "key": "030",
       "number": 30,
       "label": "030",
-      "formula": "that/as/so/too/how/enough+形容词+a/an+单数可数名词",
+      "formula": "that/as/so/too/how + 形容词 + a/an + 单数可数名词",
       "details": "Lily is too young a child to be left by herself at home.\n莉莉还太小，不能把她单独留在家里。",
       "category": "articles",
-      "meaning": ""
+      "meaning": "这类副词或限定词置于形容词之前，a/an 置于形容词之后；enough 不使用这一词序。"
     },
     {
       "key": "031",
@@ -582,19 +582,19 @@
       "key": "045",
       "number": 45,
       "label": "045",
-      "formula": "It+is/has been+时间段+since...主语连系",
-      "details": "It is three months since they completed the great pro ject.\n他们完成这项大工程已经3个月了。",
+      "formula": "It is/has been + 时间段 + since + 一般过去时从句",
+      "details": "It has been three months since they completed the project.\n他们完成这项工程已经三个月了。",
       "category": "pronouns",
-      "meaning": ""
+      "meaning": "表示“自从……以来已经多长时间”。"
     },
     {
       "key": "046",
       "number": 46,
       "label": "046",
-      "formula": "It+was/will be+时间段+before...",
-      "details": "才⋯\nIt was several minutes before we realized what was happening.\n几分钟后我们才明白发生了什么事情。",
+      "formula": "It was + 时间段 + before + 一般过去时 / It will be + 时间段 + before + 一般现在时",
+      "details": "It was several minutes before we realized what was happening.\n过了几分钟，我们才明白发生了什么。\nIt will be two weeks before he returns.\n还要两周他才会回来。",
       "category": "pronouns",
-      "meaning": "意为“过多长时间才⋯；还要多长时间"
+      "meaning": "分别表示“过了多久才……”和“还要多久才……”。"
     },
     {
       "key": "047",
@@ -654,10 +654,10 @@
       "key": "053",
       "number": 53,
       "label": "053",
-      "formula": "(a) few/ many (+复数可数名词）",
+      "formula": "(a) few/many + 复数可数名词；(a) little/much + 不可数名词",
       "details": "(b) little/much(+不可数名词）\nhave got a few friends who live nearby.\n我有几个住在附近的朋友。",
       "category": "pronouns",
-      "meaning": ""
+      "meaning": "few、many 修饰复数可数名词；little、much 修饰不可数名词。"
     },
     {
       "key": "054",
@@ -681,37 +681,37 @@
       "key": "056",
       "number": 56,
       "label": "056",
-      "formula": "基数词+ dozen",
-      "details": "hundred / thousand/million +复数可数名词意为“⋯⋯打/百/千/百\n万⋯⋯\nThere were about six hundred students in the school building\nduring the ear thquake.\n地震时教学楼里大约有 600 名学生。",
+      "formula": "基数词 + dozen/hundred/thousand/million + 复数可数名词",
+      "details": "There were six hundred students in the school building.\n教学楼里有六百名学生。",
       "category": "numerals",
-      "meaning": ""
+      "meaning": "前有确切数词时，dozen、hundred、thousand、million 通常不用复数形式，也不接 of。"
     },
     {
       "key": "057",
       "number": 57,
       "label": "057",
-      "formula": "dozens /scores /hundreds/ thousands /millions +of +复数可数名词",
-      "details": "“数十/百/千/百万⋯”。\nShe went to the bookstore and bought\ndozens of books.\n她去书店买了几十本书。",
+      "formula": "dozens/scores/hundreds/thousands/millions + of + 复数可数名词",
+      "details": "She bought dozens of books.\n她买了几十本书。",
       "category": "numerals",
-      "meaning": "意为"
+      "meaning": "表示不确切的“数十、数百、数千、数百万……”。"
     },
     {
       "key": "058",
       "number": 58,
       "label": "058",
-      "formula": "分钟数 +past/after+小时分钟数是超过整时数 30 分钟内的部分",
-      "details": "“⋯⋯点过⋯⋯分”\nfive (minutes) past/after nine9:05",
+      "formula": "分钟数 + past/after + 小时数",
+      "details": "five (minutes) past nine = 9:05\n九点过五分。",
       "category": "numerals",
-      "meaning": "意为"
+      "meaning": "表示“几点过几分”，通常用于半点以内；after 主要见于美式英语。"
     },
     {
       "key": "059",
       "number": 59,
       "label": "059",
-      "formula": "分钟数+to+小时分钟数是超过半点距整时数的差",
-      "details": "five (minutes) to ten9: 55",
+      "formula": "分钟数 + to + 下一小时数",
+      "details": "five (minutes) to ten = 9:55\n差五分十点。",
       "category": "numerals",
-      "meaning": "意为“差⋯⋯分⋯⋯点〞。"
+      "meaning": "表示“差几分到几点”，通常用于半点以后。"
     },
     {
       "key": "060",
@@ -726,17 +726,17 @@
       "key": "061",
       "number": 61,
       "label": "061",
-      "formula": "a/an+名词+aged+基数词，名词+of+基数词+years old",
-      "details": "的⋯⋯”\nHe is an old man aged eighty.\n他是一位 80岁的老人。",
+      "formula": "a/an + 名词 + aged + 基数词 / a/an + 名词 + of + 基数词",
+      "details": "an eighty-year-old man / a man aged eighty / a man of eighty\n一位八十岁的老人。",
       "category": "numerals",
-      "meaning": "意为“一个⋯⋯岁"
+      "meaning": "表示“一个……岁的……”。"
     },
     {
       "key": "062",
       "number": 62,
       "label": "062",
       "formula": "in one’s+整十数的复数形式",
-      "details": "My mo ther became a professor in her thirties.\n我妈妈三十多岁时就成了一名教授。",
+      "details": "My mother became a professor in her thirties.\n我母亲三十多岁时成为教授。",
       "category": "numerals",
       "meaning": "意为“在某人几十多岁时”。"
     },
@@ -744,46 +744,46 @@
       "key": "063",
       "number": 63,
       "label": "063",
-      "formula": "in+the+年数+s/’s",
-      "details": "This kind of hairstyle was very popular in the 1990s/1990’\nS.\n这种发型在 20世纪 90 年代非常流行。",
+      "formula": "in + the + 年份 + s",
+      "details": "This style was popular in the 1990s.\n这种风格在20世纪90年代很流行。",
       "category": "numerals",
-      "meaning": "意为“在⋯⋯世纪⋯⋯年代”"
+      "meaning": "表示某个年代，如 in the 1990s；标准写法通常不加撇号。"
     },
     {
       "key": "064",
       "number": 64,
       "label": "064",
-      "formula": "倍数 +as+形容词/副词原级+as...",
-      "details": "The new stadium being built for the next Asia Games will be\nthree times as big as the present one.\n正在为下一届亚运会修建的新体育场将是现在这个的三倍大。",
+      "formula": "倍数 + as + 形容词/副词原级 + as...",
+      "details": "The new stadium is three times as big as the present one.\n新体育场是现有体育场的三倍大。",
       "category": "numerals",
-      "meaning": "意为“⋯⋯是⋯⋯的⋯⋯倍〞。"
+      "meaning": "表示一方是另一方的若干倍。"
     },
     {
       "key": "065",
       "number": 65,
       "label": "065",
-      "formula": "倍数+the+名词+of...",
-      "details": "This street is twice/double the width of that one.\n这条大街是那条街的两倍宽。",
+      "formula": "倍数 + the + size/length/width/height + of...",
+      "details": "This street is twice the width of that one.\n这条街的宽度是那条街的两倍。",
       "category": "numerals",
-      "meaning": "意为“⋯⋯是⋯⋯的⋯⋯倍”"
+      "meaning": "用名词结构表示大小、长度、宽度或高度的倍数。"
     },
     {
       "key": "066",
       "number": 66,
       "label": "066",
-      "formula": "倍数 + 形容词/副词比较级 + than...",
-      "details": "This room is twice larger than yours.\n这个房间比你的房间大两倍，即大小是你的房间的三倍。为避免歧义，表达总倍数时宜用“倍数 + as...as...”结构。",
+      "formula": "倍数 + 形容词/副词比较级 + than...（慎用）",
+      "details": "This room is twice as large as yours.\n这个房间是你房间的两倍大。",
       "category": "numerals",
-      "meaning": "表示“比……大/多……倍”。"
+      "meaning": "这种倍数比较结构容易产生歧义；表达总倍数时优先使用“倍数 + as...as...”结构。"
     },
     {
       "key": "067",
       "number": 67,
       "label": "067",
-      "formula": "形容词/副词比较级 ＋ than... + by+倍数",
-      "details": "•是⋯⋯的\n倍\nThis line is longer than that one by twice.\n这条线是那条线的两倍长。",
+      "formula": "A + be + 比较级 + than B + by + 差额",
+      "details": "This line is longer than that one by ten centimetres.\n这条线比那条线长十厘米。\nThe new model is 20 percent cheaper than the old one.\n新型号比旧型号便宜20%。",
       "category": "numerals",
-      "meaning": "意为“"
+      "meaning": "by 后接两者的具体差额或百分比，不接表示总倍数的 twice。"
     },
     {
       "key": "068",
@@ -1032,19 +1032,19 @@
       "key": "095",
       "number": 95,
       "label": "095",
-      "formula": "名词+基数词+时间、度量类名词+形容词“基数词+时间、度量类名词+形容",
-      "details": "词〞作定语修饰名词时要后置。\nYesterday, a Mr Brown, thirty years old, came to visit you.\n昨天一位 30岁、叫布朗的先生来拜访过你。",
+      "formula": "名词 + 基数词 + 时间/度量单位 + 形容词",
+      "details": "Yesterday, a Mr Brown, thirty years old, came to visit you.\n昨天，一位三十岁、名叫布朗的先生来拜访你。",
       "category": "adjectives",
-      "meaning": ""
+      "meaning": "年龄或度量短语作后置定语或补充说明，如 a man thirty years old。"
     },
     {
       "key": "096",
       "number": 96,
       "label": "096",
-      "formula": "(限定词+》观点形容词+大小、形状词+新旧、长幼词+颜色形容词+产地、",
-      "details": "来源词+材料、种类词+用途词（+名词）\na tall gray building 一幢灰色的高楼\nthat square new red box 那个新的红色方形盒子",
+      "formula": "限定词 + 观点 + 大小/形状 + 年龄 + 颜色 + 产地 + 材料 + 用途 + 名词",
+      "details": "a beautiful small old Chinese wooden box\n一个漂亮的中式小旧木盒。",
       "category": "adjectives",
-      "meaning": ""
+      "meaning": "多个形容词同时修饰名词时通常遵循这一大致次序，实际表达不必机械堆叠。"
     },
     {
       "key": "097",
@@ -1068,46 +1068,46 @@
       "key": "099",
       "number": 99,
       "label": "099",
-      "formula": "..as+形容词原级+不可数名词，复数可数名词+as...",
-      "details": "样⋯\nhave as many books as Tom. 我和汤姆的书一样多。",
+      "formula": "as + much + 不可数名词 + as... / as + many + 复数可数名词 + as...",
+      "details": "I have as many books as Tom.\n我的书和汤姆的一样多。",
       "category": "adjectives",
-      "meaning": "意为“⋯⋯和⋯⋯一"
+      "meaning": "表示数量“和……一样多”。"
     },
     {
       "key": "100",
       "number": 100,
       "label": "100",
-      "formula": "...as + 形容词原级 + a/an + 可数名词单数 + as...",
-      "details": "和\n样⋯\nMost doctors think that medicine is as much an art as it is\na science.\n多数医生认为医学既是一门科学又是一门艺术。",
+      "formula": "as + 形容词 + a/an + 单数可数名词 + as...",
+      "details": "It is as difficult a problem as the last one.\n这个问题和上一个一样难。",
       "category": "adjectives",
-      "meaning": "表示“……和……一样……”"
+      "meaning": "表示“一个和……一样……的事物”。"
     },
     {
       "key": "101",
       "number": 101,
       "label": "101",
-      "formula": "…形容词比较级(+名词)+than...",
+      "formula": "形容词比较级 (+ 名词) + than...",
       "details": "There are much more flowers in summer thanin winter.夏天的\n花比冬天多得多。",
       "category": "adjectives",
-      "meaning": "意为〞…比..更.”"
+      "meaning": "表示一方比另一方更……。"
     },
     {
       "key": "102",
       "number": 102,
       "label": "102",
-      "formula": "..not+形容词比较级(+名词)+than.",
+      "formula": "not + 形容词比较级 + than...",
       "details": "过〞\nHis French is not better than yours.他的法语不比你的好。",
       "category": "adjectives",
-      "meaning": "意为〞…不比…更…；不超"
+      "meaning": "表示“不比……更……”；具体含义取决于语境。"
     },
     {
       "key": "103",
       "number": 103,
       "label": "103",
-      "formula": "..no+形容词比较级 +than..",
+      "formula": "no + 形容词比较级 + than...",
       "details": "HisFrench is no better than yours.他的法语和你的一样差。",
       "category": "adjectives",
-      "meaning": "意为〞..和.一样都不…；仅仅\""
+      "meaning": "表示双方在某种较低程度上相同，如 no better than 表示“同样不好/不过是”。"
     },
     {
       "key": "104",
@@ -1140,10 +1140,10 @@
       "key": "107",
       "number": 107,
       "label": "107",
-      "formula": "..the +形容词比较级(+one/of thetwo)...",
+      "formula": "the + 形容词比较级 + one / the + 比较级 + of the two",
       "details": "个〞。\n—Which one of thosetwo houses would you buy?那两套房子\n你会买哪一套？\n—I would buy the larger one, because I have a big family.我会买\n那套大一点的，因为我家人多。",
       "category": "adjectives",
-      "meaning": "意为\"两者之中较….的一"
+      "meaning": "表示“两者中较……的一个”。"
     },
     {
       "key": "108",
@@ -1167,37 +1167,37 @@
       "key": "110",
       "number": 110,
       "label": "110",
-      "formula": ".the+形容词最高级(+名词)(+比较范围）",
+      "formula": "the + 形容词最高级 (+ 名词) + 比较范围",
       "details": "Hangzhou Bay Cross-Sea Bridge is the longestcross-sea\nbridge in the world.杭州湾跨海大桥是世界上最长的跨海大桥。",
       "category": "adjectives",
-      "meaning": "意为“(..中）最..的(..）”"
+      "meaning": "表示某一范围内“最……”。"
     },
     {
       "key": "111",
       "number": 111,
       "label": "111",
-      "formula": "...one of the+形容词最高级(+名词复数）+范围",
+      "formula": "one of the + 形容词最高级 + 复数名词 + 比较范围",
       "details": "Jim is one of the cleverest in his class.吉姆是他班里最聪明的学\n生之—。",
       "category": "adjectives",
-      "meaning": "意为\"最…之一〞。"
+      "meaning": "表示“最……的……之一”；最高级后面的可数名词用复数。"
     },
     {
       "key": "112",
       "number": 112,
       "label": "112",
-      "formula": "Which/Who is the+形容词最高级,…,.or?",
+      "formula": "Which/Who + be + the + 形容词最高级, A, B or C?",
       "details": "个/谁最…?\"\nWhich is the most beautiful, rose, jasmineor tulip?玫瑰、茉\n莉、郁金香三种花哪种最漂亮？",
       "category": "adjectives",
-      "meaning": "意为〞…，…和..哪一"
+      "meaning": "用于三者或三者以上的最高级选择。"
     },
     {
       "key": "113",
       "number": 113,
       "label": "113",
-      "formula": "Nothing/No one/No(other).+is/was+形容词比较级+that..表",
-      "details": "示最高级意义。\nNothing is more precious than time.没有比时间更宝贵的东西。",
+      "formula": "Nothing/No one + be + 比较级 + than... / No other + 名词 + be + 比较级 + than...",
+      "details": "Nothing is more precious than time.\n没有什么比时间更宝贵。",
       "category": "adjectives",
-      "meaning": ""
+      "meaning": "用“否定词 + 比较级”表达最高级意义。"
     },
     {
       "key": "114",
@@ -1221,19 +1221,19 @@
       "key": "116",
       "number": 116,
       "label": "116",
-      "formula": ".(a/an+)形容词最高级(+名词)…",
-      "details": "This is a most difficult question to answer.这是一个很难回答的\n问题。",
+      "formula": "a/an + most + 形容词 + 单数可数名词",
+      "details": "This is a most difficult question.\n这是一个非常难的问题。",
       "category": "adjectives",
-      "meaning": "意为”非常，很〞的意思。"
+      "meaning": "most 前没有 the 时可表示“非常、很”，不表示比较范围内的最高级。"
     },
     {
       "key": "117",
       "number": 117,
       "label": "117",
-      "formula": "S+副词原级 +as...",
-      "details": "In ancient times, people rarely travelledlong distances and\nmost farmers only travelled as far as the local market.在古代，人\n们很少进行长途跋涉，大多数农民所到的最远的地方就是当地市场。",
+      "formula": "as + 副词原级 + as...",
+      "details": "She runs as fast as her brother.\n她跑得和哥哥一样快。",
       "category": "adverbs",
-      "meaning": "意为〞..和…一样…”。"
+      "meaning": "表示动作在程度或方式上“和……一样……”。"
     },
     {
       "key": "118",
@@ -1302,37 +1302,37 @@
       "key": "125",
       "number": 125,
       "label": "125",
-      "formula": ".(the+)副词最高级+比较范围….",
-      "details": "The children loved their day trip, and theyenjoyed the horse\nride most.孩子们很喜欢这次一日游，其中他们最喜欢的活动是骑\n马。",
+      "formula": "(the) + 副词最高级 + 比较范围",
+      "details": "Of the three, Tom runs (the) fastest.\n三个人中，汤姆跑得最快。",
       "category": "adverbs",
-      "meaning": "意为〞…中最…”。"
+      "meaning": "副词最高级前的 the 常可省略。"
     },
     {
       "key": "126",
       "number": 126,
       "label": "126",
-      "formula": ".too..to….",
-      "details": "• He got up too late to catch the first train.他起床太晚了，没有\n赶上第一趟火车。",
+      "formula": "too + 形容词/副词 + to do...",
+      "details": "He got up too late to catch the first train.\n他起得太晚，没赶上首班车。",
       "category": "adverbs",
-      "meaning": "意为“太…而不…”,to 后用动词原形，表示结果。"
+      "meaning": "表示“太……而不能……”；to 后接动词原形。"
     },
     {
       "key": "127",
       "number": 127,
       "label": "127",
-      "formula": ".enough to.",
-      "details": "The ice was thick enough to walk on.冰厚得可以在上面行走。",
+      "formula": "形容词/副词 + enough + to do...",
+      "details": "The ice was thick enough to walk on.\n冰层足够厚，可以在上面行走。",
       "category": "adverbs",
-      "meaning": "意为〞…足以…〞，to 后用动词原形，表示结果。"
+      "meaning": "表示“足够……而能做……”；enough 置于形容词或副词之后。"
     },
     {
       "key": "128",
       "number": 128,
       "label": "128",
-      "formula": "so+主语+be/助动词/情态动词",
-      "details": "的赞同。\n—It was very coldyesterday.昨天很冷。\n—So it was.确实很冷。",
+      "formula": "so + 主语 + be/助动词/情态动词",
+      "details": "—It was very cold yesterday.\n—So it was.\n——昨天很冷。——确实如此。",
       "category": "adverbs",
-      "meaning": "意为〞….确实如此〞，说明对前者观点"
+      "meaning": "表示“确实如此”；不要与“so + 助动词 + 主语”（……也一样）混淆。"
     },
     {
       "key": "129",
@@ -1464,10 +1464,10 @@
       "key": "143",
       "number": 143,
       "label": "143",
-      "formula": "will/shall/would/should+实义动词",
-      "details": "般将来时，would， should 用于构成过去将来时。\nWe shall help him to finish the work.我们要帮助他完成这项工\n作。",
+      "formula": "will/shall + 动词原形；would/should + 动词原形",
+      "details": "We will help him finish the work.\n我们会帮助他完成这项工作。",
       "category": "verbs_modals",
-      "meaning": "助动词 will， shall 用于构成一"
+      "meaning": "will 构成一般将来时；would 可构成过去将来时。shall、should 的用法受人称、语体和语义限制，不能简单视为完全对应。"
     },
     {
       "key": "144",
@@ -1500,10 +1500,10 @@
       "key": "147",
       "number": 147,
       "label": "147",
-      "formula": "would rather do...would rather do...than do..., would",
-      "details": "do..rather than do...是常见的两种变化形式。表示\"宁愿.也\n不.”\nTo enjoy the scenery, Sally would ratherspend long hours on\nthe train than travel by air.为了欣赏风景，萨莉旅行时宁愿坐几个小\n时的火车也不愿乘飞机。",
+      "formula": "would rather do...than do... / would do...rather than do...",
+      "details": "Sally would rather travel by train than fly.\n萨莉宁愿坐火车，也不愿乘飞机。",
       "category": "verbs_modals",
-      "meaning": ""
+      "meaning": "表示“宁愿做……而不愿做……”。"
     },
     {
       "key": "148",
@@ -1518,10 +1518,10 @@
       "key": "149",
       "number": 149,
       "label": "149",
-      "formula": "can' t help doing../can' t help but do..",
-      "details": "做.…”，\nI can’ t help laughing seeing this picture.看到这张照片我禁不\n住笑了。",
+      "formula": "can’t help doing... / can’t help but do...",
+      "details": "I can’t help laughing when I see this picture.\n看到这张图片，我禁不住笑了。",
       "category": "verbs_modals",
-      "meaning": "意为 \"禁不住"
+      "meaning": "表示“禁不住做……”或“不得不做……”，两种结构的含义和语体略有差异。"
     },
     {
       "key": "150",
@@ -1536,10 +1536,10 @@
       "key": "151",
       "number": 151,
       "label": "151",
-      "formula": "主语+usedto/would+do….",
-      "details": "He used to live in a small village, but nowhe has been used to\nliving in the big city.他以前住在一个小村子里，但是现在他已经习惯\n了住在大城市里。",
+      "formula": "used to do... / would do...",
+      "details": "He used to live in a small village.\n他过去住在一个小村庄。\nWhen we were children, we would play outside for hours.\n小时候，我们常常在外面玩好几个小时。",
       "category": "verbs_modals",
-      "meaning": "意为“过去常常…”。"
+      "meaning": "都可表示过去反复发生的动作；used to 还可表示过去的状态，would 通常不表示状态。"
     },
     {
       "key": "152",
@@ -1555,9 +1555,9 @@
       "number": 153,
       "label": "153",
       "formula": "must have done...",
-      "details": "推测，只用于肯定句中。\nShe knows the story very well. She must haveread the book.\n她对这个故事很熟悉，她一定读过这本书。",
+      "details": "She knows the story very well. She must have read the book.\n她很熟悉这个故事，一定读过这本书。",
       "category": "verbs_modals",
-      "meaning": "意为”一定/准是做过……”，表示对过去情况的"
+      "meaning": "表示对过去情况的肯定推测，通常用于肯定句。"
     },
     {
       "key": "154",
@@ -1582,9 +1582,9 @@
       "number": 156,
       "label": "156",
       "formula": "need not have done...",
-      "details": "不必做某事〞。\nMark needn' t have hurried. After driving attop speed, he\narrived half an hour early.马克本没必要那么匆忙。他以最快的速度\n开车，结果提前半小时到了。",
+      "details": "Mark needn’t have hurried; he arrived half an hour early.\n马克其实不必那么匆忙；他提前半小时到了。",
       "category": "verbs_modals",
-      "meaning": "表示与过去事实相反的情况，意为“过去本"
+      "meaning": "表示某事实际上已经做了，但事后看来没有必要。"
     },
     {
       "key": "157",
@@ -1734,19 +1734,19 @@
       "key": "173",
       "number": 173,
       "label": "173",
-      "formula": "主语+am/is/are+现在分词.现在进行时表将来",
-      "details": "|am meeting my father at the station at fiveo’ clock.我5点要\n去车站接我爸爸。",
+      "formula": "主语 + am/is/are + 现在分词",
+      "details": "I am meeting my father at the station at five o’clock.\n我五点要去车站接父亲。",
       "category": "tense_aspect",
-      "meaning": ""
+      "meaning": "现在进行时可表示已经安排好的近期将来动作。"
     },
     {
       "key": "174",
       "number": 174,
       "label": "174",
-      "formula": "主语+am/is/are goingto+动词原形.",
-      "details": "I am going to attend an important meetingthis afternoon.我\n今天下午要参加一个重要的会议。",
+      "formula": "主语 + am/is/are going to + 动词原形",
+      "details": "I am going to attend an important meeting this afternoon.\n今天下午我打算参加一个重要会议。",
       "category": "tense_aspect",
-      "meaning": ""
+      "meaning": "表示计划、打算或根据现有迹象作出的预测。"
     },
     {
       "key": "175",
@@ -1977,19 +1977,19 @@
       "key": "200",
       "number": 200,
       "label": "200",
-      "formula": "主语+have/has+been+现在分词…",
-      "details": "1'\nm\nsure you will do better in the test because you have\nbeen studying so hard this year 我敢肯定你将在这次考试中取得更\n好的成绩，因为今年你一直在努力地学习。",
+      "formula": "主语 + have/has been + 现在分词",
+      "details": "You have been studying hard this year.\n今年你一直在努力学习。",
       "category": "tense_aspect",
-      "meaning": "肯定句"
+      "meaning": "现在完成进行时的肯定句。"
     },
     {
       "key": "201",
       "number": 201,
       "label": "201",
-      "formula": "主语+have/hastnot+been+现在分词…",
-      "details": "He has not been watching TV all the day.他并不是一整天都在看电视。",
+      "formula": "主语 + have/has not been + 现在分词",
+      "details": "He has not been watching TV all day.\n他并不是一整天都在看电视。",
       "category": "tense_aspect",
-      "meaning": "否定句"
+      "meaning": "现在完成进行时的否定句。"
     },
     {
       "key": "202",
@@ -2049,19 +2049,19 @@
       "key": "208",
       "number": 208,
       "label": "208",
-      "formula": "主语+am/is/are+过去分词（+by...)",
-      "details": "Class meeting is held every Thursday.每周四都举行班会。",
+      "formula": "主语 + am/is/are + 过去分词 (+ by...)",
+      "details": "A class meeting is held every Thursday.\n每周四召开班会。",
       "category": "passive",
-      "meaning": "-般现在时"
+      "meaning": "一般现在时的被动语态。"
     },
     {
       "key": "209",
       "number": 209,
       "label": "209",
-      "formula": "主语+was/were+过去分词(+by..）.",
-      "details": "Iwas offered a better position at IBM.因为 BM 公司给我提供了一个更好的职位。",
+      "formula": "主语 + was/were + 过去分词 (+ by...)",
+      "details": "I was offered a better position at IBM.\nIBM给了我一个更好的职位。",
       "category": "passive",
-      "meaning": "一般过去时"
+      "meaning": "一般过去时的被动语态。"
     },
     {
       "key": "210",
@@ -2157,37 +2157,37 @@
       "key": "220",
       "number": 220,
       "label": "220",
-      "formula": "“主语+谓语+宾语”结构变被动语态",
-      "details": "主语(原宾语)+be+过去分词+by+宾语(原主语的宾格）\nThey arecleaning the house.- The house is being cleaned (by them).他们正在打扫房子。",
+      "formula": "原宾语 + be + 过去分词 (+ by + 原主语)",
+      "details": "They are cleaning the house. → The house is being cleaned (by them).\n他们正在打扫房子。",
       "category": "passive",
-      "meaning": ""
+      "meaning": "单宾语主动句变被动句：原宾语成为新主语。"
     },
     {
       "key": "221",
       "number": 221,
       "label": "221",
-      "formula": "“主语+谓语+宾语”结构变被动语态",
-      "details": "a.主语(原间接宾语)+be+过去分词+宾语(原直接宾语)(+by..）\nMy aunt gave me an apple.-I was givenan apple (by my aunt).\nb.主语(原直接宾语)+be+过去分词+to/for+宾语(原间接宾语)(+by..）\nAn apple was given to me (by my aunt).姑姑给了我一个苹果。",
+      "formula": "原间接宾语 + be + 过去分词 + 原直接宾语 / 原直接宾语 + be + 过去分词 + to/for + 原间接宾语",
+      "details": "My aunt gave me an apple. → I was given an apple. / An apple was given to me.\n姑姑给了我一个苹果。",
       "category": "passive",
-      "meaning": ""
+      "meaning": "双宾语句通常有两种被动形式，介词用 to 还是 for 取决于原动词。"
     },
     {
       "key": "222",
       "number": 222,
       "label": "222",
-      "formula": "“主语+谓语+宾语+补足语”结构变被动语态",
-      "details": "主语(原宾语)+be+过去分词+补足语（原宾语补足语)（+by.）\nHe made the baby laugh.- The baby wasmade to laugh(by him).那个婴儿被(他)逗笑了。",
+      "formula": "原宾语 + be + 过去分词 + 原宾语补足语",
+      "details": "He made the baby laugh. → The baby was made to laugh.\n他把婴儿逗笑了。",
       "category": "passive",
-      "meaning": ""
+      "meaning": "宾补结构变被动后，原宾语补足语保留；使役动词 make 后被省略的 to 要恢复。"
     },
     {
       "key": "223",
       "number": 223,
       "label": "223",
-      "formula": "短语动词的被动语态形式：",
-      "details": "主语+be+短语动词的过去分词(+by..）\nWe have sent for a doctor.- A doctor hasbeen sent for(by us).(我们)已经派人去请医生了。",
+      "formula": "主语 + be + 短语动词的过去分词 (+ by...)",
+      "details": "We have sent for a doctor. → A doctor has been sent for.\n我们已经派人去请医生了。",
       "category": "passive",
-      "meaning": ""
+      "meaning": "短语动词变被动时通常不可漏掉其介词或副词。"
     },
     {
       "key": "224",
@@ -2211,10 +2211,10 @@
       "key": "226",
       "number": 226,
       "label": "226",
-      "formula": "形容词+不定式的主动形式",
-      "details": "What life will be like in the future isdifficult to predict.未来生活是什么样子，这很难预测。",
+      "formula": "主语 + be + 形容词 + to do...",
+      "details": "The book is easy to read.\n这本书很容易读。",
       "category": "passive",
-      "meaning": ""
+      "meaning": "当主语是动词不定式的逻辑宾语时，不定式常用主动形式表达被动意义，如 The book is easy to read。"
     },
     {
       "key": "227",
@@ -2229,19 +2229,19 @@
       "key": "228",
       "number": 228,
       "label": "228",
-      "formula": "to do..+be+形容词/名词…",
-      "details": "To help the poor is his duty. 帮助穷人是他的责任。\n不定式作主语时常用 it 作形式主语，而把不定式置于句未。(=It is his duty to help the poor.)",
+      "formula": "To do... + 谓语 / It + be + 表语 + to do...",
+      "details": "To help the poor is his duty. = It is his duty to help the poor.\n帮助穷人是他的职责。",
       "category": "nonfinite",
-      "meaning": "不定式作主语常指具体的、将要发生的动作"
+      "meaning": "不定式作主语常表示具体或将来的动作；较长时常后置，由 it 作形式主语。"
     },
     {
       "key": "229",
       "number": 229,
       "label": "229",
-      "formula": "Sb./Sth.+be+to do...",
-      "details": "作。\nMy goal is to be a great writer我的目标是成为一名优秀的作家。",
+      "formula": "主语 + be + to do...",
+      "details": "My goal is to become a writer.\n我的目标是成为作家。",
       "category": "nonfinite",
-      "meaning": "不定式作表语可以表示主语的具体内容、目的等，一般是将要发生的动"
+      "meaning": "不定式作表语，说明主语的内容、目标、职责或安排。"
     },
     {
       "key": "230",
@@ -2256,10 +2256,10 @@
       "key": "231",
       "number": 231,
       "label": "231",
-      "formula": "主语+及物动词+what/when/how...+to do..",
-      "details": "He can tell you where to get the book.他可以告诉你从哪里得到这本书。",
+      "formula": "主语 + 动词 + 疑问词 + to do...",
+      "details": "He can tell you where to get the book.\n他可以告诉你去哪里买到这本书。",
       "category": "nonfinite",
-      "meaning": ""
+      "meaning": "“疑问词 + 不定式”可作动词的宾语。"
     },
     {
       "key": "232",
@@ -2301,64 +2301,64 @@
       "key": "234b",
       "number": 234,
       "label": "234-B",
-      "formula": "感官动词/使役动词+宾语+省略 to 的不定式",
-      "details": "They heard him sing a song in the meeting room.他们听见他在会议室唱了一首歌。",
+      "formula": "感官动词/使役动词 + 宾语 + 不带 to 的不定式",
+      "details": "They heard him sing a song.\n他们听见他唱了一首歌。\nHe was made to apologize.\n他被迫道歉。",
       "category": "nonfinite",
-      "meaning": ""
+      "meaning": "在主动语态中，see/hear/watch/let/make/have 等后可使用不带 to 的不定式；变为被动语态时 make 等通常恢复 to。"
     },
     {
       "key": "235b",
       "number": 235,
       "label": "235-B",
-      "formula": "Doing+be+名词/形容词…",
-      "details": "Getting up early is a good habit.早起是个好习惯。\n动名词作主语有时可用 it 作形式主语。这种用法常见于 It is/was no use/good doing sth.或It\nis/was useful/useless doing sth.句式中。\nIt is no use talking to the man like him.和他那样的人交谈没用。",
+      "formula": "Doing... + 单数谓语",
+      "details": "Getting up early is a good habit.\n早起是个好习惯。\nIt is no use arguing with him.\n和他争论没有用。",
       "category": "nonfinite",
-      "meaning": "动名词作主语表示一般性、抽象性的行为"
+      "meaning": "动名词短语作主语通常表示一般或抽象行为，谓语一般用单数。"
     },
     {
       "key": "236",
       "number": 236,
       "label": "236",
-      "formula": "主语+be+doing.",
-      "details": "Seeing is believing((=To see is to believe.)眼见为实。",
+      "formula": "主语 + be + doing...",
+      "details": "Seeing is believing.\n眼见为实。",
       "category": "nonfinite",
-      "meaning": "动名词作表语，说明主语的内容"
+      "meaning": "动名词作表语，说明主语的内容；需根据语境区分进行时。"
     },
     {
       "key": "237",
       "number": 237,
       "label": "237",
-      "formula": "主语+及物动词+doing..",
-      "details": "I insist on leaving him alone at home.我坚持把他一个人留在家里。",
+      "formula": "主语 + 动词/介词 + doing...",
+      "details": "She enjoys reading. / He insisted on leaving.\n她喜欢阅读。/ 他坚持离开。",
       "category": "nonfinite",
-      "meaning": "动名词作宾语"
+      "meaning": "动名词可作某些动词或介词的宾语。"
     },
     {
       "key": "238",
       "number": 238,
       "label": "238",
-      "formula": "stop doing... 停止原有的动作",
-      "details": "To protect the environment, most supermarketsin China stopped providing free plastic bags.\n为了保护环境，中国的大部分超市不再免费提供塑料袋。",
+      "formula": "stop doing...",
+      "details": "They stopped providing free plastic bags.\n他们停止提供免费塑料袋。",
       "category": "nonfinite",
-      "meaning": ""
+      "meaning": "停止正在做的事情。"
     },
     {
       "key": "239",
       "number": 239,
       "label": "239",
-      "formula": "stop to do..． 停下来去做另一件事",
-      "details": "Let’s stop to begin our class.我们停下来开始上课吧。",
+      "formula": "stop to do...",
+      "details": "We stopped to have a rest.\n我们停下来休息。",
       "category": "nonfinite",
-      "meaning": ""
+      "meaning": "停下原来的事情，转去做另一件事。"
     },
     {
       "key": "240",
       "number": 240,
       "label": "240",
-      "formula": "forget/remember doing.. 忘记/记得做过",
-      "details": "He forgot telling her about the final exam.他不记得已告诉过她关于期末考试的事了。",
+      "formula": "forget/remember doing...",
+      "details": "I remember locking the door.\n我记得锁过门。",
       "category": "nonfinite",
-      "meaning": ""
+      "meaning": "忘记/记得曾经做过某事。"
     },
     {
       "key": "241",
@@ -2373,28 +2373,28 @@
       "key": "242",
       "number": 242,
       "label": "242",
-      "formula": "mean doing….意味着做⋯",
-      "details": "My new job willmean travelling all over the world.我的新工作需要在世界各地到处跑。",
+      "formula": "mean doing...",
+      "details": "The new job will mean travelling a lot.\n这份新工作意味着要经常出差。",
       "category": "nonfinite",
-      "meaning": ""
+      "meaning": "意味着做某事。"
     },
     {
       "key": "243",
       "number": 243,
       "label": "243",
-      "formula": "mean to do….打算做⋯••",
-      "details": "I didn’ t mean toupset you.我并不是要让你不高兴。",
+      "formula": "mean to do...",
+      "details": "I didn’t mean to upset you.\n我并不是有意让你难过。",
       "category": "nonfinite",
-      "meaning": ""
+      "meaning": "打算做某事。"
     },
     {
       "key": "244",
       "number": 244,
       "label": "244",
-      "formula": "regret doing..后悔以前曾做过••⋯",
-      "details": "How often Ihaveregretted not taking his advice!我经常后悔没听从他的建议！",
+      "formula": "regret doing...",
+      "details": "I regret not taking his advice.\n我后悔没有听他的建议。",
       "category": "nonfinite",
-      "meaning": ""
+      "meaning": "后悔已经做过某事。"
     },
     {
       "key": "245",
@@ -2409,37 +2409,37 @@
       "key": "246",
       "number": 246,
       "label": "246",
-      "formula": "try doing...试着做⋯⋯",
-      "details": "Susan wanted to be independent of herparents. She tried living alone, but shedidn’ t like\nt and moved back home.苏珊不想再依赖父母，她尝试着一个人生活，但并不喜欢这样，于\n是又搬回家了。",
+      "formula": "try doing...",
+      "details": "Try restarting the computer.\n试着重新启动电脑。",
       "category": "nonfinite",
-      "meaning": ""
+      "meaning": "尝试用某种方法做某事，看看效果。"
     },
     {
       "key": "247",
       "number": 247,
       "label": "247",
-      "formula": "try to do..努力去做⋯",
-      "details": "He tried to stand up, but failed.他试图站起来，但没有成功。",
+      "formula": "try to do...",
+      "details": "He tried to stand up, but failed.\n他努力想站起来，但没有成功。",
       "category": "nonfinite",
-      "meaning": ""
+      "meaning": "努力或设法做某事。"
     },
     {
       "key": "248",
       "number": 248,
       "label": "248",
-      "formula": "mean to do",
-      "details": "mean to go, butmy father would not allow me to.我想去，但是我父亲不肯让我去。",
+      "formula": "mean to do...",
+      "details": "I meant to call you yesterday.\n我昨天本来打算给你打电话。",
       "category": "nonfinite",
-      "meaning": "表示“打算做•••”"
+      "meaning": "打算做某事。"
     },
     {
       "key": "249",
       "number": 249,
       "label": "249",
-      "formula": "mean doing",
-      "details": "Doing that meanswasting time.那样做意味着浪费时间。",
+      "formula": "mean doing...",
+      "details": "Doing that means wasting time.\n那样做意味着浪费时间。",
       "category": "nonfinite",
-      "meaning": "表示“意味着做⋯•••”"
+      "meaning": "意味着做某事。"
     },
     {
       "key": "250",
@@ -2463,10 +2463,10 @@
       "key": "252",
       "number": 252,
       "label": "252",
-      "formula": "Be/动词原形 + 其他成分",
+      "formula": "动词原形 + 其他成分",
       "details": "Be here on timenext time, or you’ Il be punished.下次按时到，否则你将会受到惩罚。",
       "category": "sentence_types",
-      "meaning": "祈使句；主语通常是省略的第二人称 you。"
+      "meaning": "肯定祈使句；主语通常是省略的 you。be 动词也使用原形 Be。"
     },
     {
       "key": "253",
@@ -2580,10 +2580,10 @@
       "key": "265",
       "number": 265,
       "label": "265",
-      "formula": "祈使句，will you/won’ tyou?",
+      "formula": "祈使句, will/won’t you?",
       "details": "肯定祈使句的反意疑问句，附加问句用 will you, won’ tyou 均可；\n否定祈使句只能用 will you。\nCome and play football with us, will you/won’ tyou?过来和我们一起踢足球，好吗？\nDon’ t play Ping Pong in theclassroom, will you?不要在教室里打乒乓球，好吗？",
       "category": "sentence_types",
-      "meaning": "反意疑问句"
+      "meaning": "祈使句的附加问句常用 will you；won’t you 可用于较客气的邀请。"
     },
     {
       "key": "266",
@@ -2598,10 +2598,10 @@
       "key": "267",
       "number": 267,
       "label": "267",
-      "formula": "(陈述部分)主从复合句，附加问句(主语、谓语与主句一致)？",
-      "details": "It’s the first time that he has been to Australia, isn’ t it?这是他第一次去澳大利亚，是吗？",
+      "formula": "主从复合句, 附加问句?",
+      "details": "I don’t think he is right, is he?\n我认为他不对，是吗？",
       "category": "sentence_types",
-      "meaning": "反意疑问句"
+      "meaning": "附加问句通常与主句一致；但 I think/believe/suppose 等第一人称结构常与宾语从句一致。"
     },
     {
       "key": "268",
@@ -2841,10 +2841,10 @@
       "key": "293",
       "number": 293,
       "label": "293",
-      "formula": "(..+)名词+引导词+同位语从句",
-      "details": "The question who should do the work requiresconsideration. 谁该做这项工作，这个问题需\n要考虑。",
+      "formula": "抽象名词 + that/whether/who 等 + 同位语从句",
+      "details": "The question who should do the work requires consideration.\n谁该做这项工作，这个问题需要考虑。",
       "category": "noun_clauses",
-      "meaning": "同位语从句"
+      "meaning": "同位语从句说明 fact、idea、question、news 等抽象名词的具体内容。"
     },
     {
       "key": "294",
@@ -3390,10 +3390,10 @@
       "key": "354",
       "number": 354,
       "label": "354",
-      "formula": "class/family/group/team 等+单数谓语/复数谓语",
-      "details": "The class is the best one in the grade.这个班是年级中最好的。\nThe whole class are listening to the teachercarefully.全班同学都在认真地听老师讲课。\n该类集体名词作主语，侧重整体时，谓语动词用单数：\n当表示多个这样的整体时，也可以有自己的复数形式。侧重整体中的个体成员时，谓语动词\n用复数。",
+      "formula": "class/family/group/team 等 + 单数或复数谓语",
+      "details": "The class is the best one in the grade.\n这个班是年级中最好的班。\nThe whole class are listening carefully. (BrE)\n全班同学都在认真听。",
       "category": "agreement",
-      "meaning": ""
+      "meaning": "强调整体时通常用单数谓语；强调成员时，英式英语常用复数谓语，美式英语更常把集合名词视为单数。"
     },
     {
       "key": "355",
@@ -3444,10 +3444,10 @@
       "key": "360",
       "number": 360,
       "label": "360",
-      "formula": "There be...",
-      "details": "be 动词的单复数形式取决于与之最靠近的名词或代词。\nThere are four chairs and two tables in theroom.房间里有四把椅子和两张桌子。",
+      "formula": "There + be + 主语...",
+      "details": "There are four chairs and two tables in the room.\n房间里有四把椅子和两张桌子。",
       "category": "existential",
-      "meaning": ""
+      "meaning": "表示“某处有/存在……”，be 通常与其后最靠近的并列名词保持数的一致。"
     },
     {
       "key": "361",
@@ -3462,19 +3462,19 @@
       "key": "362",
       "number": 362,
       "label": "362",
-      "formula": "There be",
-      "details": "There+助动词/情态动词+not+be\nThere isn’ ta telephone in the room.房间里没有电话。",
+      "formula": "There + be/助动词/情态动词 + not + 主语...",
+      "details": "There isn’t a telephone in the room. / There may not be enough time.\n房间里没有电话。/ 时间可能不够。",
       "category": "existential",
-      "meaning": "否定句式"
+      "meaning": "there be 否定式可用 not any 等结构。"
     },
     {
       "key": "363",
       "number": 363,
       "label": "363",
-      "formula": "There be",
-      "details": "There+be+not/no+主语..\nThere will not be any football match thisweekend.这个周末没有任何足球比赛。",
+      "formula": "There + be + no + 主语...",
+      "details": "There is no telephone in the room. = There isn’t any telephone in the room.\n房间里没有电话。",
       "category": "existential",
-      "meaning": "否定句式"
+      "meaning": "no + 名词可替代 not any + 名词。"
     },
     {
       "key": "364",
@@ -3507,10 +3507,10 @@
       "key": "367",
       "number": 367,
       "label": "367",
-      "formula": "特殊疑问词(+名词）)+助动词/情态动词+there+be..?",
-      "details": "What did there use to be?那里过去有什么？",
+      "formula": "特殊疑问词 (+ 名词) + 助动词/情态动词 + there + be...?",
+      "details": "What did there use to be here?\n这里过去有什么？",
       "category": "existential",
-      "meaning": "There be 的特殊疑问句式"
+      "meaning": "含助动词或情态动词的 there be 特殊疑问句。"
     },
     {
       "key": "368",
@@ -3525,19 +3525,19 @@
       "key": "369",
       "number": 369,
       "label": "369",
-      "formula": "There seems(seemed)/appears(appeared)to be+主语….",
-      "details": "There seems to be a lack of communication.看起来是缺乏沟通。",
+      "formula": "There seems/appears to be + 主语...",
+      "details": "There seems to be a lack of communication.\n似乎缺乏沟通。",
       "category": "existential",
-      "meaning": ""
+      "meaning": "表示“似乎有……”。时态变化体现在 seems/seemed、appears/appeared。"
     },
     {
       "key": "370",
       "number": 370,
       "label": "370",
-      "formula": "It is/was..that/who.",
-      "details": "被强调部分是指人的名词时，用 who 或 that 皆可，其他情况皆用 that。\nIt was Jack and Mary that/who met with afunny looking man yesterday.昨天是杰克和玛\n丽遇见了一个样子滑稽可笑的男人。",
+      "formula": "It is/was + 被强调部分 + that/who + 其他部分",
+      "details": "It was Jack who met Mary yesterday.\n昨天是杰克见到了玛丽。",
       "category": "emphasis_inversion",
-      "meaning": "强调句"
+      "meaning": "强调人时可用 that；强调人的主语时也常用 who。其他情况通常用 that。"
     },
     {
       "key": "371",
@@ -3552,28 +3552,28 @@
       "key": "372",
       "number": 372,
       "label": "372",
-      "formula": "特殊疑问词+is/wasit that..?",
-      "details": "Why was it that he cried yesterday?他昨天究竟为什么哭？",
+      "formula": "特殊疑问词 + is/was it that + 其他部分?",
+      "details": "Why was it that he cried yesterday?\n他昨天究竟为什么哭？",
       "category": "emphasis_inversion",
-      "meaning": "强调句的特殊疑问句式"
+      "meaning": "强调句的特殊疑问句式。"
     },
     {
       "key": "373",
       "number": 373,
       "label": "373",
-      "formula": "No/Never/Hardly/Seldom/Little 等+be动词/助动词/情态动词+主语…",
+      "formula": "否定或半否定词 + 助动词/be/情态动词 + 主语 + 其他部分",
       "details": "表示否定意义的词置于句首时，句子用部分倒装。\nWe laugh at jokes, but seldom do we thinkabout how they work.我们听到笑话会笑，但\n是从来没想过笑话是怎样让我们发笑的。",
       "category": "emphasis_inversion",
-      "meaning": "倒裝"
+      "meaning": "否定或半否定成分置于句首时，主句通常使用部分倒装。"
     },
     {
       "key": "374",
       "number": 374,
       "label": "374",
-      "formula": "So.+be 动词/助动词/情态动词+主语..+that..",
-      "details": "在 so..that..句式中，so..部分置于句首时，主句用部分倒装。\nSo fast does light travel that we can hardlyimagine it is speed.光速很快，我们几乎没法想象\n它的速度。",
+      "formula": "So + 形容词/副词 + 助动词/be + 主语 + that...",
+      "details": "So fast does light travel that its speed is hard to imagine.\n光传播得如此之快，其速度难以想象。",
       "category": "emphasis_inversion",
-      "meaning": "倒装"
+      "meaning": "so...that 结构中的 so + 形容词/副词置于句首时，主句使用部分倒装。"
     },
     {
       "key": "375",
@@ -3606,10 +3606,10 @@
       "key": "378",
       "number": 378,
       "label": "378",
-      "formula": "Hardly had+主语.+when.",
-      "details": "No sooner had+主语…+than...hardly,no sooner 置于句首时，hardly, no sooner 所在的句子用\n部分倒装。\nHardly had he uttered the words when shebegan laughing. 他刚一开口说话，她就笑了。",
+      "formula": "Hardly/Scarcely had + 主语 + done...when... / No sooner had + 主语 + done...than...",
+      "details": "Hardly had he spoken when she began to laugh.\n他刚一开口，她就笑了。",
       "category": "emphasis_inversion",
-      "meaning": "倒装"
+      "meaning": "表示“一……就……”，前一分句使用过去完成时和部分倒装。"
     },
     {
       "key": "379",
@@ -3624,10 +3624,10 @@
       "key": "380",
       "number": 380,
       "label": "380",
-      "formula": "up/down/away/in front of..+谓语动词+主语",
-      "details": "Up wentthe rocket.火箭升上了天。",
+      "formula": "地点/方向副词或介词短语 + 不及物动词 + 名词主语",
+      "details": "Up went the rocket. / Here it comes.\n火箭升空了。/ 它来了。",
       "category": "emphasis_inversion",
-      "meaning": "倒装"
+      "meaning": "地点或方向成分置于句首时可用完全倒装；主语为代词时通常不倒装。"
     },
     {
       "key": "381",
@@ -3723,55 +3723,55 @@
       "key": "391",
       "number": 391,
       "label": "391",
-      "formula": "...that+间接引语",
-      "details": "直接引语为陈述句时，间接引语应为 that 引导的宾语从句，引述动词主要有 say,tell， repeat,\nexplain, think 等。\nHe said to me, “I have left my bookin your room.” 一 He told me that he had left his book\nin my room.他告诉我他把书落在我的房间里了。",
+      "formula": "引述动词 + (that) + 陈述语序从句",
+      "details": "He said, “I am tired.” → He said (that) he was tired.\n他说他累了。",
       "category": "reported",
-      "meaning": ""
+      "meaning": "直接引语为陈述句时，间接引语通常变为 (that) 引导的宾语从句。"
     },
     {
       "key": "392",
       "number": 392,
       "label": "392",
-      "formula": "...if/whether+间接引语",
-      "details": "直接引语为一般疑问句或反意疑问句时，间接引语应为{/whether 引导的宾语从句，且倒装\n语序变为陈述语序。\n“Do you like Beckham?” she said tome.- She asked me if/whether I liked Beckham.她问\n我是否喜欢贝克汉姆。",
+      "formula": "ask/want to know + if/whether + 陈述语序从句",
+      "details": "She asked, “Do you like it?” → She asked if/whether I liked it.\n她问我是否喜欢它。",
       "category": "reported",
-      "meaning": ""
+      "meaning": "直接引语为一般疑问句时，间接引语用 if/whether 引导并改为陈述语序。"
     },
     {
       "key": "393",
       "number": 393,
       "label": "393",
-      "formula": "..whether...or+间接引语",
-      "details": "直接引语为选择疑问句时，间接引语应为 whether..or..引导的宾语从句，倒装语序变为陈述\n语序。\nl asked him,“ Will you stay athome or go to school?” 一lasked him whether he would stay\nat home or go to school.我问他是待在家里还是去上学。",
+      "formula": "ask + whether...or... + 陈述语序从句",
+      "details": "He asked, “Will you stay or leave?” → He asked whether I would stay or leave.\n他问我是留下还是离开。",
       "category": "reported",
-      "meaning": ""
+      "meaning": "直接引语为选择疑问句时，用 whether...or... 引导间接引语。"
     },
     {
       "key": "394",
       "number": 394,
       "label": "394",
-      "formula": "…特殊疑问词+间接引语",
-      "details": "直接引语为特殊疑问句时，间接引语应为由原疑问词引导的宾语从句,倒裝语序变为陈述语\n序。\nHe asked, “Where do you live?” 一He asked mewhere Ilived.他问我住在哪里。",
+      "formula": "ask + 原特殊疑问词 + 陈述语序从句",
+      "details": "He asked, “Where do you live?” → He asked me where I lived.\n他问我住在哪里。",
       "category": "reported",
-      "meaning": ""
+      "meaning": "直接引语为特殊疑问句时，保留原疑问词并改为陈述语序。"
     },
     {
       "key": "395",
       "number": 395,
       "label": "395",
-      "formula": "...ask/tell/beg 等+宾语+to do",
-      "details": "直接引语为祈使句时，间按引语应为不定式短语，如果祈使句为否定式，还要在不定式前加\nnoto\nThe teacher said to the students, “Be quiet,please.” -The teacher asked the students to\nbe quiet.老师要求学生们保持安静。",
+      "formula": "ask/tell/beg + 宾语 + (not) to do...",
+      "details": "The teacher said, “Be quiet.” → The teacher asked the students to be quiet.\n老师要求学生安静。",
       "category": "reported",
-      "meaning": ""
+      "meaning": "祈使句变间接引语时常改为不定式；否定祈使句在 to do 前加 not。"
     },
     {
       "key": "396",
       "number": 396,
       "label": "396",
-      "formula": "…what/how/that+间接引语",
-      "details": "直接引语为感叹句时，间接引语应为 how, what, that 等引导的宾语从句。\nShe said, “What a lovely day it is! ” -She said what a lovely day it was./She said that it was\na lovelyday.她说天气很好。",
+      "formula": "引述动词 + what/how/that + 间接引语",
+      "details": "She said, “What a lovely day!” → She said what a lovely day it was.\n她感叹天气真好。",
       "category": "reported",
-      "meaning": ""
+      "meaning": "感叹句变间接引语时，可用 what/how 保留感叹结构，也可改写为 that 从句。"
     },
     {
       "key": "397",
@@ -3804,10 +3804,10 @@
       "key": "400",
       "number": 400,
       "label": "400",
-      "formula": "主语+did+that+主语+did/had done...",
-      "details": "引述动词用了过去时态，直接引语变为间接引语时，时态要相应地变为过去的某种时态。\n“I never get up before 8 a.m. on Sundays,” he said.一 He said that he never got up before\n8 a.m. on Sundays.他说他星期天上午从未在8点之前起床。",
+      "formula": "过去时引述动词 + 间接引语中的时态回移",
+      "details": "“I never get up before 8 a.m. on Sundays,” he said. → He said that he never got up before 8 a.m. on Sundays.\n他说自己星期日从不在上午八点前起床。",
       "category": "reported",
-      "meaning": ""
+      "meaning": "引述动词为过去时时，间接引语通常按语境回移时态；客观真理、仍然成立的事实或强调当前有效性时不一定回移。"
     }
   ]
 }
