@@ -94,6 +94,7 @@ window.QINYIBIN_PROJECTS = [
       ["贝贝外刊精读", "https://english.qinyibin.com/beibei/"],
       ["极简英语思维", "https://english.qinyibin.com/grammar/"],
       ["学霸英语语法", "https://english.qinyibin.com/xueba/"],
+      ["400语法公式速查", "https://english.qinyibin.com/grammar-formulas/"],
       ["家庭英语 8000 句", "https://english.qinyibin.com/family-english-8000-reader/"],
       ["Eagle Drums", "https://english.qinyibin.com/eagledrums/"],
       ["PET 写作练习", "https://english.qinyibin.com/writing/"]

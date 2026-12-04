@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="400个英语语法公式分类速查：支持编号、结构和中文关键词搜索。">
+  <title>400语法公式 · 英语语法速查库</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero" id="top">
+    <nav class="topbar">
+      <a href="https://english.qinyibin.com/">ENGLISH / 英语学习</a>
+      <span>GRAMMAR FORMULA INDEX</span>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <p class="kicker">SCAN · CLASSIFY · RETRIEVE</p>
+        <h1><span>400</span>语法公式</h1>
+        <p class="lead">不必从第一页背到最后一页。按结构找到规则，带着例句理解，再回到真实句子里使用。</p>
+      </div>
+      <aside class="hero-card">
+        <span>QUICK REFERENCE</span>
+        <strong>8</strong>
+        <p>个知识系统<br>覆盖词法、时态、从句与特殊句式</p>
+      </aside>
+    </div>
+    <div class="hero-meta">
+      <span><b>001—400</b> 原编号保留</span>
+      <span><b>63</b> 页扫描资料</span>
+      <span><b>全文</b> 关键词检索</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="category-section" aria-labelledby="category-title">
+      <div class="section-head">
+        <div><span>01 / MAP</span><h2 id="category-title">先选知识系统</h2></div>
+        <p>分类用于快速定位；卡片仍保留原资料编号，方便对照 PDF。</p>
+      </div>
+      <div class="category-grid" id="categoryGrid" aria-label="语法分类"></div>
+    </section>
+
+    <section class="library" aria-labelledby="library-title">
+      <div class="library-intro">
+        <div><span>02 / LIBRARY</span><h2 id="library-title">公式速查库</h2></div>
+        <p>输入编号、中文概念或英文结构，例如“完成时”“whether”“倒装”。</p>
+      </div>
+      <div class="controls" id="controls">
+        <label class="search">
+          <span>搜索400条公式</span>
+          <input id="searchInput" type="search" inputmode="search" placeholder="搜索：023 / 比较级 / have been…" autocomplete="off">
+          <button id="clearSearch" type="button" aria-label="清空搜索">×</button>
+        </label>
+        <button class="random-button" id="randomButton" type="button">随机复习一条</button>
+      </div>
+      <div class="result-bar">
+        <p id="resultCount" aria-live="polite">正在载入公式…</p>
+        <button id="expandAll" type="button">展开当前结果</button>
+      </div>
+      <div class="formula-list" id="formulaList"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <strong>没有找到匹配公式</strong>
+        <p>换一个更短的关键词，或返回全部分类。</p>
+        <button type="button" id="resetButton">查看全部公式</button>
+      </div>
+    </section>
+
+    <section class="method">
+      <div><span>HOW TO USE</span><h2>一条公式，练三遍。</h2></div>
+      <ol>
+        <li><b>认结构</b><p>先看公式中的固定位置和可替换部分。</p></li>
+        <li><b>读例句</b><p>在完整语境中确认结构表达的意思。</p></li>
+        <li><b>换内容</b><p>保留骨架，替换人物、动作或时间再造一句。</p></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#top">回到顶部 ↑</a>
+    <p>依据《400语法公式》扫描资料分类整理 · 公式023在原资料中缺号，页面保留说明</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
