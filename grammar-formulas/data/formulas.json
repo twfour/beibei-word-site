@@ -2742,82 +2742,82 @@
       "key": "282",
       "number": 282,
       "label": "282",
-      "formula": "主句+that 引导的宾语从句",
-      "details": "I thought that 13 May would be the date ofthe election.我以为5月13 日是选举的日子。",
+      "formula": "主句 + (that) + 陈述性从句",
+      "details": "I think (that) the meeting starts at nine.\n我认为会议九点开始。",
       "category": "noun_clauses",
-      "meaning": "that 引导的宾语从句"
+      "meaning": "that 引导陈述性内容从句并作动词的宾语；that 在许多情况下可以省略。"
     },
     {
       "key": "283",
       "number": 283,
       "label": "283",
-      "formula": "主语+系动词+afraid/sorry/sure/glad/angry 等+that 引导的宾语从句",
-      "details": "I am afraid that you can’ ttake photos here.恐怕你不能在这里拍照。",
+      "formula": "主语 + be + afraid/sorry/sure/glad 等形容词 + that 从句",
+      "details": "I am afraid that you cannot take photos here.\n恐怕这里不能拍照。",
       "category": "noun_clauses",
-      "meaning": "that 引导的宾语从句"
+      "meaning": "that 从句是形容词的补足语；传统中学语法常将其归入“宾语从句”，严格说并不是动词的宾语。"
     },
     {
       "key": "284",
       "number": 284,
       "label": "284",
-      "formula": "主句+what/who/whom/whose/which 等引导的宾语从句",
-      "details": "what, who, whom,whose, which 等连接代词在从句中作主语、宾语、表语或定语等。\nWe should respect food and think about thepeople who don' thave what we have here and\ntreat food nicely.我们应该珍惜粮食，想想那些不能像我们一样有吃有喝的人。（福建）",
+      "formula": "主句 + who/whom/whose/which/what 引导的嵌入式疑问从句",
+      "details": "I don’t know who broke the window.\n我不知道是谁打破了窗户。\nTell me whom you invited.\n告诉我你邀请了谁。\nI wonder whose bag this is and which train we should take.\n我想知道这是谁的包，以及我们该乘哪趟火车。",
       "category": "noun_clauses",
-      "meaning": ""
+      "meaning": "从句整体作宾语。who 通常指人并可作从句主语；whom 作宾语；whose 表所属；which 表示在限定范围中选择；what 询问事物或内容。which、what、whose 位于名词前时是疑问限定词，不能一概称为代词。"
     },
     {
       "key": "285",
       "number": 285,
       "label": "285",
-      "formula": "主句+when/where/how/why 等引导的宾语从句",
-      "details": "when, where, howwhy 等在从句中作状语，表示时间、地点、方式、原因等。\nCindy shut the door heavily and burst intotears. No one in the office knew why she was so\nangry.辛迪重重地关上了门，并且大哭了起来。办公室里没有一",
+      "formula": "主句 + when/where/how/why 引导的嵌入式疑问从句",
+      "details": "No one knew why she was angry.\n没人知道她为什么生气。\nCan you tell me where he lives?\n你能告诉我他住在哪里吗？",
       "category": "noun_clauses",
-      "meaning": ""
+      "meaning": "从句整体作宾语；when、where、how、why 在从句中分别表达时间、地点、方式和原因，从句使用陈述语序。"
     },
     {
       "key": "286",
       "number": 286,
       "label": "286",
-      "formula": "主句 + whether/if 引导的宾语从句",
+      "formula": "主句 + whether/if 引导的嵌入式一般疑问从句",
       "details": "Did he tell you whether/if he would come the next day?\n他告诉你他第二天是否会来了吗？",
       "category": "noun_clauses",
-      "meaning": "whether/if 表示“是否”。"
+      "meaning": "whether/if 表示“是否”。介词后、whether or not 结构中以及不定式前通常使用 whether，不使用 if。"
     },
     {
       "key": "287",
       "number": 287,
       "label": "287",
-      "formula": "介词+whether 引导的宾语从句",
-      "details": "1’ m thinking of whether we should go fishing.我在想我们是否该去钓鱼。",
+      "formula": "介词 + whether 引导的从句",
+      "details": "We talked about whether we should postpone the meeting.\n我们讨论了是否应该推迟会议。",
       "category": "noun_clauses",
-      "meaning": ""
+      "meaning": "介词后表示“是否”时使用 whether，通常不用 if。"
     },
     {
       "key": "288",
       "number": 288,
       "label": "288",
-      "formula": "动词+whether or not 引导的宾语从句",
-      "details": "I don’ t know whether or not they will come tohelp us.我不知道他们是否会来帮助我们。",
+      "formula": "动词 + whether or not 引导的从句",
+      "details": "I don’t know whether or not they will help us.\n我不知道他们是否会帮助我们。",
       "category": "noun_clauses",
-      "meaning": ""
+      "meaning": "whether or not 表示“是否”；or not 紧跟引导词时不用 if or not。"
     },
     {
       "key": "289",
       "number": 289,
       "label": "289",
-      "formula": "discuss+whether 引导的宾语从句",
-      "details": "We discussed whether we would have a sportsmeeting the next week.我们讨论了下周是否\n举行运动会。",
+      "formula": "discuss + whether 引导的从句",
+      "details": "We discussed whether we would hold a sports meeting the following week.\n我们讨论了下一周是否举行运动会。",
       "category": "noun_clauses",
-      "meaning": ""
+      "meaning": "discuss 后可以直接接 whether 从句，不需要 about。"
     },
     {
       "key": "290",
       "number": 290,
       "label": "290",
-      "formula": "Whether 引导的主语从句 + 主句",
-      "details": "Whether this is true or not, I am not sure.\n这是否属实，我不能确定。",
+      "formula": "Whether + 从句 + 谓语",
+      "details": "Whether this is true remains uncertain.\n这件事是否属实仍不确定。",
       "category": "noun_clauses",
-      "meaning": "whether 表示“是否”。"
+      "meaning": "whether 引导主语从句，表示“是否……”。"
     },
     {
       "key": "291",
