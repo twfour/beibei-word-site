@@ -46,7 +46,7 @@ const replacements = [
   [/\bitis\b/g, 'it is'], [/\bhostessyesterday\b/g, 'hostess yesterday'],
   [/\btojoin\b/g, 'to join'], [/\bIpromised\b/g, 'I promised'], [/\bI’ d\b/g, 'I’d'],
   [/\bI’ mgoing\b/g, 'I’m going'], [/\banyparticular\b/g, 'any particular'],
-  [/\bwhobroke\b/g, 'who broke'], [/\bdidwhen\b/g, 'did when'],
+  [/\bwhobroke\b/g, 'who broke'], [/\bdidwhen\b/g, 'did when'], [/\bwerepraised\b/g, 'were praised'],
   [/\bwil1\b/g, 'will'], [/\b1ots\b/g, 'lots'], [/\bfootbal1\b/g, 'football'],
   [/\bbasketbal1\b/g, 'basketball'], [/\b1ive\b/g, 'live'], [/\b1eft\b/g, 'left'],
   [/\bwal1\b/g, 'wall'], [/\bnextSunday\b/g, 'next Sunday'], [/\bthathe\b/g, 'that he'],
@@ -456,6 +456,21 @@ const auditedDetails = {
 for (const item of data.items) {
   if (separatedCorrections[item.label]) [item.formula, item.meaning] = separatedCorrections[item.label];
   if (auditedDetails[item.label]) item.details = auditedDetails[item.label];
+}
+
+function removeOcrHardWraps(text) {
+  return text
+    .replace(/([\u3400-\u9fff，、；：：“”‘’])\n(?=[\u3400-\u9fff])/g, '$1')
+    .replace(/([A-Za-z,;:])\n(?=[a-z])/g, '$1 ')
+    .replace(/([.!?])(?=[\u3400-\u9fff])/g, '$1\n')
+    .replace(/[ \t]+\n/g, '\n')
+    .trim();
+}
+
+for (const item of data.items) {
+  item.formula = removeOcrHardWraps(item.formula);
+  item.meaning = removeOcrHardWraps(item.meaning);
+  item.details = removeOcrHardWraps(item.details);
 }
 
 data.categories = categories;
