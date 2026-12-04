@@ -5,7 +5,7 @@ const file = path.resolve(__dirname, '../grammar-formulas/data/formulas.json');
 const data = JSON.parse(fs.readFileSync(file, 'utf8'));
 
 const categories = [
-  ['nouns', '名词与所有格', 1, 13, '名词的数、量词、所有格'],
+  ['nouns', '名词、数量与所有格', 1, 13, '名词的数、数量表达、’s 所有格和 of 所有格'],
   ['articles', '冠词与限定词', 14, 32, '冠词、限定词及其固定用法'],
   ['pronouns', '代词与 it 句型', 33, 55, '人称、物主、反身、不定代词及 it 句型'],
   ['numerals', '数词与数量表达', 56, 68, '基数词、序数词、时间、年龄和倍数'],
@@ -64,6 +64,12 @@ for (const item of data.items) {
 }
 
 const overrides = {
+  '005': ["单数名词 + ’s：构成 ’s 所有格。", "the children’s toys\n孩子们的玩具\ntoday’s news\n今天的新闻"],
+  '006': ["以 -s 结尾的复数名词 + ’：构成 ’s 所有格。", "My parents’ hometown is very beautiful.\n我父母的家乡很美。"],
+  '007': ["A and B + ’s：表示两人或多人共同拥有。", "Professor Wang is Li Ming and Li Ling’s mother.\n王教授是李明和李玲共同的母亲。"],
+  '008': ["A’s and B’s：表示两人或多人分别拥有。", "Tim’s and Peter’s fathers both teach in the same school.\n蒂姆的父亲和彼得的父亲都在同一所学校任教。"],
+  '009': ["名词 + of + 名词：构成 of 所有格。", "of 所有格通常表示无生命事物之间的所属或部分关系，也可以用于人或其他有生命事物。\nThe windows of that house are broken.\n那座房子的窗户破了。"],
+  '010': ["名词 + of + 名词性 ’s 所有格：构成双重所有格。", "I have read only four books of Dickens’s.\n我只读过狄更斯作品中的四本。\n双重所有格通常表示所属对象中的一个或一些。"],
   '033': ['you + he/she + I：多个单数人称并列时，通常按“第二人称、第三人称、第一人称”的顺序排列。', 'You, he and I have done our best.\n你、他和我都已经尽力了。'],
   '034': ['we + you + they：多个复数人称并列时，通常按“第一人称、第二人称、第三人称”的顺序排列。', 'We, you and they are all Chinese.\n我们、你们和他们都是中国人。'],
   '037': ['It is/was + 被强调部分 + that/who + 其他部分：用于强调主语、宾语或状语。', '被强调部分指人时可用 who 或 that，其他情况通常用 that。\nIt was not until I came here that I realized that this place was famous not only for its beauty but also for its weather.\n直到来到这里，我才意识到这个地方不仅以美景闻名，也以气候闻名。'],

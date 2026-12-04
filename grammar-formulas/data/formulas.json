@@ -7,11 +7,11 @@
   "categories": [
     {
       "id": "nouns",
-      "name": "名词与所有格",
+      "name": "名词、数量与所有格",
       "range": "001—013",
       "from": 1,
       "to": 13,
-      "note": "名词的数、量词、所有格"
+      "note": "名词的数、数量表达、’s 所有格和 of 所有格"
     },
     {
       "id": "articles",
@@ -227,48 +227,48 @@
       "key": "005",
       "number": 5,
       "label": "005",
-      "formula": "单数名词词尾+’、表示所属",
-      "details": "the children’s toys 儿童玩具\ntoday’s news 今天的新闻",
+      "formula": "单数名词 + ’s：构成 ’s 所有格。",
+      "details": "the children’s toys\n孩子们的玩具\ntoday’s news\n今天的新闻",
       "category": "nouns"
     },
     {
       "key": "006",
       "number": 6,
       "label": "006",
-      "formula": "复数名词词尾（以s结尾）+’表示所属",
-      "details": "My parents’\nhometown is very beautiful.\n我父母的家乡非常美。",
+      "formula": "以 -s 结尾的复数名词 + ’：构成 ’s 所有格。",
+      "details": "My parents’ hometown is very beautiful.\n我父母的家乡很美。",
       "category": "nouns"
     },
     {
       "key": "007",
       "number": 7,
       "label": "007",
-      "formula": "A(+B... +and + C+’s表示两者或多者共同拥有",
-      "details": "Professor Wang is Li Ming and Li Ling’s mother.\n王教授是李明和李玲的妈妈。",
+      "formula": "A and B + ’s：表示两人或多人共同拥有。",
+      "details": "Professor Wang is Li Ming and Li Ling’s mother.\n王教授是李明和李玲共同的母亲。",
       "category": "nouns"
     },
     {
       "key": "008",
       "number": 8,
       "label": "008",
-      "formula": "A+’s(+B+’s...）+ and + C+’s 表示两者或多者分别拥有",
-      "details": "Tim’s and Peter’ fathers both teach in the same school.\n蒂姆的爸爸和彼得的爸爸在同一所学校教学。",
+      "formula": "A’s and B’s：表示两人或多人分别拥有。",
+      "details": "Tim’s and Peter’s fathers both teach in the same school.\n蒂姆的父亲和彼得的父亲都在同一所学校任教。",
       "category": "nouns"
     },
     {
       "key": "009",
       "number": 9,
       "label": "009",
-      "formula": "名词+of+名词 一般用于无生命事物的名词，有时也可表示人或其他有生",
-      "details": "命事物的名词间的所有关系。\nThe windows of that house are broken.\n那间屋子的窗户破了。",
+      "formula": "名词 + of + 名词：构成 of 所有格。",
+      "details": "of 所有格通常表示无生命事物之间的所属或部分关系，也可以用于人或其他有生命事物。\nThe windows of that house are broken.\n那座房子的窗户破了。",
       "category": "nouns"
     },
     {
       "key": "010",
       "number": 10,
       "label": "010",
-      "formula": "名词+of+名词的’s所有格",
-      "details": "I have only read four books of Dickens’\n我只看过狄更斯的四本书。",
+      "formula": "名词 + of + 名词性 ’s 所有格：构成双重所有格。",
+      "details": "I have read only four books of Dickens’s.\n我只读过狄更斯作品中的四本。\n双重所有格通常表示所属对象中的一个或一些。",
       "category": "nouns"
     },
     {
