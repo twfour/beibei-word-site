@@ -5,11 +5,10 @@ const count = document.querySelector("#resultCount");
 const search = document.querySelector("#searchInput");
 const empty = document.querySelector("#emptyState");
 
-const pad = number => String(number).padStart(3, "0");
 const normalize = value => value.toLowerCase().replace(/\s+/g, "");
 
 function renderCategories() {
-  const all = `<button class="category-card active" data-category="all"><span class="num"><b>ALL</b><b>001—400</b></span><strong>全部公式</strong><p>从完整编号中搜索或顺序浏览</p></button>`;
+  const all = `<button class="category-card active" data-category="all"><span class="num"><b>ALL</b><b>${state.data.items.length} CARDS</b></span><strong>全部公式</strong><p>按原资料编号搜索或顺序浏览</p></button>`;
   grid.innerHTML = all + state.data.categories.map((category, index) => `
     <button class="category-card" data-category="${category.id}">
       <span class="num"><b>0${index + 1}</b><b>${category.range}</b></span>
@@ -23,7 +22,7 @@ function selectedItems() {
     const inCategory = state.category === "all" || item.category === state.category;
     if (!inCategory) return false;
     if (!query) return true;
-    const haystack = normalize(`${pad(item.number)} ${item.number} ${item.formula} ${item.details}`);
+    const haystack = normalize(`${item.label} ${item.number} ${item.formula} ${item.details}`);
     return haystack.includes(query);
   });
 }
@@ -32,8 +31,8 @@ function card(item) {
   const category = state.data.categories.find(entry => entry.id === item.category);
   const safeFormula = item.formula.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
   const safeDetails = item.details.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
-  return `<details class="formula-card" id="f-${pad(item.number)}" ${state.expanded ? "open" : ""}>
-    <summary><span class="formula-no">F-${pad(item.number)}</span><span class="formula-main">${safeFormula}</span><span class="toggle">+</span></summary>
+  return `<details class="formula-card" id="f-${item.key}" ${state.expanded ? "open" : ""}>
+    <summary><span class="formula-no">F-${item.label}</span><span class="formula-main">${safeFormula}</span><span class="toggle">+</span></summary>
     <div class="formula-detail">${safeDetails || "原资料本条未附加例句。"}<br><span class="formula-tag">${category.name}</span></div>
   </details>`;
 }
@@ -41,7 +40,7 @@ function card(item) {
 function renderItems() {
   const items = selectedItems();
   list.innerHTML = items.map(card).join("");
-  count.textContent = state.category === "all" ? `显示 ${items.length} / 400 条公式` : `当前分类共 ${items.length} 条公式`;
+  count.textContent = state.category === "all" ? `显示 ${items.length} / ${state.data.items.length} 张规则卡` : `当前分类共 ${items.length} 张规则卡`;
   empty.hidden = items.length !== 0;
   list.hidden = items.length === 0;
 }
@@ -75,7 +74,7 @@ document.querySelector("#randomButton").addEventListener("click", () => {
   const items = selectedItems();
   if (!items.length) return;
   const item = items[Math.floor(Math.random() * items.length)];
-  const target = document.querySelector(`#f-${pad(item.number)}`);
+  const target = document.querySelector(`#f-${item.key}`);
   target.open = true;
   target.scrollIntoView({ behavior: "smooth", block: "center" });
 });
