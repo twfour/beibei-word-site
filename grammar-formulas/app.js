@@ -6,6 +6,24 @@ const search = document.querySelector("#searchInput");
 const empty = document.querySelector("#emptyState");
 
 const normalize = value => value.toLowerCase().replace(/\s+/g, "");
+const escapeHtml = value => value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+
+function renderDetails(text) {
+  return text.split("\n").map(line => {
+    if (!line.trim()) return '<span class="detail-spacer" aria-hidden="true"></span>';
+    const hasChinese = /[\u3400-\u9fff]/.test(line);
+    const hasEnglish = /[A-Za-z]/.test(line);
+    if (hasChinese && hasEnglish) {
+      const segments = line.split(/([\u3400-\u9fff，。；：、“”‘’（）]+)/).filter(Boolean).map(segment => {
+        const language = /[\u3400-\u9fff]/.test(segment) ? "zh" : "en";
+        return `<span class="segment-${language}" lang="${language === "zh" ? "zh-CN" : "en"}">${escapeHtml(segment)}</span>`;
+      }).join("");
+      return `<span class="detail-line mixed-example">${segments}</span>`;
+    }
+    const language = hasChinese ? "zh" : "en";
+    return `<span class="detail-line example-${language}" lang="${language === "zh" ? "zh-CN" : "en"}">${escapeHtml(line)}</span>`;
+  }).join("");
+}
 
 function renderCategories() {
   const all = `<button class="category-card active" data-category="all"><span class="num"><b>ALL</b><b>${state.data.items.length} CARDS</b></span><strong>全部公式</strong><p>按原资料编号搜索或顺序浏览</p></button>`;
@@ -29,12 +47,12 @@ function selectedItems() {
 
 function card(item) {
   const category = state.data.categories.find(entry => entry.id === item.category);
-  const safeExpression = item.formula.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
-  const safeMeaning = (item.meaning || "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
-  const safeDetails = item.details.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+  const safeExpression = escapeHtml(item.formula);
+  const safeMeaning = escapeHtml(item.meaning || "");
+  const safeDetails = renderDetails(item.details);
   return `<details class="formula-card" id="f-${item.key}" ${state.expanded ? "open" : ""}>
     <summary><span class="formula-main"><span class="formula-expression">${safeExpression}</span>${safeMeaning ? `<span class="formula-meaning">${safeMeaning}</span>` : ""}</span><span class="toggle">+</span></summary>
-    <div class="formula-detail">${safeDetails || "原资料本条未附加例句。"}<br><span class="formula-tag">${category.name}</span></div>
+    <div class="formula-detail">${safeDetails || '<span class="detail-line example-zh" lang="zh-CN">原资料本条未附加例句。</span>'}<span class="formula-tag">${escapeHtml(category.name)}</span></div>
   </details>`;
 }
 
