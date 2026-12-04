@@ -312,28 +312,28 @@
       "key": "014",
       "number": 14,
       "label": "014",
-      "formula": "a/an +单数可数名词",
-      "details": "square has four sides. 正方形有四条边。",
+      "formula": "a/an + 单数可数名词",
+      "details": "A square has four sides.\n正方形有四条边。",
       "category": "articles",
-      "meaning": ""
+      "meaning": "可用一个成员代表一类人或事物，也可表示泛指的单个事物。"
     },
     {
       "key": "015",
       "number": 15,
       "label": "015",
-      "formula": "the+单数可数名词",
-      "details": "The tiger is without doubt the most magnificent of the big\ncats.\n老虎无疑是大型猫科动物中最威武的。",
+      "formula": "the + 单数可数名词",
+      "details": "The tiger is in danger of extinction.\n老虎正面临灭绝的危险。",
       "category": "articles",
-      "meaning": ""
+      "meaning": "可用单数名词概括整个类别，常见于较正式的表达。"
     },
     {
       "key": "016",
       "number": 16,
       "label": "016",
-      "formula": "零冠词+复数可数名词/不可数名词",
-      "details": "Plastic is hard to break up. 塑料很难分解。",
+      "formula": "零冠词 + 复数可数名词/不可数名词",
+      "details": "Tigers are in danger of extinction.\n老虎正面临灭绝的危险。\nPlastic is hard to break down.\n塑料很难分解。",
       "category": "articles",
-      "meaning": ""
+      "meaning": "用于泛指一类人、事物或物质。"
     },
     {
       "key": "017",
@@ -349,9 +349,9 @@
       "number": 18,
       "label": "018",
       "formula": "a/an + 专有名词",
-      "details": "的时间。\nThe story took place in an October in the 1980s.\n这个故事发生在 20世纪80年代一个10月。",
+      "details": "A Mr Smith called you this morning.\n今天上午有一位史密斯先生给你打过电话。\nThe story took place in an October in the 1980s.\n故事发生在20世纪80年代的某个十月。",
       "category": "articles",
-      "meaning": "表示具有某种特性的人或物，或某个身份不确定的人。"
+      "meaning": "用于“某个叫……的人”、某位名人的作品或某个不确定的特定时间等特殊含义；不是专有名词的一般用法。"
     },
     {
       "key": "019",
@@ -367,7 +367,7 @@
       "number": 20,
       "label": "020",
       "formula": "a/an + 物质名词",
-      "details": "snow， wind 等前面用不定冠词，表示\n一⋯⋯”之意。\nI’d like a coffee and a chicken sandwich， sir.\n先生，我要一杯咖啡和一个鸡肉三明治。",
+      "details": "I’d like a coffee, please.\n请给我一杯咖啡。\n物质名词表示“一份、一杯、一种”等可数概念时，可与 a/an 连用。",
       "category": "articles",
       "meaning": "物质名词具体化，表示一种、一份或一次相关事物。"
     },
@@ -375,37 +375,37 @@
       "key": "021",
       "number": 21,
       "label": "021",
-      "formula": "the+名词 特指上文提到过的、特定的或谈话双方都熟悉的人或事物",
-      "details": "visited a church in Jinan. The church was built in the\nearly 1900s.\n我在济南参观了一座教堂。这座教堂建于 20世纪初。",
+      "formula": "the + 名词",
+      "details": "I visited a church in Jinan. The church was built in the early 1900s.\n我在济南参观了一座教堂。这座教堂建于20世纪初。",
       "category": "articles",
-      "meaning": ""
+      "meaning": "表示上文已经提到、语境中可以确定或谈话双方都知道的人或事物。"
     },
     {
       "key": "022",
       "number": 22,
       "label": "022",
-      "formula": "the + sun/earth 等",
-      "details": "As time goes on, we will know more about the Mars.\n随着时间的推移，我们对火星的了解会更多。",
+      "formula": "the + sun/earth/moon 等",
+      "details": "The earth moves around the sun.\n地球绕太阳运行。\n行星名称通常不用冠词，如 Mars、Venus。",
       "category": "articles",
-      "meaning": "表示自然界独一无二的事物的名词前要用定冠词。"
+      "meaning": "用于在当前语境中独一无二的事物；普通行星名称通常不用 the。"
     },
     {
       "key": "024",
       "number": 24,
       "label": "024",
-      "formula": "the + 专有名词",
-      "details": "般都要加定冠词。\nWe are said to be living in the Information Age, a time of\nnew diseoveries and great changes.据说我们生活在信息时代，一个充\n满了新发现和巨大变化的时代。",
+      "formula": "the + 特定类型的专有名称",
+      "details": "The United States is a large country.\n美国是一个幅员辽阔的国家。\nWe sailed across the Pacific Ocean.\n我们横渡了太平洋。",
       "category": "articles",
-      "meaning": "用于由普通名词构成的专有名称或组织名称等。"
+      "meaning": "用于复数国名或家族姓氏、含 Republic/Kingdom/States 等普通名词的国名、江河海洋与山脉、部分组织机构和报刊名称；多数人名、城市名及单数国家名不用 the。"
     },
     {
       "key": "025",
       "number": 25,
       "label": "025",
-      "formula": "the+方位名词",
-      "details": "from the behind 从后面\nto the right 朝右边",
+      "formula": "the + 方位名词",
+      "details": "The sun rises in the east.\n太阳从东方升起。\nTurn to the right.\n向右转。",
       "category": "articles",
-      "meaning": ""
+      "meaning": "方位作名词或表示区域时常用 the，如 in the east、to the north；作副词时通常不用，如 go east。"
     },
     {
       "key": "026",
@@ -420,19 +420,19 @@
       "key": "027",
       "number": 27,
       "label": "027",
-      "formula": "the + 西洋乐器或文艺活动类名词",
-      "details": "运动场所的名词前用定冠词。\nI play the guitar in the school band.\n我在学校乐队里面弹吉他。",
+      "formula": "play + the + 西洋乐器名词",
+      "details": "I play the guitar in the school band.\n我在学校乐队里弹吉他。\n球类、棋类和一般运动名称前通常不用 the，如 play football、play chess。",
       "category": "articles",
-      "meaning": "表示演奏某种西洋乐器或参加特定文艺活动。"
+      "meaning": "表示演奏西洋乐器时通常用 the；球类、棋类和一般运动名称前通常不用 the。"
     },
     {
       "key": "028",
       "number": 28,
       "label": "028",
-      "formula": "动词+sb.+介词+the+身体部位",
-      "details": "The father led his daughter by the hand and walked into the\nsupermarket.\n爸爸牵着女儿的手走进了超市。",
+      "formula": "动词 + sb. + 介词 + the + 身体部位",
+      "details": "The father took his daughter by the hand.\n父亲牵着女儿的手。",
       "category": "articles",
-      "meaning": "表示身体部位的名词前要用定冠词 the。"
+      "meaning": "在“抓住、击打、牵引某人的某个身体部位”等结构中，常用“介词 + the + 身体部位”，而不是物主代词。"
     },
     {
       "key": "029",
@@ -465,10 +465,10 @@
       "key": "032",
       "number": 32,
       "label": "032",
-      "formula": "all/both/double/half/twice 等+the+名词",
-      "details": "A11 the students in the class went out.\n班里所有的学生都出去了。",
+      "formula": "all/both/double/half/twice + the + 名词",
+      "details": "All the students in the class went out.\n班里所有学生都出去了。",
       "category": "articles",
-      "meaning": ""
+      "meaning": "all、both、double、half、twice 等前位限定词通常置于 the 之前。"
     },
     {
       "key": "033",
