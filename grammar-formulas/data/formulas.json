@@ -196,7 +196,7 @@
       "number": 1,
       "label": "001",
       "formula": "a+单数量词+of+复数可数名词",
-      "details": "basket of eggs 一篮子鸡蛋\na group of children一群孩子",
+      "details": "basket of eggs\n一篮子鸡蛋\na group of children\n一群孩子",
       "category": "nouns",
       "meaning": ""
     },
@@ -205,7 +205,7 @@
       "number": 2,
       "label": "002",
       "formula": "数词+复数量词+of+复数可数名词",
-      "details": "two boxes of pens 两盒钢笔\ntwo baskets of apples 两篮子苹果",
+      "details": "two boxes of pens\n两盒钢笔\ntwo baskets of apples\n两篮子苹果",
       "category": "nouns",
       "meaning": ""
     },
@@ -214,7 +214,7 @@
       "number": 3,
       "label": "003",
       "formula": "a+单数量词+of+不可数名词",
-      "details": "piece of chalk 一支粉笔\na bit of bread 一点面包",
+      "details": "piece of chalk\n一支粉笔\na bit of bread\n一点面包",
       "category": "nouns",
       "meaning": ""
     },
@@ -223,7 +223,7 @@
       "number": 4,
       "label": "004",
       "formula": "数词+复数量词+of+不可数名词",
-      "details": "two glasses of milk 两杯牛奶\nthree cups of coffee 三杯咖啡",
+      "details": "two glasses of milk\n两杯牛奶\nthree cups of coffee\n三杯咖啡",
       "category": "nouns",
       "meaning": ""
     },
@@ -286,7 +286,7 @@
       "number": 11,
       "label": "011",
       "formula": "many / a great many / quite a few + 复数可数名词",
-      "details": "quite a few 等。\nHe made a great many mistakes. 他犯了许多错误。",
+      "details": "quite a few\n等。\nHe made a great many mistakes.\n他犯了许多错误。",
       "category": "nouns",
       "meaning": "这些词或短语只修饰复数可数名词。"
     },
@@ -295,7 +295,7 @@
       "number": 12,
       "label": "012",
       "formula": "much / a good deal of / a large amount of + 不可数名词",
-      "details": "of，a good/great/large amount of 等。\nwe got little help from them. 我们没有从他们那儿得到什么帮助。",
+      "details": "of，a good/great/large amount of\n等。\nwe got little help from them.\n我们没有从他们那儿得到什么帮助。",
       "category": "nouns",
       "meaning": "这些词或短语只修饰不可数名词。"
     },
@@ -547,7 +547,7 @@
       "number": 41,
       "label": "041",
       "formula": "It+be+名词+不定式/ that 从句",
-      "details": "it 作形式主语，后面的不定式或 that从句是句子的真正主语。\nIt is an honour for me to be invited to speak here. 我很荣幸应邀在这里讲话。",
+      "details": "it 作形式主语，后面的不定式或 that从句是句子的真正主语。\nIt is an honour for me to be invited to speak here.\n我很荣幸应邀在这里讲话。",
       "category": "pronouns",
       "meaning": ""
     },
@@ -664,7 +664,7 @@
       "number": 54,
       "label": "054",
       "formula": "such + be...",
-      "details": "Such were her wishes. 这就是她的愿望。",
+      "details": "Such were her wishes.\n这就是她的愿望。",
       "category": "pronouns",
       "meaning": "be 的单复数形式由其后的名词或代词决定。"
     },
@@ -673,7 +673,7 @@
       "number": 55,
       "label": "055",
       "formula": "none (+ of + 复数可数名词或不可数名词) / no one",
-      "details": "None of the people present agreed to the plan. 在场的没有一个同意这项计划。",
+      "details": "None of the people present agreed to the plan.\n在场的没有一个同意这项计划。",
       "category": "pronouns",
       "meaning": "none 可指人或物；no one 只指人。"
     },
@@ -799,7 +799,7 @@
       "number": 69,
       "label": "069",
       "formula": "on+表示具体时间的名词",
-      "details": "on Sunday morning 在星期天的早上\non a rainy night of August 18 在8月18日的一个雨夜",
+      "details": "on Sunday morning\n在星期天的早上\non a rainy night of August 18\n在8月18日的一个雨夜",
       "category": "prepositions",
       "meaning": "表示在特定的日子、具体日期、星期几、节日或"
     },
@@ -826,7 +826,7 @@
       "number": 72,
       "label": "072",
       "formula": "on/ in/above/over+名词",
-      "details": "There is a picture on the wall. 墙上有幅画。\nThe plane flew above the clouds.\n飞机在云层之上飞行。",
+      "details": "There is a picture on the wall.\n墙上有幅画。\nThe plane flew above the clouds.\n飞机在云层之上飞行。",
       "category": "prepositions",
       "meaning": "意为“在⋯⋯上面”"
     },
@@ -862,7 +862,7 @@
       "number": 76,
       "label": "076",
       "formula": "with/by/in+表示方式、工具的名词",
-      "details": "cut the cake with the knife. 我用刀子把蛋糕切开。",
+      "details": "cut the cake with the knife.\n我用刀子把蛋糕切开。",
       "category": "prepositions",
       "meaning": "意为“用⋯⋯来做”。"
     },
@@ -907,7 +907,7 @@
       "number": 81,
       "label": "081",
       "formula": "for + 时间段或距离",
-      "details": "wait, live 及表示“位移”意义的动词后。\nThe meeting lasted (for) three hours.\n会议持续了3个小时。",
+      "details": "wait, live\n及表示“位移”意义的动词后。\nThe meeting lasted (for) three hours.\n会议持续了3个小时。",
       "category": "prepositions",
       "meaning": "for 常置于时间段或距离之前。"
     },
@@ -1006,7 +1006,7 @@
       "number": 92,
       "label": "092",
       "formula": "复合不定代词 + 形容词",
-      "details": "something interesting 有趣的事情\nnothing special 没什么特别的",
+      "details": "something interesting\n有趣的事情\nnothing special\n没什么特别的",
       "category": "adjectives",
       "meaning": "形容词修饰复合不定代词时要后置。"
     },
@@ -1060,7 +1060,7 @@
       "number": 98,
       "label": "098",
       "formula": "... not as/so+形容词原级+as...",
-      "details": "She is not as/so happy as she pretends. 她并不像她假装得那么高兴。",
+      "details": "She is not as/so happy as she pretends.\n她并不像她假装得那么高兴。",
       "category": "adjectives",
       "meaning": "意为“⋯⋯不像⋯⋯一样⋯⋯”"
     },
@@ -1393,7 +1393,7 @@
       "number": 135,
       "label": "135",
       "formula": "主语+谓语+宾语+副词",
-      "details": "study English very hard. 我非常努力地学习英语。",
+      "details": "study English very hard.\n我非常努力地学习英语。",
       "category": "adverbs",
       "meaning": "如果动词有宾语，副词一般位于宾语之后。"
     },
@@ -1474,7 +1474,7 @@
       "number": 144,
       "label": "144",
       "formula": "be/look/keep/remain +表语",
-      "details": "He always keeps silent at meeting 开会时他总是保持沉默。",
+      "details": "He always keeps silent at meeting\n开会时他总是保持沉默。",
       "category": "verbs_modals",
       "meaning": "表语说明主语的状况、性质、特征等"
     },
@@ -1717,7 +1717,7 @@
       "number": 171,
       "label": "171",
       "formula": "Shall/Will+主语+动词原形…？",
-      "details": "Will he telephone you at six o 达 clocktonight?今晚6 点他会给你打电话吗？",
+      "details": "Will he telephone you at six o\n达 clocktonight?今晚6 点他会给你打电话吗？",
       "category": "tense_aspect",
       "meaning": "一般疑问句"
     },
@@ -2266,7 +2266,7 @@
       "number": 232,
       "label": "232",
       "formula": "主语 + 及物动词 + 宾语 + to do...",
-      "details": "We advised him to buy the cheaper computer:我们劝他买那一台比较便宜的电脑。",
+      "details": "We advised him to buy the cheaper computer:\n我们劝他买那一台比较便宜的电脑。",
       "category": "nonfinite",
       "meaning": "带 to 的不定式作宾语补足语。"
     },
@@ -2563,7 +2563,7 @@
       "number": 263,
       "label": "263",
       "formula": "These/Those+谓语…，谓语+they?",
-      "details": "Those are yours, aren’ t they？ 那些是你的，是不是？",
+      "details": "Those are yours, aren’ t they？\n那些是你的，是不是？",
       "category": "sentence_types",
       "meaning": "反意疑问句；陈述部分的主语是指示代词时，附加问句的主语要用相应的人称代词。"
     },
@@ -2608,7 +2608,7 @@
       "number": 268,
       "label": "268",
       "formula": "I don’t think/suppose/expect/imagine/believe... + 宾语从句，肯定附加问句",
-      "details": "I don’ t think he will come, will he? 我认为他不会来，对吗？",
+      "details": "I don’ t think he will come, will he?\n我认为他不会来，对吗？",
       "category": "sentence_types",
       "meaning": "否定转移结构的反意疑问句通常与宾语从句保持一致。"
     },
@@ -2941,7 +2941,7 @@
       "number": 304,
       "label": "304",
       "formula": "主句+when/while/as 引导的时间状语从句",
-      "details": "when/while/as 意为“当⋯⋯时候”。\nMary made coffee while her guests werefinishing their meal.\n客人们快吃完饭的时候，玛丽煮了咖啡。",
+      "details": "when/while/as\n意为“当⋯⋯时候”。\nMary made coffee while her guests werefinishing their meal.\n客人们快吃完饭的时候，玛丽煮了咖啡。",
       "category": "adverbial_clauses",
       "meaning": "时间状语从句"
     },
@@ -2968,7 +2968,7 @@
       "number": 307,
       "label": "307",
       "formula": "主句+since 引导的时间状语从句",
-      "details": "Mary has been in Shanghai since she left Beijing,玛丽自从离开北京后就一直在上海。",
+      "details": "Mary has been in Shanghai since she left Beijing,\n玛丽自从离开北京后就一直在上海。",
       "category": "adverbial_clauses",
       "meaning": "时间状语从句"
     },
@@ -2986,7 +2986,7 @@
       "number": 309,
       "label": "309",
       "formula": "主句+because/as/since 引导的原因状语从句",
-      "details": "As all the seats were full, he had to stand up.\n由于所有的位子都满了，他只好站着。\nbecause, since, as 的区别",
+      "details": "As all the seats were full, he had to stand up.\n由于所有的位子都满了，他只好站着。\nbecause, since, as\n的区别",
       "category": "adverbial_clauses",
       "meaning": "原因状语从句"
     },
@@ -3076,7 +3076,7 @@
       "number": 319,
       "label": "319",
       "formula": "主句+as 引导的方式状语从句",
-      "details": "as if/as though 引导的方式状语从句\nYou ought to do as Paul tells you.\n你应该按照保罗吩咐你的去做。",
+      "details": "as if/as though\n引导的方式状语从句\nYou ought to do as Paul tells you.\n你应该按照保罗吩咐你的去做。",
       "category": "adverbial_clauses",
       "meaning": "方式状语从句"
     },
@@ -3265,7 +3265,7 @@
       "number": 340,
       "label": "340",
       "formula": "时间/距离/价值/重量等+单数谓语",
-      "details": "A thousand miles is a very long distance.1,000 英里是一段很长的距离。",
+      "details": "A thousand miles is a very long distance.1,000\n英里是一段很长的距离。",
       "category": "agreement",
       "meaning": "表示时间、距离、重量等的复数名词常作为一个整体看待，作主语时谓语动词需用单数。"
     },
@@ -3292,7 +3292,7 @@
       "number": 343,
       "label": "343",
       "formula": "a number of+复数名词+复数谓语",
-      "details": "A number of will be graduatesare voluntarily going to work in the West of China. 许多即将毕业的大学生打算自愿到中国西部工作。",
+      "details": "A number of will be graduatesare voluntarily going to work in the West of China.\n许多即将毕业的大学生打算自愿到中国西部工作。",
       "category": "agreement",
       "meaning": ""
     },
@@ -3346,7 +3346,7 @@
       "number": 349,
       "label": "349",
       "formula": "复数主语+复数谓语",
-      "details": "All the students in our class arehardworking. 我们班所有的学生学习都很用功。",
+      "details": "All the students in our class arehardworking.\n我们班所有的学生学习都很用功。",
       "category": "agreement",
       "meaning": ""
     },
@@ -3364,7 +3364,7 @@
       "number": 351,
       "label": "351",
       "formula": "people/police/cattle 等+复数谓语",
-      "details": "people, police,cattle 是只表示复数意义的集体名词，作主语时,谓语动词用复数。\nMany people were present at the meeting.\n许多人出席了会议。",
+      "details": "people, police,cattle\n是只表示复数意义的集体名词，作主语时,谓语动词用复数。\nMany people were present at the meeting.\n许多人出席了会议。",
       "category": "agreement",
       "meaning": ""
     },
@@ -3499,7 +3499,7 @@
       "number": 366,
       "label": "366",
       "formula": "特殊疑问词(+名词)+be 动词+there..?",
-      "details": "How many people are there in your family? 你家有几口人？",
+      "details": "How many people are there in your family?\n你家有几口人？",
       "category": "existential",
       "meaning": "There be 的特殊疑问句式"
     },
@@ -3517,7 +3517,7 @@
       "number": 368,
       "label": "368",
       "formula": "There+stand/lie/live 等+主语..",
-      "details": "There be 句式中的 be 动词可用动词 stand,lie, live 等替换。\nThere stands a temple on the top of themountain.\n山顶上有一座庙。",
+      "details": "There be\n句式中的 be 动词可用动词 stand,lie, live 等替换。\nThere stands a temple on the top of themountain.\n山顶上有一座庙。",
       "category": "existential",
       "meaning": ""
     },
@@ -3787,7 +3787,7 @@
       "number": 398,
       "label": "398",
       "formula": "“二随宾”原则",
-      "details": "He said to Kate, “ How is yoursister now? ” 一 He asked Kate how her sister was then.他问凯特她妹妹那时怎么样了。",
+      "details": "He said to Kate, “ How is yoursister now? ”\n一 He asked Kate how her sister was then.他问凯特她妹妹那时怎么样了。",
       "category": "reported",
       "meaning": "直接引语变间接引语时，第二人称代词通常随引述动词的宾语变化。"
     },

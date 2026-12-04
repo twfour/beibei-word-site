@@ -492,6 +492,21 @@ for (const item of data.items) {
   item.details = removeOcrHardWraps(item.details);
 }
 
+function splitBilingualExampleLines(text) {
+  return text.split('\n').flatMap(line => {
+    const firstChinese = line.search(/[\u3400-\u9fff]/);
+    if (firstChinese <= 0) return [line];
+    const english = line.slice(0, firstChinese).trim();
+    const chinese = line.slice(firstChinese).trim();
+    const words = english.match(/[A-Za-z]+(?:[’'][A-Za-z]+)?/g) || [];
+    const looksLikeExample = /[.!?？:]\s*$/.test(english) ||
+      (words.length >= 2 && !/[+=]/.test(english));
+    return looksLikeExample ? [english, chinese] : [line];
+  }).join('\n');
+}
+
+for (const item of data.items) item.details = splitBilingualExampleLines(item.details);
+
 function moveLeadingExplanation(item) {
   const lines = item.details.split('\n').map(line => line.trim()).filter(Boolean);
   const firstExample = lines.findIndex(line => /^[^\u3400-\u9fff]*[A-Za-z]/.test(line));
