@@ -27,28 +27,10 @@ function selectedItems() {
   });
 }
 
-function splitFormula(text) {
-  const meaningMatch = text.match(/^(.*?)(意为|表示)(.*)$/);
-  if (meaningMatch) {
-    return { expression: meaningMatch[1].trim(), meaning: `${meaningMatch[2]}${meaningMatch[3]}`.trim() };
-  }
-  const colonIndex = text.search(/[：:]/);
-  if (colonIndex > 0) {
-    const before = text.slice(0, colonIndex).trim();
-    const after = text.slice(colonIndex + 1).trim();
-    if (/[\u4e00-\u9fff]/.test(before) && /[+./()A-Za-z]/.test(after)) {
-      return { expression: after, meaning: before };
-    }
-    return { expression: before, meaning: after };
-  }
-  return { expression: text, meaning: "" };
-}
-
 function card(item) {
   const category = state.data.categories.find(entry => entry.id === item.category);
-  const parts = splitFormula(item.formula);
-  const safeExpression = parts.expression.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
-  const safeMeaning = parts.meaning.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+  const safeExpression = item.formula.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+  const safeMeaning = (item.meaning || "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
   const safeDetails = item.details.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
   return `<details class="formula-card" id="f-${item.key}" ${state.expanded ? "open" : ""}>
     <summary><span class="formula-main"><span class="formula-expression">${safeExpression}</span>${safeMeaning ? `<span class="formula-meaning">${safeMeaning}</span>` : ""}</span><span class="toggle">+</span></summary>

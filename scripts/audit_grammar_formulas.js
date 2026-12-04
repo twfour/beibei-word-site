@@ -126,6 +126,126 @@ for (const item of data.items) {
   if (overrides[item.label]) [item.formula, item.details] = overrides[item.label];
 }
 
+// The scan often joined the grammar pattern and its explanation into one line.
+// Store them separately so typography never depends on a runtime text guess.
+function separatePatternAndMeaning(text) {
+  let formula = text.trim();
+  let meaning = '';
+
+  const colon = formula.search(/[：:]/);
+  if (colon > 0) {
+    const before = formula.slice(0, colon).trim();
+    const after = formula.slice(colon + 1).trim();
+    const beforeLooksLikePattern = /[+/.()…’']|\b(?:do|be|did|done|doing|that|if|as|to)\b/i.test(before);
+    const beforeLooksLikeLabel = /(句式?|语态|从句|倒装|感叹句|祈使句)$/.test(before);
+    if (beforeLooksLikeLabel && /[+/.()…?？]|\b(?:do|be|did|done|doing|that|if|as|to)\b/i.test(after)) {
+      formula = after;
+      meaning = before;
+    } else if (beforeLooksLikePattern) {
+      formula = before;
+      meaning = after;
+    } else if (after) {
+      formula = after;
+      meaning = before;
+    }
+  }
+
+  if (!meaning) {
+    const markers = [
+      /\s+意为/, /意为/, /\s+表示(?!时间|地点|方式|工具|种类|数量|度量|种族|国籍)/,
+      /\s+用于/, /\s+构成/, /\s+只修饰/, /\s+一般用于/, /\s+常用于/,
+      /\s+这类/, /\s+表语说明/, /\s+助动词/, /\s+形容词修饰/,
+      /\s+不定式作/, /\s+动名词作/, /\s+序数词前/, /\s+多个副词/,
+      /\s+地点副词和时间副词/, /\s+方式副词短的/, /\s+如果动词有宾语/,
+      /\s+肯定句/, /\s+否定句/, /\s+一般疑问句/, /\s+特殊疑问句/,
+      /(?<=[.…）)])肯定句/, /(?<=[.…）)])否定句/, /(?<=[？?])一般疑问句/,
+      /(?<=[？?])特殊疑问句/, /(?<=[.…])不定式作/, /(?<=[.…])动名词作/,
+      /(?<=do\.\.)带 to 的不定式作/,
+      /(?<=名词)用于/, /(?<=距离) for 多用于/, /(?<=形容词)，形容词修饰/,
+      /(?<=名词…)\.形容词比较级用于/,
+    ];
+    let cut = -1;
+    for (const marker of markers) {
+      const match = formula.match(marker);
+      if (match && (cut < 0 || match.index < cut)) cut = match.index;
+    }
+    if (cut > 0) {
+      meaning = formula.slice(cut).trim();
+      formula = formula.slice(0, cut).trim();
+    }
+  }
+
+  return { formula: formula.replace(/[，,。；;]+$/, '').trim(), meaning: meaning.trim() };
+}
+
+for (const item of data.items) {
+  const separated = separatePatternAndMeaning(item.formula);
+  item.formula = separated.formula;
+  item.meaning = separated.meaning || item.meaning || '';
+  if (/^(?:There be(?: 的)?(?:肯定|否定|一般疑问|特殊疑问)句式|[^+]+(?:语态|从句|倒装))$/.test(item.formula) && /[+/.()…?？]/.test(item.meaning)) {
+    [item.formula, item.meaning] = [item.meaning, item.formula];
+  }
+  if (/^意为/.test(item.formula) && /[+/.()…?？]/.test(item.meaning)) {
+    [item.formula, item.meaning] = [item.meaning, item.formula];
+  }
+}
+
+const separatedCorrections = {
+  '008': ["A’s and B’s", '表示两人或多人分别拥有。'],
+  '011': ['many / a great many / quite a few + 复数可数名词', '这些词或短语只修饰复数可数名词。'],
+  '012': ['much / a good deal of / a large amount of + 不可数名词', '这些词或短语只修饰不可数名词。'],
+  '013': ['a lot of / plenty of / quantities of + 复数可数名词或不可数名词', '这些短语既可修饰复数可数名词，也可修饰不可数名词。'],
+  '017': ['a/an + 单数可数名词', '表示泛指、初次提到或“一、每”等意义。'],
+  '018': ['a/an + 专有名词', '表示具有某种特性的人或物，或某个身份不确定的人。'],
+  '019': ['a/an + 抽象名词', '抽象名词具体化，表示具体的人、事物或某种情感体验。'],
+  '020': ['a/an + 物质名词', '物质名词具体化，表示一种、一份或一次相关事物。'],
+  '024': ['the + 专有名词', '用于由普通名词构成的专有名称或组织名称等。'],
+  '027': ['the + 西洋乐器或文艺活动类名词', '表示演奏某种西洋乐器或参加特定文艺活动。'],
+  '054': ['such + be...', 'be 的单复数形式由其后的名词或代词决定。'],
+  '055': ['none (+ of + 复数可数名词或不可数名词) / no one', 'none 可指人或物；no one 只指人。'],
+  '068': ['the + 序数词 + 单数可数名词 / a/an + 序数词 + 单数可数名词', 'the 表示顺序；a/an 表示“又一、再一”。'],
+  '071': ['after + 表示时间段的名词', '用于过去时，表示一段时间之后。'],
+  '081': ['for + 时间段或距离', 'for 常置于时间段或距离之前。'],
+  '092': ['复合不定代词 + 形容词', '形容词修饰复合不定代词时要后置。'],
+  '093': ['名词 + 形容词短语', '形容词短语作定语时要后置。'],
+  '094': ['名词 + 形容词 + and/or + 形容词', '两个意义相近或相反的形容词可用 and、or 等连接。'],
+  '106': ['程度词 + 形容词比较级 + than...', '程度词用于说明比较级的程度。'],
+  '114': ['形容词比较级 + than any other + 单数可数名词', '用比较级结构表达最高级意义。'],
+  '115': ['否定词 + (a/an) + 形容词比较级 + 名词', '“否定词 + 比较级”可表达最高级意义。'],
+  '130': ['地点副词 + 时间副词', '地点副词和时间副词同时出现时，通常地点在前、时间在后。'],
+  '132': ['强调副词 + 其他副词', '强调动作的方式、状态或程度时，强调副词置于被强调副词之前。'],
+  '134': ['主语 + 谓语 + 副词', '时间、地点、程度、方式或频度副词的位置取决于其功能。'],
+  '138': ['主语 + 不及物动词（短语）', '不及物动词或短语后不直接接宾语。'],
+  '139': ['be + 现在分词', '构成进行时，或构成系表结构。'],
+  '140': ['be + 过去分词', '构成被动语态，或构成系表结构。'],
+  '154': ['could (not) have done...', '表示对过去情况的推测，或表示与过去事实相反的结果。'],
+  '155': ['should (not) have done...', '表示本应做而未做，或本不应做却做了。'],
+  '176': ['主语 + am/is/are about to + 动词原形', '表示马上就要发生的事，通常不与具体将来时间状语连用。'],
+  '177': ['主语 + 动词原形/第三人称单数形式', '一般现在时可表示按时刻表或安排发生的将来动作。'],
+  '227': ['get + 过去分词', '构成 get 型被动，常表示突然、意外或状态变化。'],
+  '232': ['主语 + 及物动词 + 宾语 + to do...', '带 to 的不定式作宾语补足语。'],
+  '241': ['forget/remember to do...', '忘记或记得要做某事。'],
+  '245': ['regret to do...', '很遗憾将要告知或做某事。'],
+  '252': ['Be/动词原形 + 其他成分', '祈使句；主语通常是省略的第二人称 you。'],
+  '268': ['I don’t think/suppose/expect/imagine/believe... + 宾语从句，肯定附加问句', '否定转移结构的反意疑问句通常与宾语从句保持一致。'],
+  '276': ['简单句 + and/not only...but also... + 简单句', '表示并列或递进关系。'],
+  '277': ['简单句 + or/either...or... + 简单句', '表示选择关系。'],
+  '286': ['主句 + whether/if 引导的宾语从句', 'whether/if 表示“是否”。'],
+  '302': ['先行词, + which/who/whom/whose/when/where + 定语从句', '构成非限制性定语从句。'],
+  '308': ['主句 + till/until 引导的时间状语从句', '表示“直到……”。'],
+  '312': ['疑问词-ever / no matter + 疑问词', '引导让步状语从句时，两种结构通常可以互换。'],
+  '315': ['主句 + so/such...that + 结果状语从句', '表示“如此……以至于……”。'],
+  '320': ['主句 + as if/as though + 方式状语从句', '表示与事实相反时，从句常用虚拟语气。'],
+  '335': ['suggestion/advice/demand 等名词 + that + 主语 + (should) do...', '用于表示建议、命令或要求的名词后的表语从句或同位语从句。'],
+  '397': ['“一随主”原则', '直接引语变间接引语时，第一人称代词通常随引述动词的主语变化。'],
+  '398': ['“二随宾”原则', '直接引语变间接引语时，第二人称代词通常随引述动词的宾语变化。'],
+  '399': ['“第三人称不更新”原则', '直接引语变间接引语时，第三人称代词通常不变。'],
+};
+
+for (const item of data.items) {
+  if (separatedCorrections[item.label]) [item.formula, item.meaning] = separatedCorrections[item.label];
+}
+
 data.categories = categories;
 data.source.note = '根据扫描版 PDF 以 macOS Vision 中英双语模式识别，并完成语法分类、句型和中文解释复核；原资料缺少编号023，并重复使用234、235、273三个编号。';
 fs.writeFileSync(file, JSON.stringify(data, null, 2) + '\n');
