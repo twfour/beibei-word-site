@@ -473,6 +473,25 @@ for (const item of data.items) {
   item.details = removeOcrHardWraps(item.details);
 }
 
+function moveLeadingExplanation(item) {
+  const lines = item.details.split('\n').map(line => line.trim()).filter(Boolean);
+  const firstExample = lines.findIndex(line => /^[^\u3400-\u9fff]*[A-Za-z]/.test(line));
+  if (firstExample <= 0) return;
+
+  const explanation = lines.slice(0, firstExample).join(' ').trim();
+  if (!explanation) return;
+
+  // A detailed reviewed meaning supersedes broken OCR continuation fragments.
+  // Short labels such as “反意疑问句” are retained and expanded.
+  if (!item.meaning) item.meaning = explanation;
+  else if (item.meaning.length < 20 && !item.meaning.includes(explanation)) {
+    item.meaning = `${item.meaning}；${explanation}`;
+  }
+  item.details = lines.slice(firstExample).join('\n');
+}
+
+for (const item of data.items) moveLeadingExplanation(item);
+
 data.categories = categories;
 data.source.note = '根据扫描版 PDF 以 macOS Vision 中英双语模式识别，并完成语法分类、句型和中文解释复核；原资料缺少编号023，并重复使用234、235、273三个编号。';
 fs.writeFileSync(file, JSON.stringify(data, null, 2) + '\n');

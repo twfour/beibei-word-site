@@ -304,7 +304,7 @@
       "number": 13,
       "label": "013",
       "formula": "a lot of / plenty of / quantities of + 复数可数名词或不可数名词",
-      "details": "修饰不可数名词的词或短语有 plenty of, lots of, quantities of, a quantity of 等。\nSome police officers in the UK carry guns, but most of them don’ t.\n在英国，一些警官带枪，但大多数不带。",
+      "details": "Some police officers in the UK carry guns, but most of them don’ t.\n在英国，一些警官带枪，但大多数不带。",
       "category": "nouns",
       "meaning": "这些短语既可修饰复数可数名词，也可修饰不可数名词。"
     },
@@ -358,7 +358,7 @@
       "number": 19,
       "label": "019",
       "formula": "a/an + 抽象名词",
-      "details": "绪、情感的人或事时，视为可数名词，可用不定冠词修饰。\nWorking with Jane is a great joy.\n和简一起工作是一件很快乐的事情。",
+      "details": "Working with Jane is a great joy.\n和简一起工作是一件很快乐的事情。",
       "category": "articles",
       "meaning": "抽象名词具体化，表示具体的人、事物或某种情感体验。"
     },
@@ -511,9 +511,9 @@
       "number": 37,
       "label": "037",
       "formula": "It is/was + 被强调部分 + that/who + 其他部分",
-      "details": "被强调部分指人时可用 who 或 that，其他情况通常用 that。\nIt was not until I came here that I realized that this place was famous not only for its beauty but also for its weather.\n直到来到这里，我才意识到这个地方不仅以美景闻名，也以气候闻名。",
+      "details": "It was not until I came here that I realized that this place was famous not only for its beauty but also for its weather.\n直到来到这里，我才意识到这个地方不仅以美景闻名，也以气候闻名。",
       "category": "pronouns",
-      "meaning": "用于强调主语、宾语或状语。"
+      "meaning": "用于强调主语、宾语或状语。；被强调部分指人时可用 who 或 that，其他情况通常用 that。"
     },
     {
       "key": "038",
@@ -529,9 +529,9 @@
       "number": 39,
       "label": "039",
       "formula": "It+be+no use/no good+doing sth.",
-      "details": "的主语，it是形式主语。\nIt is no good turning to him. He is always indifferent towards others' matters.\n向他求助没用，他对别人的事总是漠不关心。",
+      "details": "It is no good turning to him. He is always indifferent towards others' matters.\n向他求助没用，他对别人的事总是漠不关心。",
       "category": "pronouns",
-      "meaning": "意为“做⋯是没用的”，动名词是真正"
+      "meaning": "意为“做⋯是没用的”，动名词是真正；的主语，it是形式主语。"
     },
     {
       "key": "040",
@@ -565,7 +565,7 @@
       "number": 43,
       "label": "043",
       "formula": "It+某些动词+that 从句",
-      "details": "等。\nIt appears that all the files have been deleted.\n所有的档案好像都已经被删除了。",
+      "details": "It appears that all the files have been deleted.\n所有的档案好像都已经被删除了。",
       "category": "pronouns",
       "meaning": "常用于该公式的动词有 appear， seem, happen"
     },
@@ -646,9 +646,9 @@
       "number": 52,
       "label": "052",
       "formula": "one... another... (the other.）",
-      "details": "个⋯⋯)，另一个⋯⋯”\nThe old man’\nS three daughters are all abroad. One is in the\nUS, another is in England and the other seems to be in France.\n这位老人的三个女儿都在国外。 一个在美国，一个在英国，另外一个好像在法国。",
+      "details": "The old man’\nS three daughters are all abroad. One is in the\nUS, another is in England and the other seems to be in France.\n这位老人的三个女儿都在国外。 一个在美国，一个在英国，另外一个好像在法国。",
       "category": "pronouns",
-      "meaning": "意为“(三者以上中的)一个⋯⋯，（一"
+      "meaning": "意为“(三者以上中的)一个⋯⋯，（一；个⋯⋯)，另一个⋯⋯”"
     },
     {
       "key": "053",
@@ -673,7 +673,7 @@
       "number": 55,
       "label": "055",
       "formula": "none (+ of + 复数可数名词或不可数名词) / no one",
-      "details": "的可数名词或不可数名词，后面可以跟 of结构；no one 只能指代指人的可数名词，后面不能跟 of 结构。\nNone of the people present agreed to the plan. 在场的没有一个同意这项计划。",
+      "details": "None of the people present agreed to the plan. 在场的没有一个同意这项计划。",
       "category": "pronouns",
       "meaning": "none 可指人或物；no one 只指人。"
     },
@@ -790,7 +790,7 @@
       "number": 68,
       "label": "068",
       "formula": "the + 序数词 + 单数可数名词 / a/an + 序数词 + 单数可数名词",
-      "details": "意为“第⋯⋯”，用 a/an 意为“另一个，再一个”。\nIn order to find a better job, he decided to study second foreign language.\n为了找一份更好的工作，他决定再学一门外语",
+      "details": "In order to find a better job, he decided to study second foreign language.\n为了找一份更好的工作，他决定再学一门外语",
       "category": "numerals",
       "meaning": "the 表示顺序；a/an 表示“又一、再一”。"
     },
@@ -799,7 +799,7 @@
       "number": 69,
       "label": "069",
       "formula": "on+表示具体时间的名词",
-      "details": "具体某一天的某个时间段上。\non Sunday morning 在星期天的早上\non a rainy night of August 18 在8月18日的一个雨夜",
+      "details": "on Sunday morning 在星期天的早上\non a rainy night of August 18 在8月18日的一个雨夜",
       "category": "prepositions",
       "meaning": "表示在特定的日子、具体日期、星期几、节日或"
     },
@@ -808,7 +808,7 @@
       "number": 70,
       "label": "070",
       "formula": "for+表示时间段的名词",
-      "details": "的句子中。\nI have subseribed to that magazine for three years.\n我订阅那种杂志己经3年了。",
+      "details": "I have subseribed to that magazine for three years.\n我订阅那种杂志己经3年了。",
       "category": "prepositions",
       "meaning": "表示一个时间段，可用于完成时、过去时、将来时"
     },
@@ -943,9 +943,9 @@
       "number": 85,
       "label": "085",
       "formula": "句子（，）+but+句子",
-      "details": "但是⋯⋯”。\nthought we' d be late for the concert, but we ended up getting there ahead of time.\n我以为这次音乐会我们会迟到，但最后却提前到达了。",
+      "details": "thought we' d be late for the concert, but we ended up getting there ahead of time.\n我以为这次音乐会我们会迟到，但最后却提前到达了。",
       "category": "conjunctions",
-      "meaning": "意为“⋯"
+      "meaning": "意为“⋯；但是⋯⋯”。"
     },
     {
       "key": "086",
@@ -961,9 +961,9 @@
       "number": 87,
       "label": "087",
       "formula": "both... and...",
-      "details": "和⋯⋯”\nHe can both write songs and compose music.\n他既会写歌，又会作曲。",
+      "details": "He can both write songs and compose music.\n他既会写歌，又会作曲。",
       "category": "conjunctions",
-      "meaning": "意为“既⋯⋯又⋯⋯"
+      "meaning": "意为“既⋯⋯又⋯⋯；和⋯⋯”"
     },
     {
       "key": "088",
@@ -1024,7 +1024,7 @@
       "number": 94,
       "label": "094",
       "formula": "名词 + 形容词 + and/or + 形容词",
-      "details": "连词连接作定语时，常需要后置。\nPeople in the village, young and old, went to see the film yesterday evening.\n这个村子里的老老少少昨天晚上都去看这场电影了。",
+      "details": "People in the village, young and old, went to see the film yesterday evening.\n这个村子里的老老少少昨天晚上都去看这场电影了。",
       "category": "adjectives",
       "meaning": "两个意义相近或相反的形容词可用 and、or 等连接。"
     },
@@ -1096,7 +1096,7 @@
       "number": 102,
       "label": "102",
       "formula": "not + 形容词比较级 + than...",
-      "details": "过〞\nHis French is not better than yours.\n他的法语不比你的好。",
+      "details": "His French is not better than yours.\n他的法语不比你的好。",
       "category": "adjectives",
       "meaning": "表示“不比……更……”；具体含义取决于语境。"
     },
@@ -1132,18 +1132,18 @@
       "number": 106,
       "label": "106",
       "formula": "程度词 + 形容词比较级 + than...",
-      "details": "者相比时的差距。\nYou are an inch taller than him.\n你比他高一英寸。",
+      "details": "You are an inch taller than him.\n你比他高一英寸。",
       "category": "adjectives",
-      "meaning": "程度词用于说明比较级的程度。"
+      "meaning": "程度词用于说明比较级的程度。；者相比时的差距。"
     },
     {
       "key": "107",
       "number": 107,
       "label": "107",
       "formula": "the + 形容词比较级 + one / the + 比较级 + of the two",
-      "details": "个〞。\n—Which one of thosetwo houses would you buy?\n那两套房子你会买哪一套？\n—I would buy the larger one, because I have a big family.\n我会买那套大一点的，因为我家人多。",
+      "details": "—Which one of thosetwo houses would you buy?\n那两套房子你会买哪一套？\n—I would buy the larger one, because I have a big family.\n我会买那套大一点的，因为我家人多。",
       "category": "adjectives",
-      "meaning": "表示“两者中较……的一个”。"
+      "meaning": "表示“两者中较……的一个”。；个〞。"
     },
     {
       "key": "108",
@@ -1186,9 +1186,9 @@
       "number": 112,
       "label": "112",
       "formula": "Which/Who + be + the + 形容词最高级, A, B or C?",
-      "details": "个/谁最…?\"\nWhich is the most beautiful, rose, jasmineor tulip?\n玫瑰、茉莉、郁金香三种花哪种最漂亮？",
+      "details": "Which is the most beautiful, rose, jasmineor tulip?\n玫瑰、茉莉、郁金香三种花哪种最漂亮？",
       "category": "adjectives",
-      "meaning": "用于三者或三者以上的最高级选择。"
+      "meaning": "用于三者或三者以上的最高级选择。；个/谁最…?\""
     },
     {
       "key": "113",
@@ -1213,7 +1213,7 @@
       "number": 115,
       "label": "115",
       "formula": "否定词 + (a/an) + 形容词比较级 + 名词",
-      "details": "式中表示最高级意义。\nhaven’ t heard a better voice than hers.\n我还没有听过比她更好听的嗓音。",
+      "details": "haven’ t heard a better voice than hers.\n我还没有听过比她更好听的嗓音。",
       "category": "adjectives",
       "meaning": "“否定词 + 比较级”可表达最高级意义。"
     },
@@ -1258,18 +1258,18 @@
       "number": 120,
       "label": "120",
       "formula": ".not+副词比较级+than.",
-      "details": "者）。\nHe arrived at the office not earlier than Itoday.\n他今天没有我到办公室早。",
+      "details": "He arrived at the office not earlier than Itoday.\n他今天没有我到办公室早。",
       "category": "adverbs",
-      "meaning": "意为”前者不比后者更…”（侧重后"
+      "meaning": "意为”前者不比后者更…”（侧重后；者）。"
     },
     {
       "key": "121",
       "number": 121,
       "label": "121",
       "formula": ".no+副词比较级+than...",
-      "details": "者）。\nLily speaks Chinese no more fluently than heryounger brother.\n莉莉汉语说得和她弟弟一样不流利。",
+      "details": "Lily speaks Chinese no more fluently than heryounger brother.\n莉莉汉语说得和她弟弟一样不流利。",
       "category": "adverbs",
-      "meaning": "意为\"前者和后者一样都不…”（侧重前"
+      "meaning": "意为\"前者和后者一样都不…”（侧重前；者）。"
     },
     {
       "key": "122",
@@ -1339,16 +1339,16 @@
       "number": 129,
       "label": "129",
       "formula": "程度副词+状态副词+地点副词+频率副词+时间副词",
-      "details": "句子中作状语时一般按此顺序排列。\nThe man runs slowly along the river at sixevery morning.\n这个男人每天早晨6点钟沿着河慢跑。",
+      "details": "The man runs slowly along the river at sixevery morning.\n这个男人每天早晨6点钟沿着河慢跑。",
       "category": "adverbs",
-      "meaning": "多个副词同时在"
+      "meaning": "多个副词同时在；句子中作状语时一般按此顺序排列。"
     },
     {
       "key": "130",
       "number": 130,
       "label": "130",
       "formula": "地点副词 + 时间副词",
-      "details": "间在后，可同时在句末，也可一个在句首一个在句末，但不能同时在句首。\nThey played fairly well there yesterday.\n昨天他们在那里玩得很好。",
+      "details": "They played fairly well there yesterday.\n昨天他们在那里玩得很好。",
       "category": "adverbs",
       "meaning": "地点副词和时间副词同时出现时，通常地点在前、时间在后。"
     },
@@ -1366,7 +1366,7 @@
       "number": 132,
       "label": "132",
       "formula": "强调副词 + 其他副词",
-      "details": "般将被强调的副词置于强调副词之后。\n• Very carefully, the doctor examined thepatient's chest.\n医生非常仔细地检查了病人的胸部。",
+      "details": "• Very carefully, the doctor examined thepatient's chest.\n医生非常仔细地检查了病人的胸部。",
       "category": "adverbs",
       "meaning": "强调动作的方式、状态或程度时，强调副词置于被强调副词之前。"
     },
@@ -1375,16 +1375,16 @@
       "number": 133,
       "label": "133",
       "formula": "短方式副词+and/but+长方式副词",
-      "details": "并常用 and 或 but 等连词连接。\nHe answered his mother angrily andimpatiently.\n他生气并且不耐烦地回答了他妈妈。",
+      "details": "He answered his mother angrily andimpatiently.\n他生气并且不耐烦地回答了他妈妈。",
       "category": "adverbs",
-      "meaning": "方式副词短的在前，长的在后，"
+      "meaning": "方式副词短的在前，长的在后，；并常用 and 或 but 等连词连接。"
     },
     {
       "key": "134",
       "number": 134,
       "label": "134",
       "formula": "主语 + 谓语 + 副词",
-      "details": "饰动词时一般位于动词之后。\nIt snowed heavily during the holidays. Manypeople had to stay at home instead of going travelling.\n放假期间雪下得很大。许多人没能出去旅游，不得不待在家里。",
+      "details": "It snowed heavily during the holidays. Manypeople had to stay at home instead of going travelling.\n放假期间雪下得很大。许多人没能出去旅游，不得不待在家里。",
       "category": "adverbs",
       "meaning": "时间、地点、程度、方式或频度副词的位置取决于其功能。"
     },
@@ -1402,9 +1402,9 @@
       "number": 136,
       "label": "136",
       "formula": "(be/助动词/情态动词+)频度副词+实义动词",
-      "details": "于实义动词之前，be 动词、助动词或情态动词之后。\nSusan is so careful that she seldom makesmistakes in her homework.\n苏珊很认真，所以她很少在作业中出错。",
+      "details": "Susan is so careful that she seldom makesmistakes in her homework.\n苏珊很认真，所以她很少在作业中出错。",
       "category": "adverbs",
-      "meaning": "表示频率的副词一般位"
+      "meaning": "表示频率的副词一般位；于实义动词之前，be 动词、助动词或情态动词之后。"
     },
     {
       "key": "137",
@@ -1420,9 +1420,9 @@
       "number": 138,
       "label": "138",
       "formula": "主语 + 不及物动词（短语）",
-      "details": "面不能直接跟宾语。\nThe teachers and the students all laughed.\n老师们和学生们都笑了。",
+      "details": "The teachers and the students all laughed.\n老师们和学生们都笑了。",
       "category": "verbs_modals",
-      "meaning": "不及物动词或短语后不直接接宾语。"
+      "meaning": "不及物动词或短语后不直接接宾语。；面不能直接跟宾语。"
     },
     {
       "key": "139",
@@ -1456,9 +1456,9 @@
       "number": 142,
       "label": "142",
       "formula": "(..) do/does/did(+not..)+实义动词助动词 do/does/did 帮助实",
-      "details": "义动词构成否定句、疑问句，或在一般现在时和一般过去时的肯定句中，置于动词原形前起强调作用。\nHe doesn’ t do his homework in the evening.\n他不在晚上做作业。",
+      "details": "He doesn’ t do his homework in the evening.\n他不在晚上做作业。",
       "category": "verbs_modals",
-      "meaning": ""
+      "meaning": "义动词构成否定句、疑问句，或在一般现在时和一般过去时的肯定句中，置于动词原形前起强调作用。"
     },
     {
       "key": "143",
@@ -1564,7 +1564,7 @@
       "number": 154,
       "label": "154",
       "formula": "could (not) have done...",
-      "details": "情况。\nMy English-Chinese dictionary hasdisappeared. Who could have taken it?\n我的英汉词典不见了，谁可能拿走它了呢？",
+      "details": "My English-Chinese dictionary hasdisappeared. Who could have taken it?\n我的英汉词典不见了，谁可能拿走它了呢？",
       "category": "verbs_modals",
       "meaning": "表示对过去情况的推测，或表示与过去事实相反的结果。"
     },
@@ -1573,9 +1573,9 @@
       "number": 155,
       "label": "155",
       "formula": "should (not) have done...",
-      "details": "本（不）该做某事\"”。\nThey should have arrived at lunchtime buttheir flight was delayed.\n他们本应该在午饭时间到达的，但是他们的航班延迟了。",
+      "details": "They should have arrived at lunchtime buttheir flight was delayed.\n他们本应该在午饭时间到达的，但是他们的航班延迟了。",
       "category": "verbs_modals",
-      "meaning": "表示本应做而未做，或本不应做却做了。"
+      "meaning": "表示本应做而未做，或本不应做却做了。；本（不）该做某事\"”。"
     },
     {
       "key": "156",
@@ -1618,9 +1618,9 @@
       "number": 160,
       "label": "160",
       "formula": "特殊疑问词+am/is/are+主语….？",
-      "details": "饰主语时不用倒装语序）\nWhere are you from?\n你从哪里来？",
+      "details": "Where are you from?\n你从哪里来？",
       "category": "tense_aspect",
-      "meaning": "特殊疑问句(特殊疑问词作主语或修"
+      "meaning": "特殊疑问句(特殊疑问词作主语或修；饰主语时不用倒装语序）"
     },
     {
       "key": "161",
@@ -1654,9 +1654,9 @@
       "number": 164,
       "label": "164",
       "formula": "特殊疑问词+do/does+主语+动词原形…？",
-      "details": "语或修饰主语时不用倒装语序）\nWhere do they often go in their holidays?\n他们假期都经常去哪里？",
+      "details": "Where do they often go in their holidays?\n他们假期都经常去哪里？",
       "category": "tense_aspect",
-      "meaning": "特殊疑问句（疑问词作主"
+      "meaning": "特殊疑问句（疑问词作主；语或修饰主语时不用倒装语序）"
     },
     {
       "key": "165",
@@ -1690,16 +1690,16 @@
       "number": 168,
       "label": "168",
       "formula": "特殊疑向词+is/are+主语+现在分词.？",
-      "details": "语或修饰主语时不用倒装语序）\nWhere is he making speech now?\n他现在在哪里演讲呢？",
+      "details": "Where is he making speech now?\n他现在在哪里演讲呢？",
       "category": "tense_aspect",
-      "meaning": "特殊疑问句（特殊疑问词作主"
+      "meaning": "特殊疑问句（特殊疑问词作主；语或修饰主语时不用倒装语序）"
     },
     {
       "key": "169",
       "number": 169,
       "label": "169",
       "formula": "主语+shall/will +动词原形…",
-      "details": "他人称一般用 will)\n，They will make a tour in London this summer vacation.\n今年暑假他们要去伦敦旅游。",
+      "details": "，They will make a tour in London this summer vacation.\n今年暑假他们要去伦敦旅游。",
       "category": "tense_aspect",
       "meaning": "肯定句(第一人称可用 shall 或 will，其"
     },
@@ -1726,9 +1726,9 @@
       "number": 172,
       "label": "172",
       "formula": "特殊疑问词+shall/will+主语+动词原形…？",
-      "details": "作主语或修饰主语时不用倒装语序）\nWhat will they do to celebrate the ChristmasDay?\n为了庆祝圣诞节他们会做些什么呢？",
+      "details": "What will they do to celebrate the ChristmasDay?\n为了庆祝圣诞节他们会做些什么呢？",
       "category": "tense_aspect",
-      "meaning": "特殊疑问句(特殊疑问词"
+      "meaning": "特殊疑问句(特殊疑问词；作主语或修饰主语时不用倒装语序）"
     },
     {
       "key": "173",
@@ -1762,7 +1762,7 @@
       "number": 176,
       "label": "176",
       "formula": "主语 + am/is/are about to + 动词原形",
-      "details": "调主观意志。\nSit down, everyone. The film is about tostart.\n大家坐好，电影马上就要开始了。",
+      "details": "Sit down, everyone. The film is about tostart.\n大家坐好，电影马上就要开始了。",
       "category": "tense_aspect",
       "meaning": "表示马上就要发生的事，通常不与具体将来时间状语连用。"
     },
@@ -1807,9 +1807,9 @@
       "number": 181,
       "label": "181",
       "formula": "特殊疑问词+have/has+主语+过去分词..？",
-      "details": "作主语或修饰主语时不用倒装语序）\nHow long have you had this nice car?\n你买了这辆漂亮的汽车多久了？",
+      "details": "How long have you had this nice car?\n你买了这辆漂亮的汽车多久了？",
       "category": "tense_aspect",
-      "meaning": "特殊疑问句(特殊疑问词"
+      "meaning": "特殊疑问句(特殊疑问词；作主语或修饰主语时不用倒装语序）"
     },
     {
       "key": "182",
@@ -1843,9 +1843,9 @@
       "number": 185,
       "label": "185",
       "formula": "特殊疑问词+was/were+主语…？",
-      "details": "修饰主语时不用倒装语序）\nWho was in the office then?\n那时谁在办公室？",
+      "details": "Who was in the office then?\n那时谁在办公室？",
       "category": "tense_aspect",
-      "meaning": "特殊疑问句(特殊疑问词作主语或"
+      "meaning": "特殊疑问句(特殊疑问词作主语或；修饰主语时不用倒装语序）"
     },
     {
       "key": "186",
@@ -1879,9 +1879,9 @@
       "number": 189,
       "label": "189",
       "formula": "特殊疑问词+did+主语+动词原形…?",
-      "details": "或修饰主语时不用倒装语序）\nWhen did they go there?\n他们什么时候去的那里？",
+      "details": "When did they go there?\n他们什么时候去的那里？",
       "category": "tense_aspect",
-      "meaning": "特殊疑问句(特殊疑问词作主语"
+      "meaning": "特殊疑问句(特殊疑问词作主语；或修饰主语时不用倒装语序）"
     },
     {
       "key": "190",
@@ -1915,9 +1915,9 @@
       "number": 193,
       "label": "193",
       "formula": "特殊疑问词+was/were+主语+现在分词…？",
-      "details": "作主语或修饰主语时不用倒装语序）\nWhat was he doing at the time of the fireyesterday?\n昨天起火的时候，他正在做什么？",
+      "details": "What was he doing at the time of the fireyesterday?\n昨天起火的时候，他正在做什么？",
       "category": "tense_aspect",
-      "meaning": "特殊疑问句(特殊疑问词"
+      "meaning": "特殊疑问句(特殊疑问词；作主语或修饰主语时不用倒装语序）"
     },
     {
       "key": "194",
@@ -1969,9 +1969,9 @@
       "number": 199,
       "label": "199",
       "formula": "特殊疑问词+had+主语+过去分词..？",
-      "details": "或修饰主语时不用倒装语序）\nHow long had he studied French by the time he was sixteen?\n到16 岁时，他己经学了多长时间的法语了？",
+      "details": "How long had he studied French by the time he was sixteen?\n到16 岁时，他己经学了多长时间的法语了？",
       "category": "tense_aspect",
-      "meaning": "特殊疑问句(特殊疑问词作主语"
+      "meaning": "特殊疑问句(特殊疑问词作主语；或修饰主语时不用倒装语序）"
     },
     {
       "key": "200",
@@ -2005,9 +2005,9 @@
       "number": 203,
       "label": "203",
       "formula": "特殊疑问词+have/has+主语+been+现在分词…？",
-      "details": "语时，不用倒装语序）\nWho has been eating my apples?\n谁一直在吃我的苹果？",
+      "details": "Who has been eating my apples?\n谁一直在吃我的苹果？",
       "category": "tense_aspect",
-      "meaning": "特殊疑问句（特殊疑问词作主语或修饰主"
+      "meaning": "特殊疑问句（特殊疑问词作主语或修饰主；语时，不用倒装语序）"
     },
     {
       "key": "204",
@@ -2041,7 +2041,7 @@
       "number": 207,
       "label": "207",
       "formula": "特殊疑问词+be+主语+过去分词(+by.）.？",
-      "details": "不用倒装语序）\nWhat was stolen last night?\n昨晚什么东西被偷了？",
+      "details": "What was stolen last night?\n昨晚什么东西被偷了？",
       "category": "passive",
       "meaning": "特殊疑问句（特殊疑问词作主语或修饰主语时"
     },
@@ -2149,9 +2149,9 @@
       "number": 219,
       "label": "219",
       "formula": "特殊疑问词+情态动词+主语+be+过去分词（+by..)…？",
-      "details": "饰主语时不用倒装语序）\nWhere can the book be bought?\n这本书在什么地方能买到？",
+      "details": "Where can the book be bought?\n这本书在什么地方能买到？",
       "category": "passive",
-      "meaning": "特殊疑问句(特殊疑问词作主语或修"
+      "meaning": "特殊疑问句(特殊疑问词作主语或修；饰主语时不用倒装语序）"
     },
     {
       "key": "220",
@@ -2221,7 +2221,7 @@
       "number": 227,
       "label": "227",
       "formula": "get + 过去分词",
-      "details": "发生的动作。\nBe careful not to get burnt by the sun.\n小心不要被太阳晒伤。",
+      "details": "Be careful not to get burnt by the sun.\n小心不要被太阳晒伤。",
       "category": "passive",
       "meaning": "构成 get 型被动，常表示突然、意外或状态变化。"
     },
@@ -2500,9 +2500,9 @@
       "number": 256,
       "label": "256",
       "formula": "特殊疑问词+be 动词/助动词/情态动词+主语+其他？特殊疑问词作主语或修",
-      "details": "饰主语时不用倒装语序。\nHow long has Bob been collecting stamps?\n鲍勃收集邮票多长时间了？",
+      "details": "How long has Bob been collecting stamps?\n鲍勃收集邮票多长时间了？",
       "category": "sentence_types",
-      "meaning": "特殊疑问句"
+      "meaning": "特殊疑问句；饰主语时不用倒装语序。"
     },
     {
       "key": "257",
@@ -2536,52 +2536,52 @@
       "number": 260,
       "label": "260",
       "formula": "No one/Nobody.+谓语….，谓语+they/he?",
-      "details": "陈述部分主语为指人的不定代词，强调整体时，附加问句的主语用 they：强调个体时，附加问句的主语用 he。\nNo onewas there that day, was he/were they?\n那天没有人在那里，是吗？",
+      "details": "No onewas there that day, was he/were they?\n那天没有人在那里，是吗？",
       "category": "sentence_types",
-      "meaning": "反意疑问句"
+      "meaning": "反意疑问句；陈述部分主语为指人的不定代词，强调整体时，附加问句的主语用 they：强调个体时，附加问句的主语用 he。"
     },
     {
       "key": "261",
       "number": 261,
       "label": "261",
       "formula": "Everything/Anything...+谓语….，谓语+it?",
-      "details": "陈述部分主语是指物的不定代词时，附加问句的主语用it。\nEverything that he said is true, isn’ t it?\n他说的都是真的，是吗？",
+      "details": "Everything that he said is true, isn’ t it?\n他说的都是真的，是吗？",
       "category": "sentence_types",
-      "meaning": "反意疑问句"
+      "meaning": "反意疑问句；陈述部分主语是指物的不定代词时，附加问句的主语用it。"
     },
     {
       "key": "262",
       "number": 262,
       "label": "262",
       "formula": "This/That+谓语….，谓语+it?",
-      "details": "陈述部分的主语是指示代词时，附加问句的主语要用相应的人称代词。\nThat' s a wonder, isn’ t it?\n那是一个奇迹，不是吗？",
+      "details": "That' s a wonder, isn’ t it?\n那是一个奇迹，不是吗？",
       "category": "sentence_types",
-      "meaning": "反意疑问句"
+      "meaning": "反意疑问句；陈述部分的主语是指示代词时，附加问句的主语要用相应的人称代词。"
     },
     {
       "key": "263",
       "number": 263,
       "label": "263",
       "formula": "These/Those+谓语…，谓语+they?",
-      "details": "陈述部分的主语是指示代词时，附加问句的主语要用相应的人称代词。\nThose are yours, aren’ t they？ 那些是你的，是不是？",
+      "details": "Those are yours, aren’ t they？ 那些是你的，是不是？",
       "category": "sentence_types",
-      "meaning": "反意疑问句"
+      "meaning": "反意疑问句；陈述部分的主语是指示代词时，附加问句的主语要用相应的人称代词。"
     },
     {
       "key": "264",
       "number": 264,
       "label": "264",
       "formula": "There be.，谓语+there?",
-      "details": "陈述部分为 There be 句式时，其反意疑问句的附加问句仍用“.there”。\nThere is a wonderful power in steam, isn’ tthere?\n水蒸气有一种惊人的力量,是吗？",
+      "details": "There is a wonderful power in steam, isn’ tthere?\n水蒸气有一种惊人的力量,是吗？",
       "category": "sentence_types",
-      "meaning": "反意疑问句"
+      "meaning": "反意疑问句；陈述部分为 There be 句式时，其反意疑问句的附加问句仍用“.there”。"
     },
     {
       "key": "265",
       "number": 265,
       "label": "265",
       "formula": "祈使句, will/won’t you?",
-      "details": "肯定祈使句的反意疑问句，附加问句用 will you, won’ tyou 均可；否定祈使句只能用 will you。\nCome and play football with us, will you/won’ tyou?\n过来和我们一起踢足球，好吗？\nDon’ t play Ping Pong in theclassroom, will you?\n不要在教室里打乒乓球，好吗？",
+      "details": "Come and play football with us, will you/won’ tyou?\n过来和我们一起踢足球，好吗？\nDon’ t play Ping Pong in theclassroom, will you?\n不要在教室里打乒乓球，好吗？",
       "category": "sentence_types",
       "meaning": "祈使句的附加问句常用 will you；won’t you 可用于较客气的邀请。"
     },
@@ -2608,7 +2608,7 @@
       "number": 268,
       "label": "268",
       "formula": "I don’t think/suppose/expect/imagine/believe... + 宾语从句，肯定附加问句",
-      "details": "句一致)？\nI don’ t think he will come, will he? 我认为他不会来，对吗？",
+      "details": "I don’ t think he will come, will he? 我认为他不会来，对吗？",
       "category": "sentence_types",
       "meaning": "否定转移结构的反意疑问句通常与宾语从句保持一致。"
     },
@@ -2860,18 +2860,18 @@
       "number": 295,
       "label": "295",
       "formula": "先行词+whose 引导的定语从句",
-      "details": "先行词可以指人也可以指物，whose 在定语从句中作定语，修饰一个名词,相当于“the+名词\n+of which/whom’。\nThe old temple whose roof was damaged instorm is now under repair.\n那座屋顶在暴风雨中遭到破坏的古庙正在维修中。",
+      "details": "+of which/whom’。\nThe old temple whose roof was damaged instorm is now under repair.\n那座屋顶在暴风雨中遭到破坏的古庙正在维修中。",
       "category": "relative_clauses",
-      "meaning": ""
+      "meaning": "先行词可以指人也可以指物，whose 在定语从句中作定语，修饰一个名词,相当于“the+名词"
     },
     {
       "key": "296",
       "number": 296,
       "label": "296",
       "formula": "先行词+which 引导的定语从句",
-      "details": "先行词是指事物的名词，which 在从句中作主语或宾语。\nChina is a country which has a long history.\n中国是一个有着悠久历史的国家。",
+      "details": "China is a country which has a long history.\n中国是一个有着悠久历史的国家。",
       "category": "relative_clauses",
-      "meaning": ""
+      "meaning": "先行词是指事物的名词，which 在从句中作主语或宾语。"
     },
     {
       "key": "297",
@@ -2923,9 +2923,9 @@
       "number": 302,
       "label": "302",
       "formula": "先行词, + which/who/whom/whose/when/where + 定语从句",
-      "details": "定语从句用逗号与主句分开，that 不能引导非限制性定语从句,who一般不能替代 whom。\nBetween the two parts of the concert is aninterval, when the audience can buy ice-cream.\n音乐会的两部分中间有间歇，这时候，观众可以去买冰激凌。",
+      "details": "Between the two parts of the concert is aninterval, when the audience can buy ice-cream.\n音乐会的两部分中间有间歇，这时候，观众可以去买冰激凌。",
       "category": "relative_clauses",
-      "meaning": "构成非限制性定语从句。"
+      "meaning": "构成非限制性定语从句。；定语从句用逗号与主句分开，that 不能引导非限制性定语从句,who一般不能替代 whom。"
     },
     {
       "key": "303",
@@ -2950,9 +2950,9 @@
       "number": 305,
       "label": "305",
       "formula": "主句+as soon as/directly/immediately 等引导的时间状语从句",
-      "details": "引导词意为“一⋯就⋯⋯”。\nI recognized her immediately I saw her.\n我一见到她，就认出了她。",
+      "details": "I recognized her immediately I saw her.\n我一见到她，就认出了她。",
       "category": "adverbial_clauses",
-      "meaning": "时间状语从句"
+      "meaning": "时间状语从句；引导词意为“一⋯就⋯⋯”。"
     },
     {
       "key": "306",
@@ -3094,18 +3094,18 @@
       "number": 321,
       "label": "321",
       "formula": "If + 主语 + did/were..., 主语 + would/should/could/might do...",
-      "details": "从句用一般过去时（be 通常用 were），主句用“would/should/could/might + 动词原形”。\nIf you were the manager, we would not be so tired.\n如果你是经理，我们就不会这么累了。",
+      "details": "If you were the manager, we would not be so tired.\n如果你是经理，我们就不会这么累了。",
       "category": "subjunctive",
-      "meaning": "表示与现在事实相反。"
+      "meaning": "表示与现在事实相反。；从句用一般过去时（be 通常用 were），主句用“would/should/could/might + 动词原形”。"
     },
     {
       "key": "322",
       "number": 322,
       "label": "322",
       "formula": "If + 主语 + had done..., 主语 + would/should/could/might have done...",
-      "details": "从句用过去完成时，主句用“would/should/could/might have + 过去分词”。\nIf we had taken the other road, we might have arrived here in time for the meeting.\n如果我们走了另一条路，或许就能及时赶到会场。",
+      "details": "If we had taken the other road, we might have arrived here in time for the meeting.\n如果我们走了另一条路，或许就能及时赶到会场。",
       "category": "subjunctive",
-      "meaning": "表示与过去事实相反。"
+      "meaning": "表示与过去事实相反。；从句用过去完成时，主句用“would/should/could/might have + 过去分词”。"
     },
     {
       "key": "323",
@@ -3139,9 +3139,9 @@
       "number": 326,
       "label": "326",
       "formula": "Should/Were/Had + 主语 + 其他成分, 主句...",
-      "details": "当虚拟条件句含 should、were 或 had 时，可省略 if 并将其置于主语之前。\nWere I you, I would go. (= If I were you, I would go.)\n如果我是你，我会去。",
+      "details": "Were I you, I would go. (= If I were you, I would go.)\n如果我是你，我会去。",
       "category": "subjunctive",
-      "meaning": "省略 if 的虚拟条件句倒装。"
+      "meaning": "省略 if 的虚拟条件句倒装。；当虚拟条件句含 should、were 或 had 时，可省略 if 并将其置于主语之前。"
     },
     {
       "key": "327",
@@ -3157,9 +3157,9 @@
       "number": 328,
       "label": "328",
       "formula": "主句 + as if/as though + 主语 + did/had done...",
-      "details": "一般过去时表示与现在事实相反；过去完成时表示与过去事实相反。\nShe acted as if she had been the hostess yesterday.\n她昨天表现得好像自己是女主人。",
+      "details": "She acted as if she had been the hostess yesterday.\n她昨天表现得好像自己是女主人。",
       "category": "subjunctive",
-      "meaning": "表示与现在或过去事实相反。"
+      "meaning": "表示与现在或过去事实相反。；一般过去时表示与现在事实相反；过去完成时表示与过去事实相反。"
     },
     {
       "key": "329",
@@ -3184,9 +3184,9 @@
       "number": 331,
       "label": "331",
       "formula": "wish (that) + 主语 + did/had done/would do...",
-      "details": "一般过去时表示对现在的愿望，过去完成时表示对过去的愿望，would do 表示对将来的愿望。\nI wish it were autumn in Beijing all year round.\n我希望北京全年都是秋天。",
+      "details": "I wish it were autumn in Beijing all year round.\n我希望北京全年都是秋天。",
       "category": "subjunctive",
-      "meaning": "表达与现在、过去或将来愿望相反的情况。"
+      "meaning": "表达与现在、过去或将来愿望相反的情况。；一般过去时表示对现在的愿望，过去完成时表示对过去的愿望，would do 表示对将来的愿望。"
     },
     {
       "key": "332",
@@ -3202,16 +3202,16 @@
       "number": 333,
       "label": "333",
       "formula": "would rather + 主语 + did/had done...",
-      "details": "一般过去时表示现在或将来；过去完成时表示过去。\nI would rather you hadn’t told him.\n我宁愿你没有告诉他。",
+      "details": "I would rather you hadn’t told him.\n我宁愿你没有告诉他。",
       "category": "subjunctive",
-      "meaning": "表示宁愿某人现在、将来或过去做了某事。"
+      "meaning": "表示宁愿某人现在、将来或过去做了某事。；一般过去时表示现在或将来；过去完成时表示过去。"
     },
     {
       "key": "334",
       "number": 334,
       "label": "334",
       "formula": "It is +",
-      "details": "该结构并非适用于所有形容词、名词或过去分词。\nIt is essential that every member (should) be informed.\n通知每一位成员是必要的。",
+      "details": "It is essential that every member (should) be informed.\n通知每一位成员是必要的。",
       "category": "subjunctive",
       "meaning": "表示必要、重要、建议等的形容词/名词/过去分词 + that + 主语 + (should) do...。"
     },
@@ -3238,9 +3238,9 @@
       "number": 337,
       "label": "337",
       "formula": "if only + 主语 + did/had done...",
-      "details": "一般过去时表示对现在或将来的愿望；过去完成时表示对过去的愿望。\nIf only I had another chance.\n要是我再有一次机会就好了。",
+      "details": "If only I had another chance.\n要是我再有一次机会就好了。",
       "category": "subjunctive",
-      "meaning": "表示“要是……就好了”。"
+      "meaning": "表示“要是……就好了”。；一般过去时表示对现在或将来的愿望；过去完成时表示对过去的愿望。"
     },
     {
       "key": "338",
@@ -3265,9 +3265,9 @@
       "number": 340,
       "label": "340",
       "formula": "时间/距离/价值/重量等+单数谓语",
-      "details": "表示时间、距离、重量等的复数名词常作为一个整体看待，作主语时谓语动词需用单数。\nA thousand miles is a very long distance.1,000 英里是一段很长的距离。",
+      "details": "A thousand miles is a very long distance.1,000 英里是一段很长的距离。",
       "category": "agreement",
-      "meaning": ""
+      "meaning": "表示时间、距离、重量等的复数名词常作为一个整体看待，作主语时谓语动词需用单数。"
     },
     {
       "key": "341",
@@ -3319,18 +3319,18 @@
       "number": 346,
       "label": "346",
       "formula": "冠词+名词+and+名词+单数谓语",
-      "details": "两个并列的名词 表示一个人或一种事物，此时第一个名词前用冠词，第二个名词前不用冠词。\nA knife and fork is on the table.\n餐桌上有一副刀叉。",
+      "details": "A knife and fork is on the table.\n餐桌上有一副刀叉。",
       "category": "agreement",
-      "meaning": ""
+      "meaning": "两个并列的名词 表示一个人或一种事物，此时第一个名词前用冠词，第二个名词前不用冠词。"
     },
     {
       "key": "347",
       "number": 347,
       "label": "347",
       "formula": "news/physics/maths/politics/the United States/James 等+单数谓语",
-      "details": "这些名词虽然以-s结尾，但属于专有名词或不可数名词。\nThe news concerns your younger brother.\n这消息与你弟弟有关。",
+      "details": "The news concerns your younger brother.\n这消息与你弟弟有关。",
       "category": "agreement",
-      "meaning": ""
+      "meaning": "这些名词虽然以-s结尾，但属于专有名词或不可数名词。"
     },
     {
       "key": "348",
@@ -3355,9 +3355,9 @@
       "number": 350,
       "label": "350",
       "formula": "glasses/trousers/pants/shoes 等+复数谓语",
-      "details": "主语是以成对形式出现的名词，谓语动词用复数。\nMy blue trousers have worn out.\n我的蓝裤子己经穿破了。\n如果这类名词前用 pair of等单位名词修饰，谓语动词的数要与单位名词的数保持一致。",
+      "details": "My blue trousers have worn out.\n我的蓝裤子己经穿破了。\n如果这类名词前用 pair of等单位名词修饰，谓语动词的数要与单位名词的数保持一致。",
       "category": "agreement",
-      "meaning": ""
+      "meaning": "主语是以成对形式出现的名词，谓语动词用复数。"
     },
     {
       "key": "351",
@@ -3373,9 +3373,9 @@
       "number": 352,
       "label": "352",
       "formula": "... and.../both...and..+复数谓语",
-      "details": "意为“⋯和⋯都”，表示复数意义，谓语动词用复数。\nNew York and Boston are American cities.\n纽约和波士顿都是美国的城市。",
+      "details": "New York and Boston are American cities.\n纽约和波士顿都是美国的城市。",
       "category": "agreement",
-      "meaning": ""
+      "meaning": "意为“⋯和⋯都”，表示复数意义，谓语动词用复数。"
     },
     {
       "key": "353",
@@ -3436,9 +3436,9 @@
       "number": 359,
       "label": "359",
       "formula": "..or../either..or../neither..nor../not only..but (also)..+谓语动词",
-      "details": "谓语动词的单复数形式取决于与之最靠近的名词或代词。\nNo food or water is allowed to be taken with.\n不准带食物和水。",
+      "details": "No food or water is allowed to be taken with.\n不准带食物和水。",
       "category": "agreement",
-      "meaning": ""
+      "meaning": "谓语动词的单复数形式取决于与之最靠近的名词或代词。"
     },
     {
       "key": "360",
@@ -3562,7 +3562,7 @@
       "number": 373,
       "label": "373",
       "formula": "否定或半否定词 + 助动词/be/情态动词 + 主语 + 其他部分",
-      "details": "表示否定意义的词置于句首时，句子用部分倒装。\nWe laugh at jokes, but seldom do we thinkabout how they work.\n我们听到笑话会笑，但是从来没想过笑话是怎样让我们发笑的。",
+      "details": "We laugh at jokes, but seldom do we thinkabout how they work.\n我们听到笑话会笑，但是从来没想过笑话是怎样让我们发笑的。",
       "category": "emphasis_inversion",
       "meaning": "否定或半否定成分置于句首时，主句通常使用部分倒装。"
     },
@@ -3589,9 +3589,9 @@
       "number": 376,
       "label": "376",
       "formula": "Not until..+be 动词/助动词/情态动词+主语.",
-      "details": "时间状语 not until..\n置于句首时，句子/主句用部分倒装。\nNot until he left his home did he begin to know how important the familywas for him.\n直到离开家他才开始明白家庭对于他是多么重要。",
+      "details": "Not until he left his home did he begin to know how important the familywas for him.\n直到离开家他才开始明白家庭对于他是多么重要。",
       "category": "emphasis_inversion",
-      "meaning": "倒装"
+      "meaning": "倒装；时间状语 not until.. 置于句首时，句子/主句用部分倒装。"
     },
     {
       "key": "377",
@@ -3616,9 +3616,9 @@
       "number": 379,
       "label": "379",
       "formula": "So/Neither/Nor+be 动词/助动词/情态动词+主语",
-      "details": "表示前面所说的情况也适合另外一者或一者也具备另外一种情况，意为“也(不)”。前面是否定句时用 neither/nor，前面是肯定句时用 so：动词的形式与前面的句子一致。\nJane comes from Canada. So does Mary.\n简来自加拿大，玛丽也是。",
+      "details": "Jane comes from Canada. So does Mary.\n简来自加拿大，玛丽也是。",
       "category": "emphasis_inversion",
-      "meaning": "倒裝"
+      "meaning": "倒裝；表示前面所说的情况也适合另外一者或一者也具备另外一种情况，意为“也(不)”。前面是否定句时用 neither/nor，前面是肯定句时用 so：动词的形式与前面的句子一致。"
     },
     {
       "key": "380",
@@ -3778,7 +3778,7 @@
       "number": 397,
       "label": "397",
       "formula": "“一随主”原则",
-      "details": "动词的主语的人称变化。\nShe said,“I saw him lastnight.” - She said she had seen him the night before.\n她说她前一天晚上看见过他。",
+      "details": "She said,“I saw him lastnight.” - She said she had seen him the night before.\n她说她前一天晚上看见过他。",
       "category": "reported",
       "meaning": "直接引语变间接引语时，第一人称代词通常随引述动词的主语变化。"
     },
@@ -3787,7 +3787,7 @@
       "number": 398,
       "label": "398",
       "formula": "“二随宾”原则",
-      "details": "动词的宾语的人称变化。\nHe said to Kate, “ How is yoursister now? ” 一 He asked Kate how her sister was then.\n他问凯特她妹妹那时怎么样了。",
+      "details": "He said to Kate, “ How is yoursister now? ” 一 He asked Kate how her sister was then.\n他问凯特她妹妹那时怎么样了。",
       "category": "reported",
       "meaning": "直接引语变间接引语时，第二人称代词通常随引述动词的宾语变化。"
     },
@@ -3796,7 +3796,7 @@
       "number": 399,
       "label": "399",
       "formula": "“第三人称不更新”原则",
-      "details": "一般不需要变化。\nMr Smith said, “Jack is a goodworkmate.” - Mr Smith said that Jack was a good workmate.\n史密斯先生说杰克是个不错的同事。",
+      "details": "Mr Smith said, “Jack is a goodworkmate.” - Mr Smith said that Jack was a good workmate.\n史密斯先生说杰克是个不错的同事。",
       "category": "reported",
       "meaning": "直接引语变间接引语时，第三人称代词通常不变。"
     },
