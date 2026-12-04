@@ -47,6 +47,8 @@ const replacements = [
   [/\btojoin\b/g, 'to join'], [/\bIpromised\b/g, 'I promised'], [/\bI’ d\b/g, 'I’d'],
   [/\bI’ mgoing\b/g, 'I’m going'], [/\banyparticular\b/g, 'any particular'],
   [/\bwhobroke\b/g, 'who broke'], [/\bdidwhen\b/g, 'did when'], [/\bwerepraised\b/g, 'were praised'],
+  [/\bgoodfriends\b/g, 'good friends'], [/\bsubseribed\b/g, 'subscribed'],
+  [/\ballother\b/g, 'all other'], [/\bfromthat\b/g, 'from that'],
   [/\bwil1\b/g, 'will'], [/\b1ots\b/g, 'lots'], [/\bfootbal1\b/g, 'football'],
   [/\bbasketbal1\b/g, 'basketball'], [/\b1ive\b/g, 'live'], [/\b1eft\b/g, 'left'],
   [/\bwal1\b/g, 'wall'], [/\bnextSunday\b/g, 'next Sunday'], [/\bthathe\b/g, 'that he'],
@@ -342,6 +344,7 @@ Object.assign(separatedCorrections, {
   '289': ['discuss + whether 引导的从句', 'discuss 后可以直接接 whether 从句，不需要 about。'],
   '290': ['Whether + 从句 + 谓语', 'whether 引导主语从句，表示“是否……”。'],
   '293': ['抽象名词 + that/whether/who 等 + 同位语从句', '同位语从句说明 fact、idea、question、news 等抽象名词的具体内容。'],
+  '300': ['先行词 reason + why 引导的定语从句', 'why 在定语从句中作原因状语，先行词通常是 reason；why 可替换为 for which。'],
   '354': ['class/family/group/team 等 + 单数或复数谓语', '强调整体时通常用单数谓语；强调成员时，英式英语常用复数谓语，美式英语更常把集合名词视为单数。'],
   '360': ['There + be + 主语...', '表示“某处有/存在……”，be 通常与其后最靠近的并列名词保持数的一致。'],
   '362': ['There + be/助动词/情态动词 + not + 主语...', 'there be 否定式可用 not any 等结构。'],
@@ -433,6 +436,7 @@ const auditedDetails = {
   '289': 'We discussed whether we would hold a sports meeting the following week.\n我们讨论了下一周是否举行运动会。',
   '290': 'Whether this is true remains uncertain.\n这件事是否属实仍不确定。',
   '293': 'The question who should do the work requires consideration.\n谁该做这项工作，这个问题需要考虑。',
+  '300': 'Tell me the reason why she was late.\n请告诉我她迟到的原因。',
   '354': 'The class is the best one in the grade.\n这个班是年级中最好的班。\nThe whole class are listening carefully. (BrE)\n全班同学都在认真听。',
   '360': 'There are four chairs and two tables in the room.\n房间里有四把椅子和两张桌子。',
   '362': 'There isn’t a telephone in the room. / There may not be enough time.\n房间里没有电话。/ 时间可能不够。',
@@ -459,12 +463,27 @@ for (const item of data.items) {
 }
 
 function removeOcrHardWraps(text) {
-  return text
-    .replace(/([\u3400-\u9fff，、；：：“”‘’])\n(?=[\u3400-\u9fff])/g, '$1')
+  let cleaned = text
+    .replace(/己经/g, '已经')
+    .replace(/[’']\nS\b/g, '’s')
     .replace(/([A-Za-z,;:])\n(?=[a-z])/g, '$1 ')
     .replace(/([.!?])(?=[\u3400-\u9fff])/g, '$1\n')
     .replace(/[ \t]+\n/g, '\n')
     .trim();
+  // If the current physical line already contains Chinese, the next Chinese
+  // line is an OCR wrap of the same paragraph regardless of whether the wrap
+  // happens after a Han character, a number, an English token, or a bracket.
+  const chineseHardWrap = /([^\n]*[\u3400-\u9fff][^\n]*)\n(?=[\u3400-\u9fff])/g;
+  while (chineseHardWrap.test(cleaned)) {
+    cleaned = cleaned.replace(chineseHardWrap, '$1');
+    chineseHardWrap.lastIndex = 0;
+  }
+  const englishHardWrap = /^([^\n\u3400-\u9fff.!?]*[A-Za-z][^\n\u3400-\u9fff.!?]*)\n(?=[A-Za-z])/gm;
+  while (englishHardWrap.test(cleaned)) {
+    cleaned = cleaned.replace(englishHardWrap, '$1 ');
+    englishHardWrap.lastIndex = 0;
+  }
+  return cleaned;
 }
 
 for (const item of data.items) {

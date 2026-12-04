@@ -277,7 +277,7 @@
       "number": 10,
       "label": "010",
       "formula": "名词 + of + 名词性 ’s 所有格",
-      "details": "I have read only four books of Dickens’s.\n我只读过狄更斯作品中的四本。\n双重所有格通常表示所属对象中的一个或一些。",
+      "details": "I have read only four books of Dickens’s.\n我只读过狄更斯作品中的四本。双重所有格通常表示所属对象中的一个或一些。",
       "category": "nouns",
       "meaning": "构成双重所有格。"
     },
@@ -367,7 +367,7 @@
       "number": 20,
       "label": "020",
       "formula": "a/an + 物质名词",
-      "details": "I’d like a coffee, please.\n请给我一杯咖啡。\n物质名词表示“一份、一杯、一种”等可数概念时，可与 a/an 连用。",
+      "details": "I’d like a coffee, please.\n请给我一杯咖啡。物质名词表示“一份、一杯、一种”等可数概念时，可与 a/an 连用。",
       "category": "articles",
       "meaning": "物质名词具体化，表示一种、一份或一次相关事物。"
     },
@@ -385,7 +385,7 @@
       "number": 22,
       "label": "022",
       "formula": "the + sun/earth/moon 等",
-      "details": "The earth moves around the sun.\n地球绕太阳运行。\n行星名称通常不用冠词，如 Mars、Venus。",
+      "details": "The earth moves around the sun.\n地球绕太阳运行。行星名称通常不用冠词，如 Mars、Venus。",
       "category": "articles",
       "meaning": "用于在当前语境中独一无二的事物；普通行星名称通常不用 the。"
     },
@@ -421,7 +421,7 @@
       "number": 27,
       "label": "027",
       "formula": "play + the + 西洋乐器名词",
-      "details": "I play the guitar in the school band.\n我在学校乐队里弹吉他。\n球类、棋类和一般运动名称前通常不用 the，如 play football、play chess。",
+      "details": "I play the guitar in the school band.\n我在学校乐队里弹吉他。球类、棋类和一般运动名称前通常不用 the，如 play football、play chess。",
       "category": "articles",
       "meaning": "表示演奏西洋乐器时通常用 the；球类、棋类和一般运动名称前通常不用 the。"
     },
@@ -547,7 +547,7 @@
       "number": 41,
       "label": "041",
       "formula": "It+be+名词+不定式/ that 从句",
-      "details": "it 作形式主语，后面的不定式或 that\n从句是句子的真正主语。\nIt is an honour for me to be invited to speak here. 我很荣幸应邀在这里讲话。",
+      "details": "it 作形式主语，后面的不定式或 that从句是句子的真正主语。\nIt is an honour for me to be invited to speak here. 我很荣幸应邀在这里讲话。",
       "category": "pronouns",
       "meaning": ""
     },
@@ -646,7 +646,7 @@
       "number": 52,
       "label": "052",
       "formula": "one... another... (the other.）",
-      "details": "The old man’\nS three daughters are all abroad. One is in the\nUS, another is in England and the other seems to be in France.\n这位老人的三个女儿都在国外。 一个在美国，一个在英国，另外一个好像在法国。",
+      "details": "The old man’s three daughters are all abroad. One is in the US, another is in England and the other seems to be in France.\n这位老人的三个女儿都在国外。 一个在美国，一个在英国，另外一个好像在法国。",
       "category": "pronouns",
       "meaning": "意为“(三者以上中的)一个⋯⋯，（一；个⋯⋯)，另一个⋯⋯”"
     },
@@ -808,7 +808,7 @@
       "number": 70,
       "label": "070",
       "formula": "for+表示时间段的名词",
-      "details": "I have subseribed to that magazine for three years.\n我订阅那种杂志己经3年了。",
+      "details": "I have subscribed to that magazine for three years.\n我订阅那种杂志已经3年了。",
       "category": "prepositions",
       "meaning": "表示一个时间段，可用于完成时、过去时、将来时"
     },
@@ -916,7 +916,7 @@
       "number": 82,
       "label": "082",
       "formula": "祈使句+or/and+陈述句",
-      "details": "陈述句表示结果。• Seize the chance, or you’ 11 regret it.\n抓住这个机会，否则你会后悔的。",
+      "details": "陈述句表示结果。• Seize the chance, or you’ 11 regret it.抓住这个机会，否则你会后悔的。",
       "category": "conjunctions",
       "meaning": "意为“⋯⋯，否则/那么就⋯⋯”，祈使句表示条件"
     },
@@ -1134,7 +1134,7 @@
       "formula": "程度词 + 形容词比较级 + than...",
       "details": "You are an inch taller than him.\n你比他高一英寸。",
       "category": "adjectives",
-      "meaning": "程度词用于说明比较级的程度。；者相比时的差距。"
+      "meaning": "程度词用于说明比较级的程度。"
     },
     {
       "key": "107",
@@ -1143,7 +1143,7 @@
       "formula": "the + 形容词比较级 + one / the + 比较级 + of the two",
       "details": "—Which one of thosetwo houses would you buy?\n那两套房子你会买哪一套？\n—I would buy the larger one, because I have a big family.\n我会买那套大一点的，因为我家人多。",
       "category": "adjectives",
-      "meaning": "表示“两者中较……的一个”。；个〞。"
+      "meaning": "表示“两者中较……的一个”。"
     },
     {
       "key": "108",
@@ -1188,7 +1188,7 @@
       "formula": "Which/Who + be + the + 形容词最高级, A, B or C?",
       "details": "Which is the most beautiful, rose, jasmineor tulip?\n玫瑰、茉莉、郁金香三种花哪种最漂亮？",
       "category": "adjectives",
-      "meaning": "用于三者或三者以上的最高级选择。；个/谁最…?\""
+      "meaning": "用于三者或三者以上的最高级选择。"
     },
     {
       "key": "113",
@@ -1204,7 +1204,7 @@
       "number": 114,
       "label": "114",
       "formula": "形容词比较级 + than any other + 单数可数名词",
-      "details": "China is larger than any other country/allother countries in\nAsia.\n中国是亚洲最大的国家。",
+      "details": "China is larger than any other country/all other countries in Asia.\n中国是亚洲最大的国家。",
       "category": "adjectives",
       "meaning": "用比较级结构表达最高级意义。"
     },
@@ -1251,7 +1251,7 @@
       "formula": "..\n副词比较级+ than...",
       "details": "Usually the paperback book is more widelyaccepted than the hardcover one.\n通常来说，平装书要比精装书更容易被接受。",
       "category": "adverbs",
-      "meaning": "意为〞.\n比.\n更…”。"
+      "meaning": "意为〞.比.更…”。"
     },
     {
       "key": "120",
@@ -1411,7 +1411,7 @@
       "number": 137,
       "label": "137",
       "formula": "程度副词+形容词/副词/介词短语",
-      "details": "The Japanese grammar is quite different fromthat of the\nChinese grammar.\n日语语法与汉语语法有很大的不同。",
+      "details": "The Japanese grammar is quite different from that of the Chinese grammar.\n日语语法与汉语语法有很大的不同。",
       "category": "adverbs",
       "meaning": ""
     },
@@ -1422,7 +1422,7 @@
       "formula": "主语 + 不及物动词（短语）",
       "details": "The teachers and the students all laughed.\n老师们和学生们都笑了。",
       "category": "verbs_modals",
-      "meaning": "不及物动词或短语后不直接接宾语。；面不能直接跟宾语。"
+      "meaning": "不及物动词或短语后不直接接宾语。"
     },
     {
       "key": "139",
@@ -1530,7 +1530,7 @@
       "formula": "cannot/can never..too...",
       "details": "You cannot be too careful to cross the road.\n过马路时再怎么小心都不为过。",
       "category": "verbs_modals",
-      "meaning": "意为\"再…也不为过；越….\n越好〞。"
+      "meaning": "意为\"再…也不为过；越….越好〞。"
     },
     {
       "key": "151",
@@ -1575,7 +1575,7 @@
       "formula": "should (not) have done...",
       "details": "They should have arrived at lunchtime buttheir flight was delayed.\n他们本应该在午饭时间到达的，但是他们的航班延迟了。",
       "category": "verbs_modals",
-      "meaning": "表示本应做而未做，或本不应做却做了。；本（不）该做某事\"”。"
+      "meaning": "表示本应做而未做，或本不应做却做了。"
     },
     {
       "key": "156",
@@ -1636,7 +1636,7 @@
       "number": 162,
       "label": "162",
       "formula": "主语+do/does+not+动词原形…",
-      "details": "don’\nplay football very well.\n我足球踢得不太好。",
+      "details": "don’ play football very well.\n我足球踢得不太好。",
       "category": "tense_aspect",
       "meaning": "否定句"
     },
@@ -1717,7 +1717,7 @@
       "number": 171,
       "label": "171",
       "formula": "Shall/Will+主语+动词原形…？",
-      "details": "Will he telephone you at six o 达 clocktonight?\n今晚6 点他会给你打电话吗？",
+      "details": "Will he telephone you at six o 达 clocktonight?今晚6 点他会给你打电话吗？",
       "category": "tense_aspect",
       "meaning": "一般疑问句"
     },
@@ -1969,7 +1969,7 @@
       "number": 199,
       "label": "199",
       "formula": "特殊疑问词+had+主语+过去分词..？",
-      "details": "How long had he studied French by the time he was sixteen?\n到16 岁时，他己经学了多长时间的法语了？",
+      "details": "How long had he studied French by the time he was sixteen?\n到16 岁时，他已经学了多长时间的法语了？",
       "category": "tense_aspect",
       "meaning": "特殊疑问句(特殊疑问词作主语；或修饰主语时不用倒装语序）"
     },
@@ -2491,7 +2491,7 @@
       "number": 255,
       "label": "255",
       "formula": "Be 动词/助动词/情态动词+主语+其他？",
-      "details": "Are you Lily’s new classmates?\n你们是莉莉的新同学吗？\n一般疑问句常用 yes/no 来回答，但在具体语境中也可用其他表示肯定或否定的词或短语，如 certainly, surely, of course, I think so, all right, not at all,never, sorry, not yet, I' m afraid not 等来回答。",
+      "details": "Are you Lily’s new classmates?\n你们是莉莉的新同学吗？一般疑问句常用 yes/no 来回答，但在具体语境中也可用其他表示肯定或否定的词或短语，如 certainly, surely, of course, I think so, all right, not at all,never, sorry, not yet, I' m afraid not 等来回答。",
       "category": "sentence_types",
       "meaning": "一般疑问句"
     },
@@ -2527,7 +2527,7 @@
       "number": 259,
       "label": "259",
       "formula": "(陈述部分)否定，（附加问句）肯定？",
-      "details": "—She can’ t swim, canshe?\n她不会游泳，对吗？\n—Yes, she can.\n不，她会。/No, shecan’t.\n是的，她不会。",
+      "details": "—She can’ t swim, canshe?\n她不会游泳，对吗？\n—Yes, she can.\n不，她会。/No, shecan’t.是的，她不会。",
       "category": "sentence_types",
       "meaning": "反意疑问句"
     },
@@ -2734,7 +2734,7 @@
       "number": 281,
       "label": "281",
       "formula": "It（形式主语）+ 谓语 + 主语从句",
-      "details": "It is a pity that you missed such a good lecture.\n你错过了这么好的一场讲座，真可惜。\n引导词可以是 that、whether，也可以是 what、who、which、when、where、how 等。",
+      "details": "It is a pity that you missed such a good lecture.\n你错过了这么好的一场讲座，真可惜。引导词可以是 that、whether，也可以是 what、who、which、when、where、how 等。",
       "category": "noun_clauses",
       "meaning": "用 it 后置真正的主语从句。"
     },
@@ -2860,7 +2860,7 @@
       "number": 295,
       "label": "295",
       "formula": "先行词+whose 引导的定语从句",
-      "details": "+of which/whom’。\nThe old temple whose roof was damaged instorm is now under repair.\n那座屋顶在暴风雨中遭到破坏的古庙正在维修中。",
+      "details": "+of which/whom’。 The old temple whose roof was damaged instorm is now under repair.\n那座屋顶在暴风雨中遭到破坏的古庙正在维修中。",
       "category": "relative_clauses",
       "meaning": "先行词可以指人也可以指物，whose 在定语从句中作定语，修饰一个名词,相当于“the+名词"
     },
@@ -2904,10 +2904,10 @@
       "key": "300",
       "number": 300,
       "label": "300",
-      "formula": "先行词+why 引导的定语从句",
-      "details": "why 在从句中作原因状语，被修饰的先行词通常为 reason。\nTell methe reason why she was late.\n请告诉我她迟到的原因。",
+      "formula": "先行词 reason + why 引导的定语从句",
+      "details": "Tell me the reason why she was late.\n请告诉我她迟到的原因。",
       "category": "relative_clauses",
-      "meaning": ""
+      "meaning": "why 在定语从句中作原因状语，先行词通常是 reason；why 可替换为 for which。"
     },
     {
       "key": "301",
@@ -2925,7 +2925,7 @@
       "formula": "先行词, + which/who/whom/whose/when/where + 定语从句",
       "details": "Between the two parts of the concert is aninterval, when the audience can buy ice-cream.\n音乐会的两部分中间有间歇，这时候，观众可以去买冰激凌。",
       "category": "relative_clauses",
-      "meaning": "构成非限制性定语从句。；定语从句用逗号与主句分开，that 不能引导非限制性定语从句,who一般不能替代 whom。"
+      "meaning": "构成非限制性定语从句。"
     },
     {
       "key": "303",
@@ -3193,7 +3193,7 @@
       "number": 332,
       "label": "332",
       "formula": "suggest/recommend/insist/order/demand 等 + that + 主语 + (should) do...",
-      "details": "I suggest that we (should) set off at once.\n我建议我们立刻出发。\n注意：insist 表示“坚持要求”时使用该结构。",
+      "details": "I suggest that we (should) set off at once.\n我建议我们立刻出发。注意：insist 表示“坚持要求”时使用该结构。",
       "category": "subjunctive",
       "meaning": "表示建议、要求或命令。"
     },
@@ -3337,7 +3337,7 @@
       "number": 348,
       "label": "348",
       "formula": "one of+复数名词+单数谓语",
-      "details": "One of my goodfriends has been abroad for eleven years.\n我的一个好朋友已经在国外待了 11\n年了。",
+      "details": "One of my good friends has been abroad for eleven years.\n我的一个好朋友已经在国外待了 11年了。",
       "category": "agreement",
       "meaning": ""
     },
@@ -3355,7 +3355,7 @@
       "number": 350,
       "label": "350",
       "formula": "glasses/trousers/pants/shoes 等+复数谓语",
-      "details": "My blue trousers have worn out.\n我的蓝裤子己经穿破了。\n如果这类名词前用 pair of等单位名词修饰，谓语动词的数要与单位名词的数保持一致。",
+      "details": "My blue trousers have worn out.\n我的蓝裤子已经穿破了。如果这类名词前用 pair of等单位名词修饰，谓语动词的数要与单位名词的数保持一致。",
       "category": "agreement",
       "meaning": "主语是以成对形式出现的名词，谓语动词用复数。"
     },
@@ -3787,7 +3787,7 @@
       "number": 398,
       "label": "398",
       "formula": "“二随宾”原则",
-      "details": "He said to Kate, “ How is yoursister now? ” 一 He asked Kate how her sister was then.\n他问凯特她妹妹那时怎么样了。",
+      "details": "He said to Kate, “ How is yoursister now? ” 一 He asked Kate how her sister was then.他问凯特她妹妹那时怎么样了。",
       "category": "reported",
       "meaning": "直接引语变间接引语时，第二人称代词通常随引述动词的宾语变化。"
     },
