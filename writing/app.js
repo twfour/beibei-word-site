@@ -81,6 +81,88 @@ Best wishes,
 Li Ping`,phrases:['be pleased to','keep my room tidy','hear from you']}
 ];
 
+const highScoreUpgrades=[
+{outline:['开头：回应来信，概括初中生活感受','主体：日常活动＋最喜欢的学科及原因＋现实困难','结尾：写出解决办法，积极评价校园生活'],model:`Dear Jack,
+How time flies! My first term at junior high school is busy but meaningful. Every morning, we do exercises together. After class, I often play football with my friends. Chinese is my favourite subject because our teacher makes every story come alive. Although maths is sometimes difficult and I have plenty of homework, I make a daily plan and ask teachers for help. Little by little, I am becoming more confident and truly enjoying my colourful school life.
+Love from,
+Li Hua`,phrases:['busy but meaningful','make … come alive','little by little']},
+{outline:['开头：表达欢迎并介绍姓名、年龄和爱好','主体：按关系介绍家庭成员','结尾：由整体到局部介绍房间物品位置，表达期待'],model:`Dear Linda,
+I’m delighted that you’ll come to Beijing and stay with us. My name is Wu Yue. Wu is my family name, and I’m twelve. Reading and basketball are my favourite hobbies. There are five people in my family: my grandparents, my parents and me. We are all friendly and look forward to meeting you. You will share my tidy room. A family photo hangs above the bed, books are neatly placed on the desk, and a basketball lies under the chair. I hope you’ll soon feel at home.
+Yours,
+Wu Yue`,phrases:['be delighted that','be neatly placed','feel at home']},
+{outline:['开头：表达得知 Tom 到来的喜悦','主体：介绍家庭氛围与校园特色、课后活动','结尾：承诺提供帮助，消除交换生顾虑'],model:`Dear Tom,
+I’m thrilled that you’ll stay with my family and study with me next month. My parents are warm-hearted, and they are already planning a welcome dinner for you. Our school is large and lively. The library is my favourite place because it offers a quiet corner for reading. After class, I usually play basketball with my friends, and you are welcome to join us. Don’t worry about the new environment—I’ll show you around and help you settle in quickly.
+Yours,
+Li Hua`,phrases:['be thrilled that','be welcome to','settle in']},
+{outline:['开头：自我介绍，点明年龄、班级和爱好','主体：借家庭照片有序介绍成员与特点','结尾：用共同活动和感受升华“爱家”主题'],model:`Hi, I’m Li Hua. I’m thirteen and study in Class 703. Basketball is my favourite sport. Look at this family photo. The tall man is my father, and the woman beside him is my mother. My younger brother is lively, while my sister loves tennis. We often exercise together at weekends. Different as we are, we always care for one another. That is why home is my happiest place.
+Thank you for listening!`,phrases:['let me show you','different as we are','care for one another']},
+{outline:['开头：回应 Eric 来访，表达欢迎','主体：介绍家庭特点、校园环境和课后活动','结尾：补充周末安排并表达期待'],model:`Dear Eric,
+I’m so glad that you’ll spend a week with us. My family is friendly and easy-going. My mother is good at Chinese cooking, while my father enjoys talking about sport. Our school has bright classrooms, a large playground and clubs for different interests. After class, we can play football or join the music club. At the weekend, I’d like to show you around the city and taste some local food with you. I’m sure your visit will be both enjoyable and unforgettable.
+Yours,
+Li Ping`,phrases:['be good at','for different interests','both … and …']},
+{outline:['开头：身份、年龄及欢迎语','主体：家庭、性格、兴趣、学科和房间分层介绍','结尾：表达交流与交友愿望'],model:`Dear girls and boys,
+I’m Li Hua, a thirteen-year-old student. I live with my parents and younger sister. I’m outgoing and always ready to help. In my spare time, I enjoy reading and basketball. Science interests me most because it helps me understand the world. My room is small but pleasant, with a bookcase by the window and basketball posters on the wall. I hope we can learn from one another and become good friends during your visit.
+Best wishes,
+Li Hua`,phrases:['be ready to','understand … better','exchange ideas']},
+{outline:['开头：姓名、年龄与外貌，建立人物印象','主体：家庭背景、爱好与两人的共同活动','结尾：用具体品质说明成为好友的原因'],model:`My Best Friend
+Lucy is my best friend. She is thirteen, with bright eyes and long hair. She lives with her parents and little brother. She loves storybooks and drawing, so we often read or sketch together. What I value most is her kindness. Whenever I feel worried, she listens patiently and cheers me up. I feel lucky to have such a dependable friend.`,phrases:['be crazy about','what I value most','cheer me up']},
+{outline:['开头：姓名、年龄和性格','主体：爱好及收获，再写梦想及原因','结尾：表达适应新学校、结交朋友的愿望'],model:`Hi, there! I’m Li Hua, a twelve-year-old Grade 7 student. I’m friendly and outgoing. In my spare time, I play basketball to keep fit and read science books to satisfy my curiosity. I dream of becoming a scientist because I want to make people’s lives better. Junior high school is a fresh start, and I’m ready to learn, grow and make friends with all of you. Thank you!`,phrases:['satisfy my curiosity','make … better','a fresh start']},
+{outline:['开头：点明推荐对象和评选名称','主体：介绍成员特点，并用共同家务、散步等细节作证','结尾：总结家庭核心品质，回应推荐理由'],model:`Dear Ms Zhang,
+I would like to recommend my family for “The Most Beautiful Family”. My father is humorous and fond of reading, while my mother is patient and cooks wonderful meals. I am an active sports lover. More importantly, we share both happiness and responsibility. We do housework together, take walks at weekends and listen carefully when someone has a problem. It is love, respect and support that make our home warm. Therefore, I believe my family truly deserves the title.
+Yours,
+Li Hua`,phrases:['more importantly','share … responsibility','it is … that …']},
+{outline:['开头：对比小学，概括初中变化','主体：课程、午间交往和课后活动','结尾：承认困难，写出帮助与成长感受'],model:`Dear Jack,
+How time flies! Junior high school is different from primary school, yet I enjoy every busy day. We have more subjects, and English is my favourite because it opens a window onto the world. At lunchtime, I chat with new friends. After school, we practise volleyball. Difficult homework sometimes worries me, but my teachers are always ready to guide me. With their help, I am learning to manage my time and face challenges bravely. School life helps me grow day by day.
+Love from,
+Li Hua`,phrases:['open a window onto','with their help','face challenges bravely']},
+{outline:['开头：完成身份和爱好介绍','主体：按照片位置介绍父母、妹妹及特点','结尾：以互助细节概括家庭意义'],model:`Hi, I’m Li Hua. I’m thirteen and study in Class 703. Basketball is my favourite hobby. Here is my family photo. The man in glasses is my humorous father, and the woman beside him is my caring mother. My little sister loves music. Though our hobbies differ, we always encourage one another. To me, family is where love begins.
+Thank you for listening!`,phrases:['as a … fan','who loves music','not only … but also …']},
+{outline:['开头：点明竞选职位与基本信息','主体：用“英语能力＋合作品质”论证两项优势','结尾：提出当选后的具体行动并拉票'],model:`Hello, everyone! I’m Li Hua, and I hope to be our school’s image ambassador. I love English reading, music and basketball. I am suitable for the role for two reasons. First, I speak English clearly and communicate confidently. Second, I am responsible and work well with others. If chosen, I will introduce our school warmly and listen to students’ ideas. Please trust me and give me this chance. Thank you!`,phrases:['be suitable for','if chosen','build a bridge between']},
+{outline:['开场：赞美房间并自然引出宠物','发展：连续追问宠物、物品位置和篮球爱好','收束：由共同爱好发出邀请并愉快回应'],model:`Peter: What a tidy and comfortable room, Teng Fei! Is that little basket for your pet?
+Teng Fei: Yes. My cat Mimi usually sleeps there.
+Peter: I’d love to see her. Where is she now?
+Teng Fei: Look! She is hiding in the box under my desk.
+Peter: How lovely! I also notice a basketball beside your chair. Do you often play?
+Teng Fei: Of course. Basketball is my favourite sport. What about you?
+Peter: Mine too! Why don’t we play after finishing our homework?
+Teng Fei: Great idea. Let’s do that!`,phrases:['what a …!','I also notice …','why don’t we …?']},
+{outline:['开头：点明朋友姓名、国籍、年龄和就读信息','主体：性格与爱好，用行为体现品质','结尾：介绍家庭成员及和睦关系'],model:`Hello, everyone! I’m Li Hua. My good friend Peter Brown comes from Ireland. He is thirteen and studies in Class 5, Grade 7 at Sunshine Middle School. Friendly and kind, he is always willing to lend others a hand. Swimming keeps him healthy, while drawing allows him to express his ideas. Peter also has a loving family. His father is a teacher, his mother is a doctor, and his six-year-old sister is cheerful and cute. Together with their playful dog, they make a warm and happy home.`,phrases:['be willing to','lend … a hand','allow … to …']},
+{outline:['开头：说明年龄与申请英语俱乐部的目的','主体：英语基础、爱好、性格和助人优势','结尾：说明加入后的目标，礼貌表达期待'],model:`Hello, everyone! I’m Li Hua, a twelve-year-old student applying to join the English Club. I love English and can express myself clearly in daily conversations. Besides, playing the electric guitar helps me relax and gives me confidence. I’m outgoing, responsible and willing to help classmates. If I become a member, I will take an active part in club activities, improve my speaking and share creative ideas. I sincerely hope you will give me this opportunity. Thank you!`,phrases:['apply to join','besides','take an active part in']},
+{outline:['开头：姓名和整体性格','主体：爱好、最喜欢的学科及原因','结尾：介绍班级氛围并欢迎外教'],model:`Hello, Tony! I’m Li Hua, a friendly and outgoing boy. Reading broadens my mind, while basketball keeps me energetic. English is my favourite subject because it helps me communicate with others. Our class is lively and warm-hearted, and we always support one another. We look forward to learning with you. Welcome to our class!`,phrases:['broaden my mind','enable … to …','feel at home']},
+{outline:['开头：姓名与发言目的','主体：性格、爱好、学科及各自原因','结尾：写新生活挑战和本学期目标'],model:`Hello, everyone! I’m Li Ming. I may be quiet at first, but I am kind and helpful. Swimming keeps me fit and teaches me not to give up. I like science best because it answers questions about the world. Although junior high may bring challenges, I am ready to face them. This term, I hope to make friends and speak English confidently. Thank you!`,phrases:['it is a pleasure to','teach me not to','with greater confidence']},
+{outline:['开头：国籍、年龄、学校和班级','主体：校园设施、运动食物、父母职业','结尾：评价校园生活并向 Jenny 提问'],model:`Dear Jenny,
+I’m Li Hua, a thirteen-year-old student from China. I’m in Class 4, Grade 7 at Sunshine Middle School. Our school has two libraries, a dining hall and a large playground. Tennis is my favourite sport because it fills me with energy. I also enjoy healthy food such as apples, rice and milk. My father is a teacher and my mother is a doctor. Thanks to my helpful teachers and classmates, I feel happy and confident here. What is your school life like?
+Yours,
+Li Hua`,phrases:['such as','thanks to','what is … like?']},
+{outline:['开头：欢迎 Tom 到来','主体：家庭日常＋学校设施和社团','结尾：承诺介绍朋友、帮助适应'],model:`Dear Tom,
+I’m delighted that you’ll live with us and become my classmate. My parents are easy-going, and my younger brother cannot wait to meet you. We usually have dinner together and share stories. At school, you will find modern classrooms, a bright library and colourful clubs. I am in the football club, but we can also try art activities together. Being new may feel difficult at first, so I’ll introduce you to my friends and help you settle in quickly.
+Yours,
+Li Hua`,phrases:['cannot wait to','at first','as soon as possible']},
+{outline:['开头：明确推荐家庭参评','主体：成员特点＋共同劳动＋困难时互助','结尾：用爱、尊重、责任总结推荐理由'],model:`Dear Ms Zhang,
+I would like to recommend my family for “The Most Beautiful Family”. My father is humorous and enjoys reading, while my mother is patient and loves cooking. I am energetic and keen on sport. Every Sunday, we prepare lunch and clean the house together, because everyone should take responsibility for our home. Whenever one of us meets a problem, the others listen and offer help. We are not perfect, but love, respect and laughter keep us close. For these reasons, my family deserves the title.
+Yours,
+Li Hua`,phrases:['take responsibility for','whenever …','keep us close']},
+{outline:['开头：姓名、年龄和家庭构成','主体：性格、爱好、喜欢的学科及原因','结尾：周末活动与成长目标'],model:`My name is Wang Mei, and I’m twelve. I live with my parents and elder brother. I’m cheerful and helpful, so classmates often turn to me when they have problems. After school, table tennis keeps me active, while music helps me relax. English is my favourite subject because I hope to communicate with people around the world. At weekends, I cook with Mum or exercise with my brother. This year, I want to become more confident and independent.`,phrases:['turn to …','stay active and relaxed','around the world']},
+{outline:['开头：点题并交代家庭构成','主体：分别写家人的性格、爱好，再写共同活动','结尾：用活动带来的亲密感升华主题'],model:`I Love My Family
+Hello, everyone! I’m pleased to introduce my family. My father is friendly and enjoys basketball. My mother is patient, and caring for flowers is her favourite hobby. My sister is creative and plays the guitar beautifully, while I am interested in chess. Although our hobbies are different, we always make time for one another. At weekends, we work in the garden, play with our dog or prepare a meal together. These ordinary moments bring us closer and fill our home with warmth and laughter.`,phrases:['make time for','ordinary moments','fill … with …']},
+{outline:['开头：姓名、年级和初次见面时的性格','主体：兴趣、特长以及能为学校活动做什么','结尾：说明期待的朋友品质并主动邀请'],model:`Hello! I’m Wang Yaming, a new Grade 7 student. I’m friendly and curious, though I may seem quiet at first. Detective stories train my mind, while badminton keeps me fit. I’m also good at drawing and would gladly design posters for school activities. I hope to meet an honest, positive friend who enjoys sharing ideas and trying new things. If you think we may get along, please come and say hello. A wonderful friendship may begin with one smile!`,phrases:['one … while the other …','get along','begin with']},
+{outline:['开头：家庭人数和成员关系','主体：父母职业与品质、兄弟就读情况','结尾：周末活动和家人给予的支持'],model:`Hi, my name’s Li Chen. My family is made up of four people: my parents, my brother and me. My father is a patient teacher, while my mother is a caring nurse. My brother and I attend different schools. However busy we are, we spend time together at weekends, taking walks, playing sport or watching films. Whenever I face difficulties, my family encourages me. Their love gives me courage, so home will always be my warmest harbour.`,phrases:['be made up of','however busy …','move forward']},
+{outline:['开头：问候并介绍年龄、身份和爱好','主体：介绍家庭成员','结尾：由整体到局部描述卧室物品位置并反问'],model:`Dear David,
+I’m Li Hua, a fourteen-year-old basketball fan. There are six people in my family: my grandparents, my parents, my sister and me. My bedroom is small but organised. My schoolbag rests on the chair, while a lamp and notebooks are on the desk. Beside my bed stands a guitar—my favourite thing. What does your bedroom look like?
+Yours,
+Li Hua`,phrases:['be interested in','well organised','be neatly arranged']},
+{outline:['开头：欢迎 Tony 并介绍家庭成员','主体：按“墙面—书桌—地面—收纳”顺序描写房间','结尾：说明为客人做的准备并表达祝愿'],model:`Dear Tony,
+Welcome to my home! There are four people in my family: my parents, my sister and me. Everyone is looking forward to meeting you. You will stay in my clean and comfortable bedroom. A family photo hangs above the bed. Some books and a computer are neatly placed on the desk, with a football under it. I have also cleared a shelf and a drawer for your things. I hope the room will make you feel relaxed and at home during your stay.
+Best wishes,
+Li Hua`,phrases:['look forward to','with … under it','clear … for …']},
+{outline:['开头：感谢来信，交代居住地和年龄','主体：家庭成员＋房间整洁与物品位置＋运动爱好','结尾：向 Paul 提问并期待回信'],model:`Dear Paul,
+I’m thirteen and live in Hangzhou. There are four people in my family: my parents, my little brother and me. Both my parents are teachers. I keep my room tidy, with books in the bookcase and keys on the desk. Basketball is my favourite sport because it teaches me teamwork. What do you enjoy doing after school? I’m looking forward to hearing from you.
+Best wishes,
+Li Ping`,phrases:['keep … tidy','teach me teamwork','look forward to hearing from']}
+];
+
+questions.forEach((question,index)=>Object.assign(question,highScoreUpgrades[index]));
+
 const categories=['全部',...new Set(questions.map(q=>q.cat))];
 const list=document.querySelector('#question-list');
 const nav=document.querySelector('#question-nav');
@@ -94,8 +176,8 @@ questions.forEach((q,index)=>{
   const number=String(index+1).padStart(2,'0');
   const article=document.createElement('article');
   article.className='question-card'; article.id=`q${index+1}`;
-  article.dataset.search=`${q.cat} ${q.title} ${q.prompt} ${q.model}`.toLowerCase(); article.dataset.category=q.cat;
-  article.innerHTML=`<div class="card-head"><span class="number">${number}</span><div><p class="category">${escapeHtml(q.cat)} / PET WRITING</p><h2>${escapeHtml(q.title)}</h2></div></div><div class="brief"><p class="prompt">${escapeHtml(q.prompt)}</p><div class="requirements">${q.req.map(item=>`<span>${escapeHtml(item)}</span>`).join('')}</div></div><div class="answer-wrap"><button class="answer-toggle" type="button" aria-expanded="true" aria-controls="answer-${index+1}"><span>PET 级写作范例</span><span><small>MODEL ANSWER</small> <i>＋</i></span></button><div class="answer" id="answer-${index+1}"><p class="model">${escapeHtml(q.model)}</p><div class="answer-foot"><div class="phrases">${q.phrases.map(item=>`<span>${escapeHtml(item)}</span>`).join('')}</div><button class="copy" type="button">COPY 范文</button></div></div></div>`;
+  article.dataset.search=`${q.cat} ${q.title} ${q.prompt} ${q.outline.join(' ')} ${q.model}`.toLowerCase(); article.dataset.category=q.cat;
+  article.innerHTML=`<div class="card-head"><span class="number">${number}</span><div><p class="category">${escapeHtml(q.cat)} / HIGH-SCORE WRITING</p><h2>${escapeHtml(q.title)}</h2></div></div><div class="brief"><p class="prompt">${escapeHtml(q.prompt)}</p><div class="requirements">${q.req.map(item=>`<span>${escapeHtml(item)}</span>`).join('')}</div></div><div class="answer-wrap"><button class="answer-toggle" type="button" aria-expanded="true" aria-controls="answer-${index+1}"><span>中考一类作文范文</span><span><small>MODEL ANSWER</small> <i>＋</i></span></button><div class="answer" id="answer-${index+1}"><section class="outline"><p class="outline-label">写作大纲 / OUTLINE</p><ol>${q.outline.map(item=>`<li>${escapeHtml(item)}</li>`).join('')}</ol></section><p class="model">${escapeHtml(q.model)}</p><div class="answer-foot"><div class="phrases">${q.phrases.map(item=>`<span>${escapeHtml(item)}</span>`).join('')}</div><button class="copy" type="button">COPY 范文</button></div></div></div>`;
   list.append(article);
   nav.insertAdjacentHTML('beforeend',`<a href="#q${index+1}" data-question="q${index+1}" aria-label="第${index+1}题：${escapeHtml(q.title)}"><span class="rail-number">${number}</span><span class="rail-title">${escapeHtml(q.title)}</span></a>`);
 });
