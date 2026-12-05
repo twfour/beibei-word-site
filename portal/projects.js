@@ -87,7 +87,7 @@ window.QINYIBIN_PROJECTS = [
     category: "语言",
     url: "https://english.qinyibin.com/",
     domain: "english.qinyibin.com",
-    description: "语法思维、学霸例句记忆、分级阅读、PET 写作、朗读与场景练习。",
+    description: "语法思维、学霸例句记忆、分级阅读、中考写作、朗读与场景练习。",
     color: "#7151a2",
     subprojects: [
       ["英语短语动词精选", "https://english.qinyibin.com/phrasal-verbs/"],
@@ -97,7 +97,7 @@ window.QINYIBIN_PROJECTS = [
       ["400语法公式速查", "https://english.qinyibin.com/grammar-formulas/"],
       ["家庭英语 8000 句", "https://english.qinyibin.com/family-english-8000-reader/"],
       ["Eagle Drums", "https://english.qinyibin.com/eagledrums/"],
-      ["PET 写作练习", "https://english.qinyibin.com/writing/"]
+      ["中考写作练习", "https://english.qinyibin.com/writing/"]
     ]
   },
   {
