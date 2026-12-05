@@ -212,13 +212,48 @@ function classifySentence(sentence){
   return labels.length?labels.slice(0,2):['表达与衔接'];
 }
 
+const allSentenceEntries=[];
+questions.forEach((question,questionIndex)=>{
+  question.sentenceItems=splitModelSentences(question.model).map((sentence,sentenceIndex)=>({
+    sentence,
+    number:sentenceIndex+1,
+    types:classifySentence(sentence),
+    questionIndex,
+    questionTitle:question.title
+  }));
+  allSentenceEntries.push(...question.sentenceItems);
+});
+
+const sentenceLibrary=new Map();
+allSentenceEntries.forEach(entry=>entry.types.forEach(type=>{
+  if(!sentenceLibrary.has(type))sentenceLibrary.set(type,[]);
+  sentenceLibrary.get(type).push(entry);
+}));
+const orderedSentenceTypes=[...sentenceLibrary.entries()].sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'zh-CN'));
+const globalTypeFilters=document.querySelector('#global-type-filters');
+const typeDialog=document.querySelector('#type-dialog');
+const typeDialogTitle=document.querySelector('#type-dialog-title');
+const typeDialogCount=document.querySelector('#type-dialog-count');
+const typeDialogList=document.querySelector('#type-dialog-list');
+
+globalTypeFilters.innerHTML=orderedSentenceTypes.map(([type,entries])=>`<button class="global-type-button" type="button" data-sentence-type="${escapeHtml(type)}"><span>${escapeHtml(type)}</span><b>${entries.length}</b></button>`).join('');
+
+function openSentenceType(type){
+  const entries=sentenceLibrary.get(type);
+  if(!entries)return;
+  typeDialogTitle.textContent=type;
+  typeDialogCount.textContent=`共 ${entries.length} 个相关例句 · 来自 ${new Set(entries.map(entry=>entry.questionIndex)).size} 道题`;
+  typeDialogList.innerHTML=entries.map(entry=>`<article class="type-example"><a href="#q${entry.questionIndex+1}" data-close-type-dialog><span>题 ${String(entry.questionIndex+1).padStart(2,'0')}</span>${escapeHtml(entry.questionTitle)}</a><p>${escapeHtml(entry.sentence)}</p></article>`).join('');
+  typeDialog.showModal();
+}
+
 questions.forEach((q,index)=>{
   const number=String(index+1).padStart(2,'0');
   const article=document.createElement('article');
   article.className='question-card'; article.id=`q${index+1}`;
-  const sentenceItems=splitModelSentences(q.model).map((sentence,sentenceIndex)=>({sentence,number:sentenceIndex+1,types:classifySentence(sentence)}));
+  const sentenceItems=q.sentenceItems;
   const typeLabels=[...new Set(sentenceItems.flatMap(item=>item.types))];
-  const sentenceBoard=`<details class="sentence-board"><summary><span><b>句子功能分类</b><small>SENTENCE TYPES</small></span><em>${sentenceItems.length} 句 · ${typeLabels.length} 类</em></summary><div class="type-legend">${typeLabels.map(label=>`<span>${escapeHtml(label)}</span>`).join('')}</div><ol class="sentence-list">${sentenceItems.map(item=>`<li><span class="sentence-no">${String(item.number).padStart(2,'0')}</span><div><p>${escapeHtml(item.sentence)}</p><div class="sentence-tags">${item.types.map(type=>`<span>${escapeHtml(type)}</span>`).join('')}</div></div></li>`).join('')}</ol></details>`;
+  const sentenceBoard=`<details class="sentence-board"><summary><span><b>句子功能分类</b><small>SENTENCE TYPES</small></span><em>${sentenceItems.length} 句 · ${typeLabels.length} 类</em></summary><div class="type-legend">${typeLabels.map(label=>`<button type="button" data-sentence-type="${escapeHtml(label)}">${escapeHtml(label)}</button>`).join('')}</div><ol class="sentence-list">${sentenceItems.map(item=>`<li><span class="sentence-no">${String(item.number).padStart(2,'0')}</span><div><p>${escapeHtml(item.sentence)}</p><div class="sentence-tags">${item.types.map(type=>`<button type="button" data-sentence-type="${escapeHtml(type)}">${escapeHtml(type)}</button>`).join('')}</div></div></li>`).join('')}</ol></details>`;
   article.dataset.search=`${q.cat} ${q.title} ${q.prompt} ${q.outline.join(' ')} ${q.model}`.toLowerCase(); article.dataset.category=q.cat;
   article.innerHTML=`<div class="card-head"><span class="number">${number}</span><div><p class="category">${escapeHtml(q.cat)} / HIGH-SCORE WRITING</p><h2>${escapeHtml(q.title)}</h2></div></div><div class="brief"><p class="prompt">${escapeHtml(q.prompt)}</p><div class="requirements">${q.req.map(item=>`<span>${escapeHtml(item)}</span>`).join('')}</div></div><div class="answer-wrap"><button class="answer-toggle" type="button" aria-expanded="true" aria-controls="answer-${index+1}"><span>中考一类作文范文</span><span><small>MODEL ANSWER</small> <i>＋</i></span></button><div class="answer" id="answer-${index+1}"><section class="outline"><p class="outline-label">写作大纲 / OUTLINE</p><ol>${q.outline.map(item=>`<li>${escapeHtml(item)}</li>`).join('')}</ol></section><p class="model">${escapeHtml(q.model)}</p><div class="answer-foot"><div class="phrases">${q.phrases.map(item=>`<span>${escapeHtml(item)}</span>`).join('')}</div><button class="copy" type="button">COPY 范文</button></div></div></div>${sentenceBoard}`;
   list.append(article);
@@ -242,6 +277,14 @@ list.addEventListener('click',async event=>{
   const copy=event.target.closest('.copy');
   if(copy){const text=copy.closest('.answer').querySelector('.model').textContent;try{await navigator.clipboard.writeText(text);copy.textContent='COPIED ✓';setTimeout(()=>copy.textContent='COPY 范文',1500)}catch{copy.textContent='请手动复制'}}
 });
+
+document.addEventListener('click',event=>{
+  const typeButton=event.target.closest('[data-sentence-type]');
+  if(typeButton)openSentenceType(typeButton.dataset.sentenceType);
+  if(event.target.closest('[data-close-type-dialog]'))typeDialog.close();
+});
+document.querySelector('#type-dialog-close').addEventListener('click',()=>typeDialog.close());
+typeDialog.addEventListener('click',event=>{if(event.target===typeDialog)typeDialog.close()});
 
 const progress=document.querySelector('#progress-bar');
 addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=`${max?scrollY/max*100:0}%`},{passive:true});

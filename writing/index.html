@@ -20,7 +20,7 @@
       <div class="hero-copy">
         <p class="overline">JUNIOR ENGLISH · HIGH-SCORE WRITING</p>
         <h1>把每一道作文题，<br><em>写成自己的故事。</em></h1>
-        <p class="dek">27 道初中英语写作真题，逐题给出审题大纲、中考一类作文范文与逐句功能分类。</p>
+        <p class="dek">27 道初中英语写作真题，逐题给出审题大纲、中考一类作文范文与逐句功能分类；还可按分类汇总查找全部例句。</p>
       </div>
       <div class="hero-stamp" aria-label="27道题，中考一类作文">
         <span>27</span>
@@ -40,6 +40,15 @@
       <p class="result-count" id="result-count" aria-live="polite"></p>
     </section>
 
+    <section class="type-explorer" aria-labelledby="type-explorer-title">
+      <div class="type-explorer-copy">
+        <p>SENTENCE LIBRARY</p>
+        <h2 id="type-explorer-title">按功能查找全部例句</h2>
+        <span>点击一个分类，集中查看 27 篇范文中的相关句子与来源题目。</span>
+      </div>
+      <div class="global-type-filters" id="global-type-filters" aria-label="句子功能分类"></div>
+    </section>
+
     <div class="layout">
       <aside class="rail" aria-label="题号导航">
         <p>CONTENTS</p>
@@ -54,6 +63,16 @@
       <a href="#top" id="back-top">回到顶部 ↑</a>
     </section>
   </main>
+
+  <dialog class="type-dialog" id="type-dialog" aria-labelledby="type-dialog-title">
+    <div class="type-dialog-shell">
+      <header class="type-dialog-head">
+        <div><p>SENTENCE LIBRARY</p><h2 id="type-dialog-title"></h2><span id="type-dialog-count"></span></div>
+        <button type="button" id="type-dialog-close" aria-label="关闭例句库">×</button>
+      </header>
+      <div class="type-dialog-list" id="type-dialog-list"></div>
+    </div>
+  </dialog>
 
   <footer>
     <span>BEIBEI WRITING LAB</span>
