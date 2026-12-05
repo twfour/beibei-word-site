@@ -172,12 +172,55 @@ const search=document.querySelector('#search');
 let activeCategory='全部';
 
 const escapeHtml=value=>value.replace(/[&<>"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[char]));
+
+const sentenceTypeRules=[
+  {label:'外貌',pattern:/\b(tall|short|bright eyes?|long hair|glasses|beautiful|handsome|looks?|woman|man)\b/i},
+  {label:'性格',pattern:/\b(friendly|outgoing|kind|helpful|humorous|patient|caring|responsible|warm-hearted|easy-going|cheerful|quiet|dependable|honest|positive|lively)\b/i},
+  {label:'环境与位置',pattern:/\b(school|room|bedroom|library|playground|classroom|desk|bed|chair|wall|bookcase|window|shelf|drawer|above|under|beside|on the|in the)\b/i},
+  {label:'爱好',pattern:/\b(hobby|favourite sport|basketball|football|volleyball|tennis|swimming|reading|read |music|drawing|draw|guitar|chess|storybooks?|films?|sport lover|fan)\b/i},
+  {label:'家庭',pattern:/\b(family|parents?|mother|father|mum|dad|brother|sister|grandparents?|home)\b/i},
+  {label:'学习',pattern:/\b(subject|teacher|homework|study|lesson|English|Chinese|science|maths|classmates?|Grade 7|junior high|primary school)\b/i},
+  {label:'日常活动',pattern:/\b(every morning|every day|after class|after school|at weekends?|in my spare time|together|exercise|take walks?|do housework|prepare lunch|have dinner|practise|play with)\b/i},
+  {label:'能力与优势',pattern:/\b(be good at|good at|can speak|communicate confidently|express myself|allows? me|enables? me|keeps? me|teaches? me|work well)\b/i},
+  {label:'困难与转折',pattern:/\b(although|though|however|but|yet|difficult|difficulty|challenge|problem|worr(?:y|ies|ied)|at first|different as)\b/i},
+  {label:'计划与愿望',pattern:/\b(hope|wish|want|dream|will|would like|look forward|ready to|cannot wait|plan|if chosen|if I become)\b/i},
+  {label:'感受与评价',pattern:/\b(feel|happy|glad|delighted|thrilled|excited|lucky|confident|enjoy|meaningful|colourful|unforgettable|warmest|happiest|wonderful|pleasant|comfortable)\b/i},
+  {label:'原因与结果',pattern:/\b(because|so |therefore|that is why|for these reasons|thanks to|make[s]? .* better|help[s]? me)\b/i},
+  {label:'邀请与建议',pattern:/\b(welcome|join us|show you around|why don’t|shall we|let’s|please|give me this chance|come and say hello)\b/i},
+  {label:'身份信息',pattern:/\b(my name|I’m \w+|I am \w+|years? old|thirteen|twelve|fourteen|from China|from Ireland|live in|Class \d|student)\b/i}
+];
+
+function splitModelSentences(model){
+  return model.split('\n').flatMap(rawLine=>{
+    const line=rawLine.trim();
+    if(!line)return [];
+    if(/^(Dear\b|My Best Friend$|I Love My Family$|Yours,?$|Best wishes,?$|Love from,?$|Thank you(?: for listening)?!$|Li Hua$|Li Ping$|Wu Yue$)/i.test(line))return [line];
+    const dialogue=line.match(/^([^:]{1,24}:)\s*(.+)$/);
+    const speaker=dialogue?dialogue[1]:'';
+    const content=dialogue?dialogue[2]:line;
+    const parts=content.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[content];
+    return parts.map((part,index)=>`${index===0&&speaker?`${speaker} `:''}${part.trim()}`);
+  });
+}
+
+function classifySentence(sentence){
+  if(/^(Dear\b|Hi\b|Hello\b|My Best Friend$|I Love My Family$)/i.test(sentence))return ['开头'];
+  if(/^(Yours,?|Best wishes,?|Love from,?|Thank you(?: for listening)?!|Li Hua|Li Ping|Wu Yue)$/i.test(sentence))return ['结尾与落款'];
+  if(sentence.includes('?'))return [/\b(why don’t|shall we)\b/i.test(sentence)?'邀请与建议':'提问'];
+  if(/^(?:\w+\:\s*)?(Yes|Of course|Great idea|Mine too|That sounds)/i.test(sentence))return ['回应'];
+  const labels=sentenceTypeRules.filter(rule=>rule.pattern.test(sentence)).map(rule=>rule.label);
+  return labels.length?labels.slice(0,2):['表达与衔接'];
+}
+
 questions.forEach((q,index)=>{
   const number=String(index+1).padStart(2,'0');
   const article=document.createElement('article');
   article.className='question-card'; article.id=`q${index+1}`;
+  const sentenceItems=splitModelSentences(q.model).map((sentence,sentenceIndex)=>({sentence,number:sentenceIndex+1,types:classifySentence(sentence)}));
+  const typeLabels=[...new Set(sentenceItems.flatMap(item=>item.types))];
+  const sentenceBoard=`<details class="sentence-board"><summary><span><b>句子功能分类</b><small>SENTENCE TYPES</small></span><em>${sentenceItems.length} 句 · ${typeLabels.length} 类</em></summary><div class="type-legend">${typeLabels.map(label=>`<span>${escapeHtml(label)}</span>`).join('')}</div><ol class="sentence-list">${sentenceItems.map(item=>`<li><span class="sentence-no">${String(item.number).padStart(2,'0')}</span><div><p>${escapeHtml(item.sentence)}</p><div class="sentence-tags">${item.types.map(type=>`<span>${escapeHtml(type)}</span>`).join('')}</div></div></li>`).join('')}</ol></details>`;
   article.dataset.search=`${q.cat} ${q.title} ${q.prompt} ${q.outline.join(' ')} ${q.model}`.toLowerCase(); article.dataset.category=q.cat;
-  article.innerHTML=`<div class="card-head"><span class="number">${number}</span><div><p class="category">${escapeHtml(q.cat)} / HIGH-SCORE WRITING</p><h2>${escapeHtml(q.title)}</h2></div></div><div class="brief"><p class="prompt">${escapeHtml(q.prompt)}</p><div class="requirements">${q.req.map(item=>`<span>${escapeHtml(item)}</span>`).join('')}</div></div><div class="answer-wrap"><button class="answer-toggle" type="button" aria-expanded="true" aria-controls="answer-${index+1}"><span>中考一类作文范文</span><span><small>MODEL ANSWER</small> <i>＋</i></span></button><div class="answer" id="answer-${index+1}"><section class="outline"><p class="outline-label">写作大纲 / OUTLINE</p><ol>${q.outline.map(item=>`<li>${escapeHtml(item)}</li>`).join('')}</ol></section><p class="model">${escapeHtml(q.model)}</p><div class="answer-foot"><div class="phrases">${q.phrases.map(item=>`<span>${escapeHtml(item)}</span>`).join('')}</div><button class="copy" type="button">COPY 范文</button></div></div></div>`;
+  article.innerHTML=`<div class="card-head"><span class="number">${number}</span><div><p class="category">${escapeHtml(q.cat)} / HIGH-SCORE WRITING</p><h2>${escapeHtml(q.title)}</h2></div></div><div class="brief"><p class="prompt">${escapeHtml(q.prompt)}</p><div class="requirements">${q.req.map(item=>`<span>${escapeHtml(item)}</span>`).join('')}</div></div><div class="answer-wrap"><button class="answer-toggle" type="button" aria-expanded="true" aria-controls="answer-${index+1}"><span>中考一类作文范文</span><span><small>MODEL ANSWER</small> <i>＋</i></span></button><div class="answer" id="answer-${index+1}"><section class="outline"><p class="outline-label">写作大纲 / OUTLINE</p><ol>${q.outline.map(item=>`<li>${escapeHtml(item)}</li>`).join('')}</ol></section><p class="model">${escapeHtml(q.model)}</p><div class="answer-foot"><div class="phrases">${q.phrases.map(item=>`<span>${escapeHtml(item)}</span>`).join('')}</div><button class="copy" type="button">COPY 范文</button></div></div></div>${sentenceBoard}`;
   list.append(article);
   nav.insertAdjacentHTML('beforeend',`<a href="#q${index+1}" data-question="q${index+1}" aria-label="第${index+1}题：${escapeHtml(q.title)}"><span class="rail-number">${number}</span><span class="rail-title">${escapeHtml(q.title)}</span></a>`);
 });
