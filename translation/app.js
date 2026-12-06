@@ -1,3 +1,473 @@
+const december5Exercises = [
+  {
+    chinese: "黄仁勋在公开听证会上回答了有关芯片如何流入中国的问题。",
+    answer: "Jensen Huang answered questions about how Nvidia chips had reached China at a public hearing.",
+    core: "answer questions about",
+    meaning: "回答有关……的问题",
+    vocabulary: [
+      { word: "hearing", ipa: "/ˈhɪrɪŋ/", meaning: "听证会" },
+      { word: "reach", ipa: "/riːtʃ/", meaning: "到达；流入" },
+      { word: "public", ipa: "/ˈpʌblɪk/", meaning: "公开的" }
+    ],
+    keywords: "黄仁勋 Jensen Huang · 回答 answered · 有关……的问题 questions about · 芯片如何流入中国 how Nvidia chips had reached China · 在公开听证会上 at a public hearing",
+    frame: "... answered questions about how ... had reached ... at ...",
+    note: "about 后的 how 引出间接疑问从句，使用陈述语序；had reached 表示芯片流入发生在听证之前。",
+    analysis: "主干是 Jensen Huang + answered + questions；about how... 说明问题内容，at... 说明场合。",
+    syntaxDiagram: { label: "句子结构图", note: "SVO + how 间接疑问从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Jensen Huang", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "answered", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "questions", kind: "noun" }] }
+    ], branches: [{ kind: "embedded", label: "how · 间接疑问从句", relation: "说明问题内容", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "Nvidia chips", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "had reached", kind: "verb" }] },
+      { type: "object", mark: "O+A", label: "宾语 + 场合", tokens: [{ text: "China", kind: "noun" }, { text: "at a public hearing", kind: "marker" }] }
+    ] }] },
+    grammarLinks: [{ label: "名词性从句", href: "/grammar/chapter-12.html#noun-clause" }, { label: "过去完成时", href: "/grammar/chapter-15.html#perfect" }],
+    source: "Most questions concerned how Nvidia’s chips had ended up in China."
+  },
+  {
+    chinese: "一些参议员指责他撒谎，但他否认向中国泄露机密信息。",
+    answer: "Some senators accused him of lying, but he denied sharing secret information with China.",
+    core: "accuse ... of doing",
+    meaning: "指责某人做……",
+    vocabulary: [
+      { word: "senator", ipa: "/ˈsenətər/", meaning: "参议员" },
+      { word: "accuse", ipa: "/əˈkjuːz/", meaning: "指责；控告" },
+      { word: "deny", ipa: "/dɪˈnaɪ/", meaning: "否认" }
+    ],
+    keywords: "一些参议员 some senators · 指责他撒谎 accused him of lying · 但是 but · 他否认 he denied · 泄露机密信息 sharing secret information · 向中国 with China",
+    frame: "... accused ... of doing, but ... denied doing ...",
+    note: "accuse sb of doing 表示指责某人做某事；deny 后接动名词，不能接 to do。",
+    analysis: "but 连接两个分句：senators + accused + him；he + denied + sharing information。",
+    syntaxDiagram: { label: "句子结构图", note: "but 连接两个 SVO 分句", mainLabel: "分句 A", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Some senators", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "accused", kind: "verb" }] },
+      { type: "object", mark: "O+A", label: "宾语 + 补充", tokens: [{ text: "him", kind: "noun" }, { text: "of lying", kind: "marker" }] }
+    ], branches: [{ kind: "parallel", label: "分句 B", relation: "but · 转折", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "he", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "denied sharing", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "secret information with China", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "介词 + 动名词", href: "/grammar/chapter-14.html#jobs" }, { label: "并列与转折", href: "/grammar/chapter-13.html#logic" }],
+    source: "Elizabeth Warren ... accused Mr Huang of lying over chip smuggling ... Mr Huang also denied divulging classified information to China."
+  },
+  {
+    chinese: "在闭门问询中，黄仁勋承认一些芯片曾被转运到中国。",
+    answer: "In the closed sessions, Huang admitted that some chips had been diverted to China.",
+    core: "admit that",
+    meaning: "承认……",
+    vocabulary: [
+      { word: "session", ipa: "/ˈseʃn/", meaning: "会议；问询" },
+      { word: "admit", ipa: "/ədˈmɪt/", meaning: "承认" },
+      { word: "divert", ipa: "/daɪˈvɜːrt/", meaning: "转运；转移" }
+    ],
+    keywords: "在闭门问询中 in the closed sessions · 黄仁勋 Huang · 承认 admitted · 一些芯片 some chips · 曾被转运 had been diverted · 到中国 to China",
+    frame: "In ..., ... admitted that ... had been diverted to ...",
+    note: "admit 后接 that 宾语从句；had been diverted 是过去完成时的被动语态。",
+    analysis: "主句是 Huang + admitted；that 从句中 chips 是动作承受者，因此用被动语态。",
+    syntaxDiagram: { label: "句子结构图", note: "主句 + that 宾语从句", parts: [
+      { type: "subject", mark: "A", label: "场合", tokens: [{ text: "In the closed sessions", kind: "marker" }] },
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Huang", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "admitted", kind: "verb" }] }
+    ], branches: [{ kind: "embedded", label: "that · 宾语从句", relation: "说明承认的内容", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "some chips", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "被动谓语", tokens: [{ text: "had been diverted", kind: "verb" }] },
+      { type: "object", mark: "A", label: "方向", tokens: [{ text: "to China", kind: "marker" }] }
+    ] }] },
+    grammarLinks: [{ label: "宾语从句", href: "/grammar/chapter-12.html#noun-clause" }, { label: "被动语态", href: "/grammar/chapter-09.html#passive" }],
+    source: "He conceded that some Nvidia chips had been diverted to China."
+  },
+  {
+    chinese: "一名议员指责黄仁勋故意忽视国家安全风险。",
+    answer: "A lawmaker accused Huang of wilful blindness to national-security risks.",
+    core: "wilful blindness to",
+    meaning: "对……故意视而不见",
+    vocabulary: [
+      { word: "lawmaker", ipa: "/ˈlɔːmeɪkər/", meaning: "议员；立法者" },
+      { word: "wilful", ipa: "/ˈwɪlfl/", meaning: "故意的；成心的" },
+      { word: "blindness", ipa: "/ˈblaɪndnəs/", meaning: "盲目；视而不见" }
+    ],
+    keywords: "一名议员 a lawmaker · 指责 accused · 黄仁勋 Huang · 故意忽视 wilful blindness · 国家安全风险 national-security risks",
+    frame: "A lawmaker accused ... of wilful blindness to ...",
+    note: "accuse sb of + 名词表示指责某人存在某种行为；blindness to 表示对……视而不见。",
+    analysis: "主干是 A lawmaker + accused + Huang；of... 说明指责内容，to... 说明忽视对象。",
+    syntaxDiagram: { label: "句子结构图", note: "SVO + 两层介词短语", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "A lawmaker", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "accused", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "Huang", kind: "noun" }] },
+      { type: "object", mark: "A", label: "指责内容", tokens: [{ text: "of wilful blindness to national-security risks", kind: "marker" }] }
+    ] },
+    grammarLinks: [{ label: "介词短语", href: "/grammar/chapter-06.html#phrase" }],
+    source: "Brian Mast ... accused him of ‘wilful blindness’ on national security."
+  },
+  {
+    chinese: "英伟达正在核验芯片位置，并任命了一位首席合规官。",
+    answer: "Nvidia is checking chip locations and has appointed a chief compliance officer.",
+    core: "appoint ...",
+    meaning: "任命……",
+    vocabulary: [
+      { word: "location", ipa: "/loʊˈkeɪʃn/", meaning: "位置" },
+      { word: "appoint", ipa: "/əˈpɔɪnt/", meaning: "任命" },
+      { word: "compliance", ipa: "/kəmˈplaɪəns/", meaning: "合规；遵守" }
+    ],
+    keywords: "英伟达 Nvidia · 正在核验 is checking · 芯片位置 chip locations · 并且 and · 已任命 has appointed · 首席合规官 a chief compliance officer",
+    frame: "... is checking ... and has appointed ...",
+    note: "and 连接现在进行时与现在完成时：一个动作正在进行，另一个动作已经完成。",
+    analysis: "同一主语 Nvidia 支配两个并列谓语 is checking 和 has appointed。",
+    syntaxDiagram: { label: "句子结构图", note: "同一主语 + 并列谓语", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Nvidia", kind: "noun" }] },
+      { type: "verb", mark: "V1", label: "谓语一", tokens: [{ text: "is checking", kind: "verb" }] },
+      { type: "object", mark: "O1", label: "宾语一", tokens: [{ text: "chip locations", kind: "noun" }] },
+      { type: "verb", mark: "V2", label: "谓语二", tokens: [{ text: "and has appointed", kind: "verb" }] },
+      { type: "object", mark: "O2", label: "宾语二", tokens: [{ text: "a chief compliance officer", kind: "noun" }] }
+    ] },
+    grammarLinks: [{ label: "并列结构", href: "/grammar/chapter-13.html#parallel" }, { label: "完成时", href: "/grammar/chapter-15.html#perfect" }],
+    source: "The company also announced that it had hired its first chief compliance officer ... all neoclouds located outside America ... would have to verify the location of each of their chips."
+  },
+  {
+    chinese: "特朗普仍然支持黄仁勋，但听证会没有消除国会的疑虑。",
+    answer: "Trump still supports Huang, but the hearings have not removed Congress's doubts.",
+    core: "remove doubts",
+    meaning: "消除疑虑",
+    vocabulary: [
+      { word: "support", ipa: "/səˈpɔːrt/", meaning: "支持" },
+      { word: "remove", ipa: "/rɪˈmuːv/", meaning: "消除；移除" },
+      { word: "doubt", ipa: "/daʊt/", meaning: "疑虑；怀疑" }
+    ],
+    keywords: "特朗普 Trump · 仍然支持 still supports · 黄仁勋 Huang · 但是 but · 听证会 the hearings · 没有消除 have not removed · 国会的疑虑 Congress's doubts",
+    frame: "... still supports ..., but ... have not removed ...",
+    note: "but 连接支持与疑虑未消两个相反事实；现在完成时说明影响延续至今。",
+    analysis: "分句 A 是 Trump + supports + Huang；分句 B 是 hearings + have not removed + doubts。",
+    syntaxDiagram: { label: "句子结构图", note: "but 连接两个完整分句", mainLabel: "分句 A", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Trump", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "still supports", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "Huang", kind: "noun" }] }
+    ], branches: [{ kind: "parallel", label: "分句 B", relation: "but · 转折", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "the hearings", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "have not removed", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "Congress's doubts", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "并列与转折", href: "/grammar/chapter-13.html#logic" }, { label: "完成时", href: "/grammar/chapter-15.html#perfect" }],
+    source: "Mr Huang still has at least one fan in Washington ... Jensen Huang’s testimony will not get Congress off his back."
+  }
+];
+
+const december4Exercises = [
+  {
+    chinese: "巴菲特和芒格把一家衰落的纺织公司变成了万亿美元企业。",
+    answer: "Buffett and Munger turned a failing textile company into a trillion-dollar business.",
+    core: "turn ... into ...",
+    meaning: "把……变成……",
+    vocabulary: [
+      { word: "failing", ipa: "/ˈfeɪlɪŋ/", meaning: "衰落的；失败中的" },
+      { word: "textile", ipa: "/ˈtekstaɪl/", meaning: "纺织的；纺织品" },
+      { word: "business", ipa: "/ˈbɪznəs/", meaning: "企业；生意" }
+    ],
+    keywords: "巴菲特和芒格 Buffett and Munger · 把……变成 turned ... into · 衰落的纺织公司 a failing textile company · 万亿美元企业 a trillion-dollar business",
+    frame: "... turned ... into ...",
+    note: "turn A into B 表示把 A 变成 B；trillion-dollar 作复合形容词时 dollar 用单数。",
+    analysis: "主干是 Buffett and Munger + turned + company；into... 说明变化结果。",
+    syntaxDiagram: { label: "句子结构图", note: "SVO + 结果介词短语", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Buffett and Munger", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "turned", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "a failing textile company", kind: "noun" }] },
+      { type: "object", mark: "A", label: "结果", tokens: [{ text: "into a trillion-dollar business", kind: "marker" }] }
+    ] },
+    grammarLinks: [{ label: "介词短语", href: "/grammar/chapter-06.html#phrase" }],
+    source: "Together, the pair took a threadbare New England textile company and turned it into a $1tn conglomerate."
+  },
+  {
+    chinese: "共同领导通常会失败，但巴菲特几乎和芒格讨论每一个重大决定。",
+    answer: "Shared leadership often fails, but Buffett discussed almost every major decision with Munger.",
+    core: "discuss ... with ...",
+    meaning: "和某人讨论……",
+    vocabulary: [
+      { word: "leadership", ipa: "/ˈliːdərʃɪp/", meaning: "领导；领导模式" },
+      { word: "discuss", ipa: "/dɪˈskʌs/", meaning: "讨论" },
+      { word: "decision", ipa: "/dɪˈsɪʒn/", meaning: "决定" }
+    ],
+    keywords: "共同领导 shared leadership · 通常失败 often fails · 但是 but · 巴菲特 Buffett · 讨论 discussed · 几乎每个重大决定 almost every major decision · 和芒格 with Munger",
+    frame: "... often fails, but ... discussed ... with ...",
+    note: "but 连接一般规律和反常事实；discuss 直接接讨论内容，不加 about。",
+    analysis: "分句 A 为 leadership + fails；分句 B 为 Buffett + discussed + decision。",
+    syntaxDiagram: { label: "句子结构图", note: "but 连接一般规律与特例", mainLabel: "分句 A", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Shared leadership", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "often fails", kind: "verb" }] }
+    ], branches: [{ kind: "parallel", label: "分句 B", relation: "but · 转折", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Buffett", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "discussed", kind: "verb" }] },
+      { type: "object", mark: "O+A", label: "宾语 + 对象", tokens: [{ text: "almost every major decision", kind: "noun" }, { text: "with Munger", kind: "marker" }] }
+    ] }] },
+    grammarLinks: [{ label: "并列与转折", href: "/grammar/chapter-13.html#logic" }],
+    source: "For decades he had discussed all but one of his major business decisions with Munger."
+  },
+  {
+    chinese: "两位搭档始终坚持相同的道德原则和标准。",
+    answer: "The two partners always followed the same ethical principles and standards.",
+    core: "follow principles",
+    meaning: "遵守原则",
+    vocabulary: [
+      { word: "partner", ipa: "/ˈpɑːrtnər/", meaning: "搭档；伙伴" },
+      { word: "ethical", ipa: "/ˈeθɪkl/", meaning: "道德的；伦理的" },
+      { word: "principle", ipa: "/ˈprɪnsəpl/", meaning: "原则" }
+    ],
+    keywords: "两位搭档 the two partners · 始终 always · 坚持 followed · 相同的 the same · 道德原则和标准 ethical principles and standards",
+    frame: "The two partners always followed the same ...",
+    note: "principles and standards 是由 and 连接的并列宾语；always 放在实义动词前。",
+    analysis: "简单 SVO：partners + followed + principles and standards。",
+    syntaxDiagram: { label: "句子结构图", note: "简单 SVO + 并列宾语", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "The two partners", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "always followed", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "the same ethical principles and standards", kind: "noun" }] }
+    ] },
+    grammarLinks: [{ label: "并列结构", href: "/grammar/chapter-13.html#parallel" }],
+    source: "Both partners agreed unwaveringly on their principles and standards."
+  },
+  {
+    chinese: "巴菲特的智慧很深，而芒格的知识更加广博。",
+    answer: "Buffett's knowledge was deep, while Munger's was much broader.",
+    core: "while ...",
+    meaning: "而；然而（表示对比）",
+    vocabulary: [
+      { word: "knowledge", ipa: "/ˈnɑːlɪdʒ/", meaning: "知识；学问" },
+      { word: "deep", ipa: "/diːp/", meaning: "深的；深厚的" },
+      { word: "broad", ipa: "/brɔːd/", meaning: "广博的；宽广的" }
+    ],
+    keywords: "巴菲特的知识 Buffett's knowledge · 很深 was deep · 而 while · 芒格的 Munger's · 更加广博 was much broader",
+    frame: "... was deep, while ... was much broader.",
+    note: "while 连接两个对比分句；Munger's 后省略 knowledge，避免重复。",
+    analysis: "主句是 knowledge + was + deep；while 从句用 Munger's 代替 Munger's knowledge。",
+    syntaxDiagram: { label: "句子结构图", note: "while 对比两个系表结构", mainLabel: "分句 A", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Buffett's knowledge", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "系动词", tokens: [{ text: "was", kind: "verb" }] },
+      { type: "object", mark: "P", label: "表语", tokens: [{ text: "deep", kind: "noun" }] }
+    ], branches: [{ kind: "parallel", label: "while · 对比分句", relation: "两种能力形成互补", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Munger's", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "系动词", tokens: [{ text: "was", kind: "verb" }] },
+      { type: "object", mark: "P", label: "表语", tokens: [{ text: "much broader", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "比较级", href: "/grammar/chapter-07.html#comparative" }, { label: "并列与对比", href: "/grammar/chapter-13.html#logic" }],
+    source: "Buffett’s brilliance was deep, and Munger’s was broad."
+  },
+  {
+    chinese: "芒格接受巴菲特拥有最终决定权，但仍会坦率地反驳他。",
+    answer: "Munger accepted that Buffett had the final say, but he still challenged him honestly.",
+    core: "have the final say",
+    meaning: "拥有最终决定权",
+    vocabulary: [
+      { word: "accept", ipa: "/əkˈsept/", meaning: "接受；认可" },
+      { word: "final say", ipa: "/ˌfaɪnl ˈseɪ/", meaning: "最终决定权" },
+      { word: "challenge", ipa: "/ˈtʃælɪndʒ/", meaning: "质疑；反驳" }
+    ],
+    keywords: "芒格 Munger · 接受 accepted · 巴菲特有最终决定权 that Buffett had the final say · 但是 but · 仍坦率反驳他 still challenged him honestly",
+    frame: "... accepted that ... had the final say, but ... challenged ...",
+    note: "that 引出 accepted 的宾语从句；but 后用 he 回指 Munger。",
+    analysis: "主句一是 Munger + accepted + that 从句；but 后是 he + challenged + him。",
+    syntaxDiagram: { label: "句子结构图", note: "宾语从句 + but 并列分句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Munger", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "accepted", kind: "verb" }] }
+    ], branches: [
+      { kind: "embedded", label: "that · 宾语从句", relation: "说明接受的事实", parts: [
+        { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "Buffett", kind: "noun" }] },
+        { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "had", kind: "verb" }] },
+        { type: "object", mark: "O", label: "宾语", tokens: [{ text: "the final say", kind: "noun" }] }
+      ] },
+      { kind: "parallel", label: "but · 分句 B", relation: "权力清晰但仍可反驳", parts: [
+        { type: "subject", mark: "S", label: "主语", tokens: [{ text: "he", kind: "noun" }] },
+        { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "still challenged", kind: "verb" }] },
+        { type: "object", mark: "O+A", label: "宾语 + 方式", tokens: [{ text: "him", kind: "noun" }, { text: "honestly", kind: "marker" }] }
+      ] }
+    ] },
+    grammarLinks: [{ label: "宾语从句", href: "/grammar/chapter-12.html#noun-clause" }, { label: "并列与转折", href: "/grammar/chapter-13.html#logic" }],
+    source: "Buffett was the more influential of the two ... Their rare objectivity prevented disagreements from wrecking their scheme."
+  },
+  {
+    chinese: "芒格愿意远离聚光灯，这帮助他们的合作持续了几十年。",
+    answer: "Munger was willing to stay out of the spotlight, which helped their partnership last for decades.",
+    core: "be willing to",
+    meaning: "愿意做……",
+    vocabulary: [
+      { word: "spotlight", ipa: "/ˈspɑːtlaɪt/", meaning: "公众关注；聚光灯" },
+      { word: "partnership", ipa: "/ˈpɑːrtnərʃɪp/", meaning: "合作关系" },
+      { word: "decade", ipa: "/ˈdekeɪd/", meaning: "十年" }
+    ],
+    keywords: "芒格 Munger · 愿意 was willing to · 远离聚光灯 stay out of the spotlight · 这 which · 帮助合作持续 helped their partnership last · 几十年 for decades",
+    frame: "... was willing to ..., which helped ... last ...",
+    note: "which 引出非限制性定语从句，指代前面整件事；help + 宾语 + 动词原形。",
+    analysis: "主句是 Munger + was + willing；which 从句说明这一选择带来的结果。",
+    syntaxDiagram: { label: "句子结构图", note: "主句 + which 补充说明", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Munger", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "系表结构", tokens: [{ text: "was willing", kind: "verb" }] },
+      { type: "object", mark: "C", label: "补足内容", tokens: [{ text: "to stay out of the spotlight", kind: "marker" }] }
+    ], branches: [{ kind: "embedded", label: "which · 非限制性定语从句", relation: "说明前述选择的结果", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "which", kind: "link" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "helped", kind: "verb" }] },
+      { type: "object", mark: "OC", label: "宾语 + 宾补", tokens: [{ text: "their partnership", kind: "noun" }, { text: "last for decades", kind: "marker" }] }
+    ] }] },
+    grammarLinks: [{ label: "定语从句", href: "/grammar/chapter-12.html#relative" }, { label: "宾语补足语", href: "/grammar/chapter-10.html#complement" }],
+    source: "Finally, one partner had to be willing to let the other get most of the attention ... They were as amicable at the end as they had been at the beginning."
+  }
+];
+
+const december3Exercises = [
+  {
+    chinese: "巴菲特年轻时通过送报纸和卖可乐赚钱。",
+    answer: "Warren Buffett earned money by delivering newspapers and selling Coke when he was young.",
+    core: "by doing",
+    meaning: "通过做……",
+    vocabulary: [
+      { word: "earn", ipa: "/ɜːrn/", meaning: "赚得" },
+      { word: "deliver", ipa: "/dɪˈlɪvər/", meaning: "递送" },
+      { word: "newspaper", ipa: "/ˈnuːzpeɪpər/", meaning: "报纸" }
+    ],
+    keywords: "巴菲特 Warren Buffett · 赚钱 earned money · 通过 by · 送报 delivering newspapers · 卖可乐 selling Coke · 年轻时 when he was young",
+    frame: "... earned money by doing ... when ...",
+    note: "by + 动名词说明做事的方式；when 从句补充时间背景。",
+    analysis: "主干是 Warren Buffett + earned + money；by... 表示赚钱方式，when... 表示时间。",
+    syntaxDiagram: { label: "句子结构图", note: "SVO + 方式状语 + 时间从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Warren Buffett", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "earned", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "money", kind: "noun" }] },
+      { type: "object", mark: "A", label: "方式", tokens: [{ text: "by delivering newspapers and selling Coke", kind: "marker" }] }
+    ], branches: [{ kind: "embedded", label: "when · 时间从句", relation: "说明发生时间", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "he", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "系动词", tokens: [{ text: "was", kind: "verb" }] },
+      { type: "object", mark: "P", label: "表语", tokens: [{ text: "young", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "介词 + 动名词", href: "/grammar/chapter-14.html#jobs" }, { label: "时间状语从句", href: "/grammar/chapter-12.html#adverbial" }],
+    source: "In his teenage years, he earned his own income by delivering papers, selling bottles of Coke and installing pinball machines."
+  },
+  {
+    chinese: "格雷厄姆教会巴菲特寻找被市场忽视的廉价股票。",
+    answer: "Benjamin Graham taught Buffett to look for cheap shares that the market had overlooked.",
+    core: "teach ... to ...",
+    meaning: "教某人做……",
+    vocabulary: [
+      { word: "share", ipa: "/ʃer/", meaning: "股票；股份" },
+      { word: "overlook", ipa: "/ˌoʊvərˈlʊk/", meaning: "忽视" },
+      { word: "market", ipa: "/ˈmɑːrkɪt/", meaning: "市场" }
+    ],
+    keywords: "格雷厄姆 Benjamin Graham · 教会 taught · 巴菲特 Buffett · 寻找 to look for · 廉价股票 cheap shares · 市场忽视的 that the market had overlooked",
+    frame: "... taught ... to look for ... that ...",
+    note: "teach + 人 + to do 表示教某人做某事；that 从句修饰 shares。",
+    analysis: "主句是 Benjamin Graham + taught + Buffett + to look for shares；that 引出定语从句。",
+    syntaxDiagram: { label: "句子结构图", note: "SVOC + 定语从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Benjamin Graham", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "taught", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "Buffett", kind: "noun" }] },
+      { type: "object", mark: "C", label: "宾补", tokens: [{ text: "to look for cheap shares", kind: "marker" }] }
+    ], branches: [{ kind: "embedded", label: "that · 定语从句", relation: "修饰 cheap shares", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "the market", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "had overlooked", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "that", kind: "link" }] }
+    ] }] },
+    grammarLinks: [{ label: "宾语补足语", href: "/grammar/chapter-10.html#complement" }, { label: "定语从句", href: "/grammar/chapter-12.html#relative" }],
+    source: "Graham was a believer in a bargain, finding shares that were overlooked by the rest of the market."
+  },
+  {
+    chinese: "巴菲特寻找优秀公司，并以低于内在价值的价格买入它们。",
+    answer: "Buffett looked for strong companies and bought them below their intrinsic value.",
+    core: "below ... value",
+    meaning: "低于……价值",
+    vocabulary: [
+      { word: "intrinsic", ipa: "/ɪnˈtrɪnzɪk/", meaning: "内在的" },
+      { word: "value", ipa: "/ˈvæljuː/", meaning: "价值" },
+      { word: "company", ipa: "/ˈkʌmpəni/", meaning: "公司" }
+    ],
+    keywords: "巴菲特 Buffett · 寻找 looked for · 优秀公司 strong companies · 并且 and · 买入 bought them · 低于内在价值 below their intrinsic value",
+    frame: "... looked for ... and bought them below ...",
+    note: "and 连接同一主语的两个过去时谓语；below 表示价格低于某个价值。",
+    analysis: "Buffett 同时支配 looked for 和 bought；them 指代 strong companies。",
+    syntaxDiagram: { label: "句子结构图", note: "同一主语 + 并列谓语", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Buffett", kind: "noun" }] },
+      { type: "verb", mark: "V1", label: "谓语一", tokens: [{ text: "looked for", kind: "verb" }] },
+      { type: "object", mark: "O1", label: "宾语一", tokens: [{ text: "strong companies", kind: "noun" }] },
+      { type: "verb", mark: "V2", label: "谓语二", tokens: [{ text: "and bought", kind: "verb" }] },
+      { type: "object", mark: "O2+A", label: "宾语 + 状语", tokens: [{ text: "them", kind: "noun" }, { text: "below their intrinsic value", kind: "marker" }] }
+    ] },
+    grammarLinks: [{ label: "并列结构", href: "/grammar/chapter-13.html#parallel" }, { label: "介词短语", href: "/grammar/chapter-06.html#phrase" }],
+    source: "Mr Buffett looked for companies with a strong franchise ... If such stocks could be bought at less than what Mr Buffett defined as their ‘intrinsic value’ all the better."
+  },
+  {
+    chinese: "他认为投资者应该长期持有好公司，而不是担心最佳卖出价格。",
+    answer: "He believed investors should hold good companies for years instead of worrying about the best selling price.",
+    core: "instead of",
+    meaning: "而不是……",
+    vocabulary: [
+      { word: "investor", ipa: "/ɪnˈvestər/", meaning: "投资者" },
+      { word: "hold", ipa: "/hoʊld/", meaning: "持有" },
+      { word: "selling price", ipa: "/ˈselɪŋ praɪs/", meaning: "卖出价格" }
+    ],
+    keywords: "他认为 he believed · 投资者 investors · 应该持有 should hold · 好公司 good companies · 多年 for years · 而不是 instead of · 担心 worrying about · 最佳卖价 the best selling price",
+    frame: "He believed ... should ... instead of doing ...",
+    note: "believed 后接省略 that 的宾语从句；instead of 后接动名词。",
+    analysis: "主句是 He believed；其宾语从句主干是 investors + should hold + companies。",
+    syntaxDiagram: { label: "句子结构图", note: "believe + 宾语从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "He", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "believed", kind: "verb" }] }
+    ], branches: [{ kind: "embedded", label: "省略 that · 宾语从句", relation: "说明相信的内容", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "investors", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "should hold", kind: "verb" }] },
+      { type: "object", mark: "O+A", label: "宾语 + 对比", tokens: [{ text: "good companies for years", kind: "noun" }, { text: "instead of worrying about the best selling price", kind: "marker" }] }
+    ] }] },
+    grammarLinks: [{ label: "宾语从句", href: "/grammar/chapter-12.html#noun-clause" }, { label: "介词 + 动名词", href: "/grammar/chapter-14.html#jobs" }],
+    source: "There was no need to worry about the best selling price since Mr Buffett regarded the ideal holding period as ‘forever’."
+  },
+  {
+    chinese: "巴菲特避开了互联网泡沫，因为他从不投资自己不懂的生意。",
+    answer: "Buffett avoided the dotcom bubble because he never invested in a business he could not understand.",
+    core: "avoid ...",
+    meaning: "避开……",
+    vocabulary: [
+      { word: "avoid", ipa: "/əˈvɔɪd/", meaning: "避开；避免" },
+      { word: "dotcom bubble", ipa: "/ˈdɑːtkɑːm ˌbʌbəl/", meaning: "互联网泡沫" },
+      { word: "invest", ipa: "/ɪnˈvest/", meaning: "投资" }
+    ],
+    keywords: "巴菲特 Buffett · 避开 avoided · 互联网泡沫 the dotcom bubble · 因为 because · 从不投资 never invested in · 生意 a business · 自己不懂的 he could not understand",
+    frame: "... avoided ... because ... never invested in ...",
+    note: "because 引出原因状语从句；business 后省略了关系代词 that。",
+    analysis: "主句是 Buffett + avoided + the bubble；because 从句解释原因，其中 business 后带定语从句。",
+    syntaxDiagram: { label: "句子结构图", note: "主句 + 原因从句 + 定语从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Buffett", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "avoided", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "the dotcom bubble", kind: "noun" }] }
+    ], branches: [{ kind: "embedded", label: "because · 原因从句", relation: "解释为何避开泡沫", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "he", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "never invested in", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "a business (that) he could not understand", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "原因状语从句", href: "/grammar/chapter-12.html#adverbial" }, { label: "定语从句", href: "/grammar/chapter-12.html#relative" }],
+    source: "Mr Buffett avoided the dotcom bubble of the late 1990s thanks to one of his golden rules: ‘Never invest in a business you cannot understand.’"
+  },
+  {
+    chinese: "他捐出了大部分财富，并证明耐心能够带来长期回报。",
+    answer: "He gave away most of his fortune and showed that patience could bring long-term returns.",
+    core: "give away",
+    meaning: "捐赠；送出",
+    vocabulary: [
+      { word: "fortune", ipa: "/ˈfɔːrtʃən/", meaning: "巨额财富" },
+      { word: "patience", ipa: "/ˈpeɪʃəns/", meaning: "耐心" },
+      { word: "return", ipa: "/rɪˈtɜːrn/", meaning: "回报；收益" }
+    ],
+    keywords: "他 he · 捐出 gave away · 大部分财富 most of his fortune · 并且 and · 证明 showed · 耐心 patience · 能够带来 could bring · 长期回报 long-term returns",
+    frame: "He gave away ... and showed that ... could bring ...",
+    note: "and 连接两个过去时谓语；that 引出 showed 的宾语从句。",
+    analysis: "He 同时支配 gave away 和 showed；that 从句说明他用一生证明的道理。",
+    syntaxDiagram: { label: "句子结构图", note: "并列谓语 + that 宾语从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "He", kind: "noun" }] },
+      { type: "verb", mark: "V1", label: "谓语一", tokens: [{ text: "gave away", kind: "verb" }] },
+      { type: "object", mark: "O1", label: "宾语一", tokens: [{ text: "most of his fortune", kind: "noun" }] },
+      { type: "verb", mark: "V2", label: "谓语二", tokens: [{ text: "and showed", kind: "verb" }] }
+    ], branches: [{ kind: "embedded", label: "that · 宾语从句", relation: "说明证明的内容", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "patience", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "could bring", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "long-term returns", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "并列结构", href: "/grammar/chapter-13.html#parallel" }, { label: "宾语从句", href: "/grammar/chapter-12.html#noun-clause" }],
+    source: "Most of his remaining fortune will be given away ... he showed that patience was not just a virtue, but could be highly profitable."
+  }
+];
+
 const december2Exercises = [
   {
     chinese: "中国已经在多个产业取得领先，航空业可能会成为下一个。",
@@ -2436,6 +2906,30 @@ const november13Exercises = [
 ];
 
 const translationProcesses = {
+  "20261205": [
+    { grammar: "about 后用 how 间接疑问从句；had reached 表示芯片流入早于听证。", words: "public hearing（公开听证会）、reach（流入）、answer questions about（回答有关……的问题）。", order: "先写黄仁勋回答问题，再用 how 从句说明问题内容，最后补听证场合。" },
+    { grammar: "accuse sb of doing 与 deny doing 都接动名词；but 连接转折。", words: "senator（参议员）、accuse（指责）、secret information（机密信息）。", order: "先写参议员的指责，再转折写黄仁勋否认了什么。" },
+    { grammar: "admit 后接 that 宾语从句；had been diverted 是过去完成时被动语态。", words: "closed session（闭门问询）、admit（承认）、divert（转运）。", order: "先交代问询场合，再写承认，最后把芯片作为被转运的对象。" },
+    { grammar: "accuse sb of + 名词；blindness to 表示对……视而不见。", words: "lawmaker（议员）、wilful blindness（故意视而不见）、national-security risk（国家安全风险）。", order: "先写谁指责谁，再补指责的具体内容和对象。" },
+    { grammar: "and 连接现在进行时和现在完成时，分别表达正在做与已经完成。", words: "chip location（芯片位置）、appoint（任命）、compliance officer（合规官）。", order: "先写正在核验的位置，再并列写已经任命的职位。" },
+    { grammar: "but 对比特朗普的支持和疑虑未消；现在完成时强调结果延续至今。", words: "support（支持）、hearing（听证会）、remove doubts（消除疑虑）。", order: "先写特朗普仍支持谁，再转折写听证会没有做到什么。" }
+  ],
+  "20261204": [
+    { grammar: "turn A into B 表示把A变成B；复合形容词 trillion-dollar 中 dollar 用单数。", words: "failing（衰落的）、textile company（纺织公司）、trillion-dollar business（万亿美元企业）。", order: "先放两位搭档作主语，再写被改变的公司和变化结果。" },
+    { grammar: "but 连接一般规律与反常事实；discuss 直接接宾语，不加 about。", words: "shared leadership（共同领导）、major decision（重大决定）、discuss...with...（与……讨论……）。", order: "先写共同领导通常失败，再写巴菲特与谁讨论哪些决定。" },
+    { grammar: "一般过去时概括长期做法；principles and standards 是并列宾语。", words: "partner（搭档）、ethical（道德的）、principle（原则）。", order: "先写两位搭档，再写始终遵守的共同原则和标准。" },
+    { grammar: "while 连接两个对比分句；Munger's 后省略重复的 knowledge。", words: "knowledge（知识）、deep（深厚的）、broad（广博的）。", order: "先写巴菲特知识的特点，再用 while 对比芒格。" },
+    { grammar: "accept 后接 that 宾语从句；but 连接接受权力边界与坦率反驳。", words: "final say（最终决定权）、challenge（质疑）、honestly（坦率地）。", order: "先写芒格接受什么，再转折写他仍会怎样做。" },
+    { grammar: "which 引出非限制性定语从句，指代前面整件事；help sb/sth do。", words: "stay out of the spotlight（远离聚光灯）、partnership（合作关系）、decade（十年）。", order: "先写芒格愿意做什么，再用 which 写这个选择带来的结果。" }
+  ],
+  "20261203": [
+    { grammar: "主句用一般过去时；by + 动名词说明赚钱的方式；when 从句交代时间。", words: "earn money（赚钱）、deliver newspapers（送报纸）、sell Coke（卖可乐）。", order: "先写巴菲特赚了钱，再用 by 写方法，最后补年轻时这一时间背景。" },
+    { grammar: "teach + 人 + to do 表示教某人做某事；that 从句修饰 shares。", words: "look for（寻找）、cheap shares（廉价股票）、overlook（忽视）。", order: "先写格雷厄姆教了谁，再写寻找什么，最后说明这些股票被谁忽视。" },
+    { grammar: "and 连接同一主语的两个过去时动作；below 表示低于某个价值。", words: "strong company（优秀公司）、buy（买入）、intrinsic value（内在价值）。", order: "先写寻找公司，再并列写以什么价格买入。" },
+    { grammar: "believe 后接省略 that 的宾语从句；instead of 后接动名词。", words: "investor（投资者）、hold（持有）、selling price（卖出价格）。", order: "先写巴菲特的看法，再写应该长期持有什么，最后对比不必担心什么。" },
+    { grammar: "because 引出原因从句；business 后省略关系代词 that。", words: "avoid（避开）、dotcom bubble（互联网泡沫）、invest in（投资于）。", order: "先写巴菲特避开什么，再用 because 解释他的投资原则。" },
+    { grammar: "and 连接两个过去时谓语；show 后接 that 宾语从句。", words: "give away（捐出）、fortune（财富）、long-term returns（长期回报）。", order: "先写他如何处理财富，再写他证明了什么道理。" }
+  ],
   "20261202": [
     { grammar: "用现在完成时概括已经取得的成果；and 连接进一步判断。", words: "take the lead（取得领先）、industry（产业）、aviation（航空业）。", order: "先写中国已经在哪些领域领先，再写航空业可能成为下一个。" },
     { grammar: "can 表示能力；but 连接已有能力与尚待完成的认证。", words: "carry up to（最多搭载）、passenger（乘客）、safety approval（安全认证）。", order: "先写飞机最多能搭载多少人，再转折写它仍需要安全认证。" },
@@ -3508,6 +4002,33 @@ const november3Exercises = [
 
 const issues = [
   {
+    date: "20261205",
+    displayDate: "2026.12.05",
+    title: "黄仁勋受询，<br>国会疑虑未消",
+    optionTitle: "黄仁勋受询，国会疑虑未消",
+    summary: "用6句话梳理黄仁勋听证会的关键争议、英伟达的合规补救，以及国会为何仍未放下疑虑。",
+    storageKey: "beibei-translation-20261205-v1",
+    exercises: december5Exercises
+  },
+  {
+    date: "20261204",
+    displayDate: "2026.12.04",
+    title: "生死皆伙伴，<br>五点成就传奇",
+    optionTitle: "生死皆伙伴，五点成就传奇",
+    summary: "用6句话理解巴菲特与芒格如何凭借共同原则、互补能力、清晰权责、坦率质疑和低调分工合作数十年。",
+    storageKey: "beibei-translation-20261204-v1",
+    exercises: december4Exercises
+  },
+  {
+    date: "20261203",
+    displayDate: "2026.12.03",
+    title: "巴菲特谢幕，<br>耐心胜过市场",
+    optionTitle: "巴菲特谢幕，耐心胜过市场",
+    summary: "用6句话回顾巴菲特如何形成价值投资方法、避开泡沫、捐出财富，并把耐心变成长期回报。",
+    storageKey: "beibei-translation-20261203-v1",
+    exercises: december3Exercises
+  },
+  {
     date: "20261202",
     displayDate: "2026.12.02",
     title: "电动飞机起飞，<br>航空竞赛重启",
@@ -3744,6 +4265,20 @@ const issues = [
 ];
 
 const coreExamples = {
+  "answer questions about": { sentence: "The speaker answered questions about the new plan.", translation: "发言人回答了有关新计划的问题。" },
+  "accuse ... of doing": { sentence: "They accused him of breaking the rule.", translation: "他们指责他违反了规定。" },
+  "wilful blindness to": { sentence: "We must avoid wilful blindness to clear risks.", translation: "我们不能对明显的风险故意视而不见。" },
+  "appoint ...": { sentence: "The school appointed her team leader.", translation: "学校任命她为组长。" },
+  "remove doubts": { sentence: "The new evidence removed our doubts.", translation: "新证据消除了我们的疑虑。" },
+  "discuss ... with ...": { sentence: "I discussed the problem with my teacher.", translation: "我和老师讨论了这个问题。" },
+  "follow principles": { sentence: "Good leaders follow clear principles.", translation: "优秀的领导者遵守明确的原则。" },
+  "have the final say": { sentence: "The coach has the final say on the team.", translation: "教练对球队拥有最终决定权。" },
+  "by doing": { sentence: "She improved her English by reading every day.", translation: "她通过每天阅读提高了英语水平。" },
+  "teach ... to ...": { sentence: "My father taught me to ride a bike.", translation: "爸爸教会我骑自行车。" },
+  "below ... value": { sentence: "The painting was sold below its real value.", translation: "这幅画以低于实际价值的价格卖出。" },
+  "instead of": { sentence: "We walked instead of taking the bus.", translation: "我们没有坐公交车，而是步行。" },
+  "avoid ...": { sentence: "Careful planning can help us avoid mistakes.", translation: "认真计划可以帮助我们避免错误。" },
+  "give away": { sentence: "She gave away her old books to younger students.", translation: "她把旧书送给了低年级学生。" },
   "take the lead": { sentence: "Our team took the lead in the second half.", translation: "我们队在下半场取得了领先。" },
   "up to": { sentence: "The hall can hold up to 500 people.", translation: "这个大厅最多可容纳500人。" },
   "apply ... to ...": { sentence: "We can apply this method to other problems.", translation: "我们可以把这个方法应用到其他问题上。" },

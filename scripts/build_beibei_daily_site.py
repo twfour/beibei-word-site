@@ -22,6 +22,23 @@ CACHE_DIR = OUTPUT_DIR / ".beibei-cache" / "articles"
 MANUAL_ARTICLE_DIR = OUTPUT_DIR / "content" / "manual-articles"
 ANALYSIS_HEADINGS = ("长难句分析", "中英文互译")
 POST_READING_HEADINGS = (*ANALYSIS_HEADINGS, "文章结构", "课后作业")
+
+ANALYSIS_OVERRIDES_BY_DATE: dict[str, list[dict[str, str]]] = {
+    # This handout prints its two analysis sentences without the numbered
+    # headings used by the normal parser, so preserve the source analysis here.
+    "20261203": [
+        {
+            "number": "1",
+            "sentence": "But he did suggest to loyal investors that they might want to hang on to their shares in Berkshire Hathaway, a New England textile company, as part of the disbursement.",
+            "analysis": "主句部分：But he did suggest to loyal investors\ndid suggest 是一般过去时的强调结构，did + 动词原形，用来加强语气，可译为‘确实、特地建议’。suggest to sb + that 从句表示‘向某人建议……’；loyal investors 是介词 to 的宾语。\n\n宾语从句：that they might want to hang on to their shares in Berkshire Hathaway\nthat 引导宾语从句，可以省略；they 是从句主语，might want 是谓语，语气较委婉；to hang on to their shares 作 want 的宾语。hang on to 表示‘继续持有、不抛售’；in Berkshire Hathaway 后置修饰 shares。\n\n同位语：a New England textile company\n该名词短语紧跟 Berkshire Hathaway，用逗号隔开，补充说明伯克希尔当时是一家新英格兰纺织企业。\n\n句末状语：as part of the disbursement\n该介词短语说明这些股份是此次资产分配的一部分；as 表示‘作为’。",
+        },
+        {
+            "number": "2",
+            "sentence": "When a management with a reputation for brilliance tackles a business with a reputation for bad economics, it is the reputation of the business that remains intact.",
+            "analysis": "状语从句：When a management with a reputation for brilliance tackles a business with a reputation for bad economics\nWhen 在这里带有较强的条件意味，可理解为‘当……的情况下’。从句主语是 a management，谓语是 tackles，宾语是 a business。两个 with a reputation for... 都是后置定语，分别修饰 management 和 business。\n\n主句：it is the reputation of the business that remains intact\n这是 It is + 被强调部分 + that + 其余成分 的强调句型。被强调的是 the reputation of the business；that 后的真正谓语是 remains intact，其中 remain 是系动词，intact 是形容词表语。还原为普通句：The reputation of the business remains intact. 即这门生意本身的底色不会改变。",
+        },
+    ],
+}
 POS_ATOM_PATTERN = r"(?:n|v|adj|adv|prep|phr|conj|exclamation|abbr)"
 # Handouts use both "n., v." and "n. v." for words with several parts of
 # speech, so accept either separator before the final period supplied by each
@@ -29,6 +46,45 @@ POS_ATOM_PATTERN = r"(?:n|v|adj|adv|prep|phr|conj|exclamation|abbr)"
 POS_PATTERN = rf"{POS_ATOM_PATTERN}(?:\.(?:,\s*|\s+){POS_ATOM_PATTERN})*"
 
 TOOLTIP_OVERRIDES_BY_DATE: dict[str, dict[str, str]] = {
+    "20261205": {
+        "preserve": "专属活动；专属领域",
+        "junkie": "痴迷者；爱好者",
+        "glue": "使紧盯；使离不开",
+        "reinstate": "使复职",
+        "grilling": "严厉盘问",
+        "placate": "安抚；平息怒气",
+        "cosy": "关系过于亲密的",
+        "blunt": "直率的；不客气的",
+        "shoot back": "立即反驳",
+        "divert": "转运；转移用途",
+        "wilful": "故意的；成心的",
+        "very": "正是那个；恰恰是",
+        "weigh": "权衡；考虑",
+        "neocloud": "新型云服务商",
+        "brash": "咄咄逼人的；自大的",
+        "gush": "滔滔不绝地称赞",
+        "set to": "预计将；即将",
+        "hot seat": "受严厉质询的位置",
+        "oversee": "监管；监督",
+        "drag one's feet": "故意拖延",
+        "unbothered": "不以为意的",
+    },
+    "20261204": {
+        "singular": "非凡的；突出的",
+        "all but": "几乎；差不多",
+        "practice": "专业工作；业务",
+        "unwavering": "坚定不移的",
+        "seamless": "连贯的；无缝衔接的",
+        "vacuum up": "大量吸收；搜集",
+        "wield": "行使；掌握",
+        "thicken": "使更坚韧；使变厚",
+        "no-man": "敢于说“不”的人",
+        "mob": "蜂拥围住",
+        "hold forth": "滔滔不绝地讲",
+        "fire": "迅速说出；抛出",
+        "come along": "出现；到来",
+        "amicable": "友善的；和睦的",
+    },
     "20261202": {
         "popularize": "推广；普及",
         "decamp": "离开；迁往别处",
@@ -58,6 +114,38 @@ TOOLTIP_OVERRIDES_BY_DATE: dict[str, dict[str, str]] = {
         "plague": "长期困扰",
         "respectable": "体面的；尚可的",
         "eject": "赶下台；赶出",
+    },
+    "20261203": {
+        "bargain": "便宜股票；低价标的",
+        "perfect": "使臻于完善",
+        "on behalf of": "代表；受……委托",
+        "hang on to": "继续持有",
+        "textile": "纺织业的",
+        "disbursement": "资产分配",
+        "in the face of": "面对",
+        "diversify": "使业务多元化",
+        "class-a": "A类的",
+        "claim": "理赔；索赔",
+        "franchise": "品牌与竞争优势",
+        "compound": "复利增长",
+        "intrinsic": "内在的",
+        "sit back and watch": "静待回报",
+        "roll in": "滚滚而来",
+        "holding": "持有；持有期",
+        "spree": "大规模买入",
+        "plunge": "暴跌",
+        "margin": "利润率",
+        "tide": "潮水",
+        "tackle": "接手；处理",
+        "derivative": "金融衍生品的",
+        "apostle": "坚定倡导者",
+        "sound": "稳健的",
+        "capitalist": "资本主义的",
+        "inheritance": "遗产",
+        "charitable": "慈善的",
+        "bulk": "大部分",
+        "constituent": "构成部分",
+        "frenetic": "狂热躁动的",
     },
     "20261130": {
         "file": "申报；提交（税务）",
@@ -446,6 +534,10 @@ TRANSLATION_OVERRIDES_BY_DATE: dict[str, list[str]] = {
 # Tight source-text repairs for PDF page markers, broken hyphenation and
 # quotation marks that survive the generic paragraph cleanup.
 ORIGINAL_REPLACEMENTS_BY_DATE: dict[str, dict[str, str]] = {
+    "20261203": {
+        " moral support. 2008": " moral support.",
+        "so many thou sands": "so many thousands",
+    },
     "20261201": {
         "Until the day of Spain’s general election Pedro Sánchez, the Socialist prime minister, was insisting that he could defy the polls and pull off a victory. He could not. On November 29th Spain voted to move firmly to the right, ending eight years of government by Mr Sánchez. With the final results now called, the centre-right People’s Party (PP) of Alberto Núñez Feijóo won 132 seats,": (
             "Until the day of Spain’s general election Pedro Sánchez, the Socialist prime minister, "
@@ -2343,6 +2435,8 @@ VOCAB_FALSE_POSITIVES_BY_DATE: dict[str, set[str]] = {
     # warfare card. In 20261121, by contrast, "air" is a real verb card.
     "20261118": {"air"},
     "20261128": {"a thorny question"},
+    "20261204": {"a successful medical", "ethical issues"},
+    "20261205": {"a photo", "an embarrassing mistake"},
 }
 
 
@@ -2983,6 +3077,52 @@ VOCAB_CORRECTIONS: dict[str, dict[str, str]] = {
 }
 
 VOCAB_CORRECTIONS_BY_DATE: dict[str, dict[str, dict[str, str]]] = {
+    "20261205": {
+        # The word is printed at the bottom of page 9, while its numbered
+        # definition starts on page 10 after the paragraph translation.
+        "wilful": {
+            "definition": "故意的；有意的；成心的；任性的；固执的；倔强的",
+            "definition_en": "done deliberately despite knowing it is wrong; determined to do what you want without caring what others want",
+            "example": "Wilful damage. 蓄意破坏。",
+        },
+        "get sb off one's back": {
+            "definition": "让某人不再纠缠或施压；摆脱某人的指责或纠缠",
+            "definition_en": "to make someone stop criticizing, pressuring or bothering you",
+            "example": "I wish he would get off my back. 我希望他别再纠缠我。",
+        },
+        "preserve": {
+            "definition": "（某一特定群体独有的）活动、领域或专长；专属范围",
+            "definition_en": "an activity, subject or area understood or enjoyed by a particular group rather than everyone",
+            "example": "Politics is no longer the preserve of professional politicians. 政治不再是职业政客的专属领域。",
+        },
+        "junkie": {
+            "definition": "对某项活动非常着迷的人；迷",
+            "definition_en": "someone who is extremely interested in a particular activity and spends a lot of time on it",
+            "example": "A computer junkie. 电脑迷。",
+        },
+    },
+    "20261204": {
+        "singular": {
+            "definition": "非凡的；突出的；显著的",
+            "definition_en": "very great, unusual or obvious",
+            "example": "A landscape of singular beauty. 无比优美的风景。",
+        },
+        "unwavering": {
+            "definition": "坚定的；毫不动摇的",
+            "definition_en": "strong and firm and not becoming weaker",
+            "example": "She has my unwavering support. 我坚定不移地支持她。",
+        },
+        "seamless": {
+            "definition": "连贯的；无空隙的；无缝衔接的",
+            "definition_en": "smooth and continuous, with no spaces or pauses between one part and the next",
+            "example": "A seamless flow of talk. 连贯流畅的谈话。",
+        },
+        "fire": {
+            "definition": "射出；迅速说出或抛出（问题、评论等）",
+            "definition_en": "to shoot; to say or ask something quickly and forcefully",
+            "example": "Munger would fire a zinger. 芒格会抛出一句犀利的妙语。",
+        },
+    },
     "20261124": {
         # The paragraph translation is inserted between the two printed
         # examples for this card, so the generic boundary detector sees it
@@ -4373,6 +4513,9 @@ LAYOUT_TRANSLATION_PARAGRAPHS: dict[str, set[int]] = {
     "20261130": set(range(1, 100)),
     "20261201": set(range(1, 100)),
     "20261202": set(range(1, 100)),
+    "20261203": set(range(1, 100)),
+    "20261204": set(range(1, 100)),
+    "20261205": set(range(1, 100)),
 }
 
 
@@ -4412,6 +4555,9 @@ def layout_translations(path: Path, issue_date: str) -> dict[int, str]:
                 translation_lines.append(line)
         translation = "".join(translation_lines)
         translation = re.sub(r"(?<=[\u4e00-\u9fff])\s+(?=[\u4e00-\u9fff])", "", translation)
+        translation = re.sub(r"(?<=\d)\s+(?=\d)", "", translation)
+        translation = re.sub(r"\s*·\s*", "·", translation)
+        translation = re.sub(r"\s+([，。；：！？])", r"\1", translation)
         translation = re.sub(r"\s+", " ", translation).strip()
         if len(re.findall(r"[\u4e00-\u9fff]", translation)) < 30:
             raise ValueError(f"Could not recover layout translation for {issue_date} Para. {number}")
@@ -4888,7 +5034,7 @@ def read_article(path: Path, digest: str | None = None) -> Article:
         words=len(clean_text(raw).split()),
         paragraphs=extract_paragraphs(raw, date, path),
         vocabulary=extract_vocabulary(raw, date),
-        analyses=extract_analyses(path),
+        analyses=ANALYSIS_OVERRIDES_BY_DATE.get(date, extract_analyses(path)),
         source_digest=digest or sha256(path),
         cover_image=cover_image_ref(date),
         title_explanation=extract_title_explanation(path),
