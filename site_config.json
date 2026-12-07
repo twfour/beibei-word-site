@@ -6,6 +6,12 @@
     "analysis": true
   },
   "article_guides": {
+    "20261207": {
+      "pet_index": "04",
+      "background": "牛津大学出版社每年评选年度词汇，用一个有代表性的词观察社会语言和公共生活的变化。2026年的入选词“slopaganda”由slop（泔水般的低质内容）与propaganda（宣传）组合而成，专指借助生成式人工智能批量制作并在网络传播的粗劣宣传内容。文章把这个新词放进社交媒体算法、政治传播、传统媒体衰落以及特朗普式视觉宣传的背景中讨论。",
+      "overview": "文章首先解释“slopaganda”为何当选：人工智能生成内容迅速泛滥，这个混成词又生动、顺口，能够直接唤起人们对网络垃圾的感受。美国政府机构和特朗普都被列为典型使用者。特朗普重视图像冲击和传播速度，不太在意质量与真实性；他发布自己化身超级英雄、教皇的图片，也分享过黄仁勋手持胸罩的AI图。作者认为，这些浮夸、越界而不严肃的画面正是“slopaganda”的缩影。\n\n文章随后追溯该词的早期用法，并把视野扩展到整个信息环境。社交平台为了互动量奖励煽动性内容，机器人账号增加，真实与AI生成内容越来越难区分；与此同时，原本应抵御虚假信息的传统新闻机构却在衰弱。后半部分介绍其他年度候选词：表达末日悲观情绪的doomerism、适合手机竖屏观看的microdrama，以及描述社会逐渐不再以文字为中心的post-literate。作者认为，这些词虽不是全新的，却共同反映出一种不安：理性、读写能力和启蒙价值正在退潮。要避免文明滑向非理性，需要社会付出巨大的协调与努力。",
+      "pet": "Oxford University Press chose “slopaganda” as its 2026 word of the year. The word combines “slop” and “propaganda”. It means low-quality political or advertising content made with AI and spread online, especially on social media.\n\nThe word has become popular because this kind of content is now everywhere. It also sounds lively and is easy to say. The article gives several political examples. American government departments have used AI pictures, and Donald Trump has shared images of himself as a superhero, Jesus and the pope.\n\nTrump likes strong pictures and fast communication. He often cares less about accuracy or good taste. One AI image showed Nvidia's Jensen Huang holding a bra. It copied the famous photograph of Trump raising his fist after an assassination attempt. The writer says this cheap and shocking image was a perfect example of slopaganda.\n\nThe problem is larger than one politician. Social-media platforms reward content that creates anger and strong reactions. Many accounts are bots, and people can no longer easily tell whether a picture or message is real. At the same time, traditional news organisations are becoming weaker.\n\nOther words on Oxford's list included “doomerism”, “microdrama” and “post-literate”. Together, they suggest that people are worried about the future, short online videos and the decline of reading. The article ends by saying that society will need great effort and co-operation to protect truth, reason and serious thought."
+    },
     "20261205": {
       "pet_index": "04",
       "background": "英伟达芯片是全球人工智能基础设施的核心，但美国政府严格限制先进芯片流向中国。黄仁勋此前因婚外情及相关国家安全争议一度离职，复职后又连续接受国会闭门问询和公开听证。此次事件因此不只是企业丑闻，也牵涉芯片走私、出口管制、政治捐款、政府关系和英伟达内部合规。",

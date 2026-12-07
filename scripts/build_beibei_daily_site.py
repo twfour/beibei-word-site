@@ -46,6 +46,39 @@ POS_ATOM_PATTERN = r"(?:n|v|adj|adv|prep|phr|conj|exclamation|abbr)"
 POS_PATTERN = rf"{POS_ATOM_PATTERN}(?:\.(?:,\s*|\s+){POS_ATOM_PATTERN})*"
 
 TOOLTIP_OVERRIDES_BY_DATE: dict[str, dict[str, str]] = {
+    "20261207": {
+        "slopaganda": "AI生成的低质宣传内容",
+        "poignant": "切中痛点的；令人感伤的",
+        "astute": "敏锐的；精明的",
+        "if not": "甚至可以说；即便不是",
+        "portmanteau": "混成词",
+        "slop": "泔水；低质内容",
+        "catch on": "流行起来",
+        "visceral": "直击感官的；本能的",
+        "rendering": "图像；效果图",
+        "partial": "偏爱的；偏袒的",
+        "gaudy": "浮夸的；俗艳的",
+        "fidelity": "忠实；准确还原",
+        "whip up": "迅速炮制",
+        "poster-in-chief": "发帖总司令",
+        "distillation": "浓缩体现",
+        "ode": "颂歌；赞美",
+        "transgression": "越界；违规",
+        "riff off": "借用并改编",
+        "shorthand": "简略说法；代称",
+        "enshittified": "变得充斥垃圾、难以使用",
+        "base": "卑劣的；低级的",
+        "peddle": "兜售；散布",
+        "bulwark": "屏障；堡垒",
+        "demagoguery": "煽动性政治宣传",
+        "take on": "呈现；获得（新含义）",
+        "doomerism": "末日悲观主义",
+        "post-literate": "后文字时代的",
+        "come apart at the seams": "开始分崩离析",
+        "revert": "倒退；恢复旧状态",
+        "unreason": "非理性",
+        "come to pass": "发生；成为现实",
+    },
     "20261205": {
         "preserve": "专属活动；专属领域",
         "junkie": "痴迷者；爱好者",
@@ -2437,6 +2470,7 @@ VOCAB_FALSE_POSITIVES_BY_DATE: dict[str, set[str]] = {
     "20261128": {"a thorny question"},
     "20261204": {"a successful medical", "ethical issues"},
     "20261205": {"a photo", "an embarrassing mistake"},
+    "20261207": {"a poignant image", "an astute businessman", "totally"},
 }
 
 
@@ -4516,6 +4550,7 @@ LAYOUT_TRANSLATION_PARAGRAPHS: dict[str, set[int]] = {
     "20261203": set(range(1, 100)),
     "20261204": set(range(1, 100)),
     "20261205": set(range(1, 100)),
+    "20261207": set(range(1, 100)),
 }
 
 

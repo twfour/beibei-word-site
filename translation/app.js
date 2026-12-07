@@ -1,3 +1,152 @@
+const december7Exercises = [
+  {
+    chinese: "牛津大学出版社把“slopaganda”评为2026年度词汇。",
+    answer: "Oxford University Press named “slopaganda” the 2026 word of the year.",
+    core: "name ...",
+    meaning: "把……评为；命名为……",
+    vocabulary: [
+      { word: "name", ipa: "/neɪm/", meaning: "评选；命名" },
+      { word: "slopaganda", ipa: "/ˌslɑːpəˈɡændə/", meaning: "AI生成的低质宣传内容" },
+      { word: "year", ipa: "/jɪr/", meaning: "年份；年度" }
+    ],
+    keywords: "牛津大学出版社 Oxford University Press · 评为 named · slopaganda · 2026年度词汇 the 2026 word of the year",
+    frame: "... named ... the ... word of the year.",
+    note: "name + 宾语 + 名词宾补表示把某人或某物评为、任命为某种身份。",
+    analysis: "主干是 Oxford University Press + named + slopaganda；the 2026 word of the year 作宾语补足语。",
+    syntaxDiagram: { label: "句子结构图", note: "SVOC · 名词作宾补", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Oxford University Press", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "named", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "“slopaganda”", kind: "noun" }] },
+      { type: "object", mark: "C", label: "宾语补足语", tokens: [{ text: "the 2026 word of the year", kind: "marker" }] }
+    ] },
+    grammarLinks: [{ label: "宾语补足语", href: "/grammar/chapter-10.html#complement" }],
+    source: "Oxford University Press announced Tuesday that it had named ‘slopaganda’ the 2026 word of the year."
+  },
+  {
+    chinese: "这个词把“slop”和“propaganda”组合起来，指的是人工智能制作的低质宣传内容。",
+    answer: "The word combines “slop” and “propaganda” and refers to low-quality content made by AI.",
+    core: "refer to",
+    meaning: "指的是；涉及",
+    vocabulary: [
+      { word: "combine", ipa: "/kəmˈbaɪn/", meaning: "组合；结合" },
+      { word: "propaganda", ipa: "/ˌprɑːpəˈɡændə/", meaning: "宣传" },
+      { word: "content", ipa: "/ˈkɑːntent/", meaning: "内容" }
+    ],
+    keywords: "这个词 the word · 组合 combines · slop和propaganda · 并且指的是 and refers to · 低质内容 low-quality content · 人工智能制作的 made by AI",
+    frame: "The word combines ... and ... and refers to ... made by ...",
+    note: "and 连接 combines 与 refers to 两个谓语；made by AI 是过去分词短语，修饰 content。",
+    analysis: "同一主语 The word 支配两个并列谓语；made by AI 相当于 which is made by AI。",
+    syntaxDiagram: { label: "句子结构图", note: "并列谓语 + 过去分词后置定语", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "The word", kind: "noun" }] },
+      { type: "verb", mark: "V1", label: "谓语一", tokens: [{ text: "combines", kind: "verb" }] },
+      { type: "object", mark: "O1", label: "宾语一", tokens: [{ text: "“slop” and “propaganda”", kind: "noun" }] },
+      { type: "verb", mark: "V2", label: "谓语二", tokens: [{ text: "and refers to", kind: "verb" }] },
+      { type: "object", mark: "O2", label: "宾语二", tokens: [{ text: "low-quality content made by AI", kind: "noun" }] }
+    ] },
+    grammarLinks: [{ label: "并列结构", href: "/grammar/chapter-13.html#parallel" }, { label: "非谓语动词", href: "/grammar/chapter-14.html#participle" }],
+    source: "The portmanteau of ‘slop’ and ‘propaganda’ refers to ‘content ... made using generative artificial intelligence’."
+  },
+  {
+    chinese: "特朗普喜欢用图像传播政治信息，却不太在乎内容是否忠实于现实。",
+    answer: "Trump likes using images to spread political messages, but he cares little about whether they are true to reality.",
+    core: "care little about",
+    meaning: "不太在乎……",
+    vocabulary: [
+      { word: "spread", ipa: "/spred/", meaning: "传播" },
+      { word: "political", ipa: "/pəˈlɪtɪkl/", meaning: "政治的" },
+      { word: "reality", ipa: "/riˈæləti/", meaning: "现实" }
+    ],
+    keywords: "特朗普 Trump · 喜欢用图像 likes using images · 传播政治信息 to spread political messages · 但是 but · 不太在乎 cares little about · 是否忠实于现实 whether they are true to reality",
+    frame: "... likes using ... to ..., but ... cares little about whether ...",
+    note: "like 后可接动名词；whether 引出介词 about 的宾语从句，表示‘是否’。",
+    analysis: "but 连接两个分句；to spread... 表目的，whether... 说明不在乎的具体内容。",
+    syntaxDiagram: { label: "句子结构图", note: "but 并列 + whether 宾语从句", mainLabel: "分句 A", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Trump", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "likes using", kind: "verb" }] },
+      { type: "object", mark: "O+A", label: "宾语 + 目的", tokens: [{ text: "images", kind: "noun" }, { text: "to spread political messages", kind: "marker" }] }
+    ], branches: [{ kind: "parallel", label: "分句 B", relation: "but · 转折", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "he", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "cares little about", kind: "verb" }] },
+      { type: "object", mark: "O", label: "whether 从句", tokens: [{ text: "whether they are true to reality", kind: "link" }] }
+    ] }] },
+    grammarLinks: [{ label: "名词性从句", href: "/grammar/chapter-12.html#noun-clause" }, { label: "不定式作状语", href: "/grammar/chapter-14.html#jobs" }],
+    source: "He’s obsessed with using imagery to sell political messages ... and fidelity to reality is irrelevant to him."
+  },
+  {
+    chinese: "社交媒体平台奖励能够激起愤怒并获得更多互动的粗劣内容。",
+    answer: "Social-media platforms reward crude content that creates anger and gains more engagement.",
+    core: "reward ...",
+    meaning: "奖励；助长……",
+    vocabulary: [
+      { word: "crude", ipa: "/kruːd/", meaning: "粗劣的；低级的" },
+      { word: "anger", ipa: "/ˈæŋɡər/", meaning: "愤怒" },
+      { word: "engagement", ipa: "/ɪnˈɡeɪdʒmənt/", meaning: "互动量；参与度" }
+    ],
+    keywords: "社交媒体平台 social-media platforms · 奖励 reward · 粗劣内容 crude content · 能激起愤怒的 that creates anger · 并获得更多互动 and gains more engagement",
+    frame: "... reward ... that creates ... and gains ...",
+    note: "that 引出定语从句修饰 content；creates 与 gains 是从句中的并列谓语。",
+    analysis: "主句是 platforms + reward + content；that 从句说明这种内容会产生什么效果。",
+    syntaxDiagram: { label: "句子结构图", note: "SVO + 定语从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Social-media platforms", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "reward", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "crude content", kind: "noun" }] }
+    ], branches: [{ kind: "embedded", label: "that · 定语从句", relation: "修饰 crude content", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "that", kind: "link" }] },
+      { type: "verb", mark: "V1", label: "谓语一", tokens: [{ text: "creates", kind: "verb" }] },
+      { type: "object", mark: "O1", label: "宾语一", tokens: [{ text: "anger", kind: "noun" }] },
+      { type: "verb", mark: "V2+O2", label: "谓语二 + 宾语", tokens: [{ text: "and gains more engagement", kind: "verb" }] }
+    ] }] },
+    grammarLinks: [{ label: "定语从句", href: "/grammar/chapter-12.html#relative" }, { label: "并列结构", href: "/grammar/chapter-13.html#parallel" }],
+    source: "The platforms themselves are programmed to serve up crude, base, often tribalist material to maximize engagement."
+  },
+  {
+    chinese: "人们越来越难判断网络内容是真实的还是人工智能生成的。",
+    answer: "People find it increasingly difficult to tell whether online content is real or made by AI.",
+    core: "find it difficult to",
+    meaning: "发现做……很困难",
+    vocabulary: [
+      { word: "increasingly", ipa: "/ɪnˈkriːsɪŋli/", meaning: "越来越" },
+      { word: "tell", ipa: "/tel/", meaning: "辨别；判断" },
+      { word: "online", ipa: "/ˌɑːnˈlaɪn/", meaning: "网络上的" }
+    ],
+    keywords: "人们 people · 发现 find · 越来越困难 increasingly difficult · 判断 to tell · 网络内容 online content · 是真实还是AI制作 whether ... is real or made by AI",
+    frame: "People find it ... difficult to tell whether ...",
+    note: "it 是形式宾语，真正宾语是 to tell...；whether...or... 表示‘是……还是……’。",
+    analysis: "主干是 People + find + it + difficult；不定式说明困难的动作，whether 从句说明辨别内容。",
+    syntaxDiagram: { label: "句子结构图", note: "形式宾语 it + whether 从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "People", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "find", kind: "verb" }] },
+      { type: "object", mark: "O+C", label: "形式宾语 + 宾补", tokens: [{ text: "it", kind: "noun" }, { text: "increasingly difficult", kind: "marker" }] },
+      { type: "object", mark: "O", label: "真正宾语", tokens: [{ text: "to tell whether online content is real or made by AI", kind: "link" }] }
+    ] },
+    grammarLinks: [{ label: "形式宾语", href: "/grammar/chapter-10.html#formal-object" }, { label: "名词性从句", href: "/grammar/chapter-12.html#noun-clause" }],
+    source: "It is now necessary to question whether anything posted on social media is real or AI. And it’s becoming very hard to answer that question."
+  },
+  {
+    chinese: "社会需要付出巨大的合作与努力，才能保护真相和理性。",
+    answer: "Society needs tremendous co-operation and effort to protect truth and reason.",
+    core: "need ... to ...",
+    meaning: "需要……来做……",
+    vocabulary: [
+      { word: "tremendous", ipa: "/trəˈmendəs/", meaning: "巨大的；惊人的" },
+      { word: "co-operation", ipa: "/koʊˌɑːpəˈreɪʃn/", meaning: "合作" },
+      { word: "reason", ipa: "/ˈriːzn/", meaning: "理性；理智" }
+    ],
+    keywords: "社会 society · 需要 needs · 巨大的合作与努力 tremendous co-operation and effort · 来保护 to protect · 真相和理性 truth and reason",
+    frame: "Society needs ... to protect ...",
+    note: "to protect... 是目的状语，说明合作与努力要达到的目标。",
+    analysis: "简单 SVO：Society + needs + co-operation and effort；不定式补充目的。",
+    syntaxDiagram: { label: "句子结构图", note: "SVO + 目的状语", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Society", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "needs", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "tremendous co-operation and effort", kind: "noun" }] },
+      { type: "object", mark: "A", label: "目的", tokens: [{ text: "to protect truth and reason", kind: "marker" }] }
+    ] },
+    grammarLinks: [{ label: "不定式作状语", href: "/grammar/chapter-14.html#jobs" }],
+    source: "It will take tremendous coordination and effort to move beyond it — hopefully to something better."
+  }
+];
+
 const december5Exercises = [
   {
     chinese: "黄仁勋在公开听证会上回答了有关芯片如何流入中国的问题。",
@@ -2906,6 +3055,14 @@ const november13Exercises = [
 ];
 
 const translationProcesses = {
+  "20261207": [
+    { grammar: "name + 宾语 + 名词宾补，表示把某物评为某种身份。", words: "name（评选）、slopaganda（AI低质宣传）、word of the year（年度词汇）。", order: "先写评选机构和动作，再放入选词，最后补评选结果。" },
+    { grammar: "and 连接两个谓语；made by AI 是过去分词短语，后置修饰 content。", words: "combine（组合）、propaganda（宣传）、refer to（指的是）。", order: "先说明词的构成，再写它指代什么，最后补制作方式。" },
+    { grammar: "like 后接动名词；whether 引出介词 about 的宾语从句。", words: "spread（传播）、political message（政治信息）、reality（现实）。", order: "先写特朗普喜欢怎样传播，再转折写他不在乎的事情。" },
+    { grammar: "that 引出定语从句修饰 content；creates 和 gains 是并列谓语。", words: "crude content（粗劣内容）、anger（愤怒）、engagement（互动量）。", order: "先写平台奖励什么，再用 that 从句写内容产生的两个效果。" },
+    { grammar: "find it + 形容词 + to do 中 it 是形式宾语；whether...or... 表选择。", words: "increasingly（越来越）、tell（辨别）、made by AI（由AI制作）。", order: "先写人们觉得困难，再用不定式和 whether 从句说明难在哪里。" },
+    { grammar: "need 后接名词宾语；to protect 是目的状语。", words: "tremendous（巨大的）、co-operation（合作）、reason（理性）。", order: "先写社会需要什么，再写这些努力要保护的对象。" }
+  ],
   "20261205": [
     { grammar: "about 后用 how 间接疑问从句；had reached 表示芯片流入早于听证。", words: "public hearing（公开听证会）、reach（流入）、answer questions about（回答有关……的问题）。", order: "先写黄仁勋回答问题，再用 how 从句说明问题内容，最后补听证场合。" },
     { grammar: "accuse sb of doing 与 deny doing 都接动名词；but 连接转折。", words: "senator（参议员）、accuse（指责）、secret information（机密信息）。", order: "先写参议员的指责，再转折写黄仁勋否认了什么。" },
@@ -4002,6 +4159,15 @@ const november3Exercises = [
 
 const issues = [
   {
+    date: "20261207",
+    displayDate: "2026.12.07",
+    title: "AI泔水泛滥，<br>理性如何自救",
+    optionTitle: "AI泔水泛滥，理性如何自救",
+    summary: "用6句话理解“slopaganda”的含义、特朗普式AI宣传、平台激励，以及真假难辨的网络为何威胁理性。",
+    storageKey: "beibei-translation-20261207-v1",
+    exercises: december7Exercises
+  },
+  {
     date: "20261205",
     displayDate: "2026.12.05",
     title: "黄仁勋受询，<br>国会疑虑未消",
@@ -4265,6 +4431,12 @@ const issues = [
 ];
 
 const coreExamples = {
+  "name ...": { sentence: "The class named Mia team leader.", translation: "全班推选米娅担任组长。" },
+  "refer to": { sentence: "This word refers to a very short online video.", translation: "这个词指的是一种很短的网络视频。" },
+  "care little about": { sentence: "He cares little about what other people think.", translation: "他不太在乎别人怎么想。" },
+  "reward ...": { sentence: "The school rewards students who help others.", translation: "学校奖励帮助他人的学生。" },
+  "find it difficult to": { sentence: "I find it difficult to remember every new word.", translation: "我发现记住每个新单词很困难。" },
+  "need ... to ...": { sentence: "We need more time to finish the project.", translation: "我们需要更多时间来完成这个项目。" },
   "answer questions about": { sentence: "The speaker answered questions about the new plan.", translation: "发言人回答了有关新计划的问题。" },
   "accuse ... of doing": { sentence: "They accused him of breaking the rule.", translation: "他们指责他违反了规定。" },
   "wilful blindness to": { sentence: "We must avoid wilful blindness to clear risks.", translation: "我们不能对明显的风险故意视而不见。" },
