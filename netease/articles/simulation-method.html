@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="模拟法课堂精读：把题目过程翻译成状态、循环和条件判断，逐步执行得到答案。">
+  <title>模拟法 · 课堂代码精读</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../simulation.css">
+</head>
+<body class="sim-article">
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <header class="hero sim-hero" id="top">
+    <nav class="nav"><a class="brand" href="../">CODE / 编程周刊</a><div class="nav-links"><a href="#method">核心方法</a><a href="#state">状态变化</a><a href="#cases">课堂代码</a><a href="#practice">在线编程</a></div></nav>
+    <div class="hero-grid"><div><p class="kicker">CODE WEEKLY · VOL. 005</p><h1>题目怎么说<br><span>程序就怎么做</span></h1></div><div class="hero-note"><p>模拟法 · 讲义与课堂代码合并精读</p><p>模拟法是一种“照做”的算法：把现实过程翻译成状态，再按规则一步一步推进。难点不在公式，而在细节与边界。</p></div></div>
+    <div class="stats"><span><b>03</b> 个核心步骤</span><span><b>07</b> 组课堂代码</span><span><b>05</b> 个通用模板</span></div>
+  </header>
+  <main>
+    <section class="section" id="method">
+      <div class="section-head"><span>01 / TRANSLATE THE PROCESS</span><h2>从自然语言，<br>到可执行的步骤</h2></div>
+      <div class="sim-flow"><article><span>READ</span><b>01</b><h3>读懂过程和规则</h3><p>找出“按顺序”、“同时”、“如果相等”等关键词。</p></article><i>→</i><article><span>MODEL</span><b>02</b><h3>定义对象和状态</h3><p>用变量或数组记录灯的开关、人的位置、队列进度。</p></article><i>→</i><article><span>RUN</span><b>03</b><h3>按规则逐步执行</h3><p>每轮只做题目规定的操作，到达终止状态后输出。</p></article></div>
+      <div class="attention"><strong>SIMULATION CHECKLIST</strong><span>① 初始状态</span><span>② 执行顺序</span><span>③ 每轮变化</span><span>④ 边界情况</span><span>⑤ 终止条件</span></div>
+    </section>
+
+    <section class="section sim-state" id="state">
+      <div class="section-head"><span>02 / STATE MACHINE</span><h2>数组记住状态，<br>循环推动时间</h2></div>
+      <div class="state-demo"><div class="bulbs"><span>1</span><span class="on">2</span><span>3</span><span class="on">4</span><span>5</span><span class="on">6</span></div><div class="toggle"><code>a[j] = 1 - a[j]</code><b>0 ⇄ 1</b><p>不管 0 被命名为“开”还是“关”，这条语句的本质都是状态翻转。</p></div></div>
+      <div class="state-grid"><article><span>MARK</span><h3>标记</h3><code>a[p] = 1;</code><p>约瑟夫问题中，记录某人已出圈。</p></article><article><span>UPDATE</span><h3>更新</h3><code>x -= a[i];</code><p>逛商场时，买下商品后更新剩余金额。</p></article><article><span>TICK</span><h3>时间步</h3><code>a[i]--;</code><p>接水问题中，每一轮代表过去 1 秒。</p></article><article><span>LOOP</span><h3>环形移动</h3><code>p = p % n + 1;</code><p>从 n 号的下一个位置回到 1 号。</p></article></div>
+      <aside class="source-note"><b>资料对照</b><p>《模拟法讲义》将开关灯的 0/1 记为“0 开启、1 关闭”；《课堂代码详解》采用“0 关、1 开”。两者都用同一句代码翻转状态，阅读时以当前代码的输出含义为准。</p></aside>
+    </section>
+
+    <section class="section" id="cases">
+      <div class="section-head"><span>03 / CLASSROOM CODE</span><h2>七个过程，<br>七种状态推进方式</h2></div>
+      <div class="sim-cases">
+        <article><b>T1</b><div><span>枚举并拼接</span><h3>涂抹两个相邻数字</h3><p>把 00—99 填入 <code>1__47</code>，再验证整除条件。</p></div><em>100 种状态</em></article>
+        <article><b>T2</b><div><span>顺序执行</span><h3>逛商场</h3><p>从第 1 件商品向后看，钱够就买并立即扣款，不改变顺序。</p></div><em>money → count</em></article>
+        <article><b>T3</b><div><span>倍数访问</span><h3>开关灯</h3><p>第 i 个人只操作 i 的倍数号灯，每次将 0/1 状态翻转。</p></div><em>j += i</em></article>
+        <article><b>T4</b><div><span>分阶段累加</span><h3>金币</h3><p>第 i 阶段持续 i 天，每天获得 i 枚；到目标天数后停止。</p></div><em>day + coin</em></article>
+        <article><b>T5</b><div><span>环形状态</span><h3>约瑟夫问题</h3><p>只有未出圈的人参与报数，到 m 时标记出圈并重置计数。</p></div><em>n → 1</em></article>
+        <article><b>T6</b><div><span>直到完成</span><h3>数组清零</h3><p>每轮找最大值与最小非零值，执行减法，flag 检查是否全为 0。</p></div><em>while + flag</em></article>
+        <article><b>T7</b><div><span>逐秒模拟</span><h3>接水问题</h3><p>m 个水龙头同时减少剩余量，空出后立即接入队列中的下一人。</p></div><em>queue + tick</em></article>
+      </div>
+    </section>
+
+    <section class="section sim-templates">
+      <div class="section-head"><span>04 / FIVE TEMPLATES</span><h2>用不同骨架，<br>表达不同过程</h2></div>
+      <div class="sim-template-grid"><article><b>01</b><h3>枚举候选</h3><p>范围较小时逐个尝试并验证。</p></article><article><b>02</b><h3>数组模拟状态</h3><p>用下标对应多个对象，翻转、标记或更新。</p></article><article><b>03</b><h3>while + flag</h3><p>循环次数未知，每轮检查终止状态。</p></article><article><b>04</b><h3>环形移动</h3><p><code>p % n + 1</code> 让位置在 1—n 间循环。</p></article><article><b>05</b><h3>逐秒模拟</h3><p>资源同时推进，完成一个任务后补入下一个。</p></article></div>
+      <div class="debug-strip"><b>DEBUG</b><p>用小数据手算一遍；在中间步输出变量或数组；特别检查 <code>n = 1</code>、<code>m = 0</code>、数组边界和 <code>break</code> 只跳出一层。</p></div>
+    </section>
+
+    <section class="portal" id="practice">
+      <div class="portal-head"><div><span>05 / C++ PLAYGROUND</span><h2>课堂代码</h2></div><p>以下 7 份源码整理自《模拟法 · 课堂代码详解》。可修改代码与标准输入，再使用 GCC 13.2 / C++17 编译运行。</p></div>
+      <div class="portal-shell"><aside id="challenge-list" aria-label="选择课堂代码"></aside><div class="workspace"><div class="workbar"><div><i></i><i></i><i></i><span id="file-name">painted_digits.cpp</span><em>GCC 13.2 · C++17</em></div><div class="editor-actions"><button id="reset-code">恢复源码</button><button id="copy-code">复制代码</button></div></div><label class="sr-only" for="portal-code">C++ 源代码编辑器</label><textarea class="editor" id="portal-code" spellcheck="false" aria-label="C++ 源代码编辑器"></textarea></div><div class="terminal"><label for="stdin">标准输入 / STDIN</label><textarea id="stdin" spellcheck="false"></textarea><button class="run" id="run-code"><span>▶</span> 编译并运行</button><div class="output-head"><span>输出 / OUTPUT</span><span id="run-status">READY</span></div><pre id="output" aria-live="polite">等待运行…</pre><p class="hint"><span id="input-hint"></span><br>代码会发送到在线 GCC 沙箱，请勿输入隐私信息。</p></div></div>
+    </section>
+  </main>
+  <footer><a href="../">← 编程周刊</a><p>整理自《模拟法讲义》与《模拟法 · 课堂代码详解》 · 共 19 页</p><a href="#top">回到顶部 ↑</a></footer>
+  <script src="../simulation.js"></script>
+</body>
+</html>
