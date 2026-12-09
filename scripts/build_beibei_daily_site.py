@@ -24,6 +24,21 @@ ANALYSIS_HEADINGS = ("长难句分析", "中英文互译")
 POST_READING_HEADINGS = (*ANALYSIS_HEADINGS, "文章结构", "课后作业")
 
 ANALYSIS_OVERRIDES_BY_DATE: dict[str, list[dict[str, str]]] = {
+    # The second numbered sentence is printed immediately after item 4 of the
+    # first explanation.  The generic parser therefore treats it as part of
+    # analysis 1; keep the two source blocks separate here.
+    "20261208": [
+        {
+            "number": "1",
+            "sentence": "Equipped with American flags and deafening yellow whistles that read “We Belong,” they came out in force during the protest, which began in Cadman Plaza, named after a pastor known for his radio sermons in the 1920s and 1930s and his opposition to antisemitism and racial intolerance.",
+            "analysis": "1. 主干：they came out in force during the protest\n主语 they\n谓语 came out\nin force 是固定短语，大批地、声势浩大地\nduring the protest 作时间状语。\n\n2. Equipped with American flags and deafening yellow whistles that read “We Belong”\n这是过去分词短语作伴随状语，逻辑主语就是主句的 they。\nequipped with：携带着\nthat read “We Belong”：限制性定语从句，修饰 whistles；that 在从句里作主语，read 这里表示（标识、文字）写着。\n\n3. which began in Cadman Plaza\n非限制性定语从句，先行词是 the protest，which 在从句中作主语，交代集会起点。\n\n4. named after a pastor known for his radio sermons in the 1920s and 1930s and his opposition to antisemitism and racial intolerance\n这部分是过去分词短语修饰 Cadman Plaza。\nknown for …：过去分词作后置定语，修饰 pastor；for 后面并列两个宾语：his radio sermons … 和 his opposition to …\nopposition to：对……的反对，to 是介词，后面接名词短语 antisemitism and racial intolerance。",
+        },
+        {
+            "number": "2",
+            "sentence": "The 12-year-old accused of stomping on Liang’s head falls under a set of juvenile rules, entitling him to kid-glove treatment that typically limits initial placement in juvenile detention to 18 months for serious felonies — a far cry from adult-length sentences.",
+            "analysis": "1. 主干：The 12-year-old falls under a set of juvenile rules\n主语 the 12-year-old\n谓语 falls under（受……管辖、适用……条款）\n宾语 a set of juvenile rules。\n\n2. accused of stomping on Liang’s head\n过去分词后置定语，修饰 the 12-year-old；accused of：被指控……；of 是介词，后面接动名词 stomping。\n\n3. entitling him to kid-glove treatment\n现在分词作结果状语，逻辑主语是前面整件主句内容；\nentitle sb to sth：使某人有权获得某物；\nkid-glove treatment：宽大处理。\n\n4. that typically limits initial placement in juvenile detention to 18 months for serious felonies\n限制性定语从句，修饰 kid-glove treatment；that 在从句作主语；固定搭配 limit A to B：把 A 限定在 B；initial placement：初始收押；juvenile detention：少年拘留所。\n\n5. — a far cry from adult-length sentences\n破折号引导同位语，用来补充对比前面的 18 个月上限；a far cry from：和……相差甚远；adult-length sentences：成年人刑期。",
+        },
+    ],
     # This handout prints its two analysis sentences without the numbered
     # headings used by the normal parser, so preserve the source analysis here.
     "20261203": [
@@ -46,6 +61,20 @@ POS_ATOM_PATTERN = r"(?:n|v|adj|adv|prep|phr|conj|exclamation|abbr)"
 POS_PATTERN = rf"{POS_ATOM_PATTERN}(?:\.(?:,\s*|\s+){POS_ATOM_PATTERN})*"
 
 TOOLTIP_OVERRIDES_BY_DATE: dict[str, dict[str, str]] = {
+    "20261208": {
+        "boil over": "情绪爆发；局面失控",
+        "taunt": "言语嘲弄；挑衅",
+        "chase down": "追上并截住",
+        "take sb off sth": "停止对某人使用某物",
+        "felony": "重罪",
+        "turnstile": "地铁旋转闸机",
+        "in force": "大批地；声势浩大地",
+        "fall under": "属于……范畴；受……管辖",
+        "kid-glove": "过分宽容的；小心翼翼的",
+        "a far cry from": "与……相去甚远",
+        "devoid": "全无的；缺乏的",
+        "law-abiding": "遵纪守法的",
+    },
     "20261207": {
         "slopaganda": "AI生成的低质宣传内容",
         "poignant": "切中痛点的；令人感伤的",
@@ -567,6 +596,9 @@ TRANSLATION_OVERRIDES_BY_DATE: dict[str, list[str]] = {
 # Tight source-text repairs for PDF page markers, broken hyphenation and
 # quotation marks that survive the generic paragraph cleanup.
 ORIGINAL_REPLACEMENTS_BY_DATE: dict[str, dict[str, str]] = {
+    "20261208": {
+        "The year-old accused of stomping": "The 12-year-old accused of stomping",
+    },
     "20261203": {
         " moral support. 2008": " moral support.",
         "so many thou sands": "so many thousands",
@@ -629,6 +661,9 @@ ORIGINAL_TRAILING_CUTS_BY_DATE: dict[str, tuple[str, ...]] = {
         " postprefix.",
         " populist n.adj.",
         " a politician who claims to represent",
+    ),
+    "20261208": (
+        " -rich suffix",
     ),
 }
 
@@ -2471,6 +2506,7 @@ VOCAB_FALSE_POSITIVES_BY_DATE: dict[str, set[str]] = {
     "20261204": {"a successful medical", "ethical issues"},
     "20261205": {"a photo", "an embarrassing mistake"},
     "20261207": {"a poignant image", "an astute businessman", "totally"},
+    "20261208": {"kid", "to be shaking", "a fatal accident", "a persistent"},
 }
 
 
@@ -4551,6 +4587,7 @@ LAYOUT_TRANSLATION_PARAGRAPHS: dict[str, set[int]] = {
     "20261204": set(range(1, 100)),
     "20261205": set(range(1, 100)),
     "20261207": set(range(1, 100)),
+    "20261208": set(range(1, 100)),
 }
 
 

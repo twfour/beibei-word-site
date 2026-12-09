@@ -1,3 +1,160 @@
+const december8Exercises = [
+  {
+    chinese: "华人厨师梁杰才在纽约地铁遭到袭击九天后去世。",
+    answer: "Chinese chef Jie Cai Liang died nine days after he was attacked on the New York subway.",
+    core: "after ...",
+    meaning: "在……之后",
+    vocabulary: [
+      { word: "chef", ipa: "/ʃef/", meaning: "厨师" },
+      { word: "attack", ipa: "/əˈtæk/", meaning: "袭击" },
+      { word: "subway", ipa: "/ˈsʌbweɪ/", meaning: "地铁" }
+    ],
+    keywords: "华人厨师 Chinese chef · 梁杰才 Jie Cai Liang · 去世 died · 九天后 nine days after · 遭到袭击 he was attacked · 纽约地铁 on the New York subway",
+    frame: "... died nine days after he was attacked on ...",
+    note: "after 引出时间状语从句；he was attacked 是一般过去时的被动语态。",
+    analysis: "找谓语：died / was attacked，有两套骨架。主句是 Jie Cai Liang + died；after 把第二套骨架标成时间状语从句。",
+    syntaxDiagram: { label: "句子结构图", note: "主句 + after 时间状语从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Chinese chef Jie Cai Liang", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "died", kind: "verb" }] },
+      { type: "object", mark: "A", label: "时间", tokens: [{ text: "nine days", kind: "marker" }] }
+    ], branches: [{ kind: "embedded", label: "after · 时间状语从句", relation: "说明去世发生在何事之后", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "he", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "被动谓语", tokens: [{ text: "was attacked", kind: "verb" }] },
+      { type: "object", mark: "A", label: "地点", tokens: [{ text: "on the New York subway", kind: "marker" }] }
+    ] }] },
+    grammarLinks: [{ label: "时间状语从句", href: "/grammar/chapter-12.html#adverbial" }, { label: "被动语态", href: "/grammar/chapter-09.html#passive" }],
+    source: "On Friday, Liang had been fighting for his life, paralyzed and in a coma for nine days after the attack."
+  },
+  {
+    chinese: "这起杀害事件引发了愤怒，因为许多纽约人觉得地铁正变得更危险。",
+    answer: "The killing caused anger because many New Yorkers feel that the subway is becoming more dangerous.",
+    core: "cause anger",
+    meaning: "引发愤怒",
+    vocabulary: [
+      { word: "killing", ipa: "/ˈkɪlɪŋ/", meaning: "杀害事件" },
+      { word: "anger", ipa: "/ˈæŋɡər/", meaning: "愤怒" },
+      { word: "dangerous", ipa: "/ˈdeɪndʒərəs/", meaning: "危险的" }
+    ],
+    keywords: "杀害事件 the killing · 引发愤怒 caused anger · 因为 because · 许多纽约人 many New Yorkers · 觉得 feel · 地铁正变得更危险 the subway is becoming more dangerous",
+    frame: "... caused anger because ... feel that ... is becoming ...",
+    note: "because 引出原因状语从句；feel 后面的 that 引出宾语从句。",
+    analysis: "主句是 The killing + caused + anger。because 从句给出原因，其中又嵌入 that 宾语从句，说明纽约人的具体感受。",
+    syntaxDiagram: { label: "句子结构图", note: "原因状语从句内嵌宾语从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "The killing", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "caused", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "anger", kind: "noun" }] }
+    ], branches: [{ kind: "embedded", label: "because · 原因状语从句", relation: "解释为何引发愤怒", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "many New Yorkers", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "feel", kind: "verb" }] },
+      { type: "object", mark: "O", label: "that 宾语从句", tokens: [{ text: "that the subway is becoming more dangerous", kind: "link" }] }
+    ] }] },
+    grammarLinks: [{ label: "状语从句", href: "/grammar/chapter-12.html#adverbial" }, { label: "宾语从句", href: "/grammar/chapter-12.html#noun-clause" }],
+    source: "The horrific details of the killing have unleashed an explosion of anger over the city’s failure to stop a surge in felony assaults."
+  },
+  {
+    chinese: "今年在地铁因重大犯罪被捕的734人中，超过一半以前至少被捕过三次。",
+    answer: "More than half of the 734 people arrested for major subway crimes this year had been arrested at least three times before.",
+    core: "more than half of",
+    meaning: "超过……的一半",
+    vocabulary: [
+      { word: "major", ipa: "/ˈmeɪdʒər/", meaning: "重大的" },
+      { word: "crime", ipa: "/kraɪm/", meaning: "犯罪" },
+      { word: "arrest", ipa: "/əˈrest/", meaning: "逮捕" }
+    ],
+    keywords: "734人 the 734 people · 因地铁重大犯罪被捕 arrested for major subway crimes · 今年 this year · 超过一半 more than half of · 以前 before · 至少三次 at least three times",
+    frame: "More than half of ... arrested for ... had been arrested ... before.",
+    note: "arrested for... 是过去分词短语，修饰 people；had been arrested 是过去完成时的被动语态。",
+    analysis: "主干是 More than half ... + had been arrested。第一个 arrested 不是主句谓语，而是后置修饰 people；主句谓语是 had been arrested。",
+    syntaxDiagram: { label: "句子结构图", note: "过去分词定语 + 过去完成时被动", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "More than half of the 734 people", kind: "noun" }] },
+      { type: "object", mark: "M", label: "后置修饰", tokens: [{ text: "arrested for major subway crimes this year", kind: "marker" }] },
+      { type: "verb", mark: "V", label: "被动谓语", tokens: [{ text: "had been arrested", kind: "verb" }] },
+      { type: "object", mark: "A", label: "次数 + 时间", tokens: [{ text: "at least three times before", kind: "marker" }] }
+    ] },
+    grammarLinks: [{ label: "非谓语动词", href: "/grammar/chapter-14.html#participle" }, { label: "过去完成时", href: "/grammar/chapter-15.html#perfect" }],
+    source: "More than half of the 734 people arrested in the city’s subway system so far this year for felony assault and other major crimes had been arrested at least three times before."
+  },
+  {
+    chinese: "约5000名示威者带着美国国旗和写有“我们属于这里”的黄色口哨参加了抗议。",
+    answer: "About 5,000 demonstrators joined the protest with American flags and yellow whistles that read “We Belong”.",
+    core: "join the protest",
+    meaning: "参加抗议",
+    vocabulary: [
+      { word: "demonstrator", ipa: "/ˈdemənstreɪtər/", meaning: "示威者" },
+      { word: "protest", ipa: "/ˈproʊtest/", meaning: "抗议" },
+      { word: "whistle", ipa: "/ˈwɪsəl/", meaning: "口哨" }
+    ],
+    keywords: "约5000名示威者 about 5,000 demonstrators · 参加抗议 joined the protest · 带着 with · 美国国旗 American flags · 黄色口哨 yellow whistles · 写有 that read “We Belong”",
+    frame: "... joined the protest with ... that read ...",
+    note: "with 表示携带；that read... 是定语从句，修饰 whistles。",
+    analysis: "主句是 demonstrators + joined + the protest。with 后列出携带的物品；that 代替 whistles 在定语从句中作主语。",
+    syntaxDiagram: { label: "句子结构图", note: "SVO + that 定语从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "About 5,000 demonstrators", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "joined", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "the protest", kind: "noun" }] },
+      { type: "object", mark: "A", label: "伴随", tokens: [{ text: "with American flags and yellow whistles", kind: "marker" }] }
+    ], branches: [{ kind: "embedded", label: "that · 定语从句", relation: "修饰 yellow whistles", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "that", kind: "link" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "read", kind: "verb" }] },
+      { type: "object", mark: "O", label: "文字内容", tokens: [{ text: "“We Belong”", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "定语从句", href: "/grammar/chapter-12.html#relative" }, { label: "介词短语", href: "/grammar/chapter-06.html#phrase" }],
+    source: "Equipped with American flags and deafening yellow whistles that read “We Belong,” they came out in force during the protest."
+  },
+  {
+    chinese: "文章认为，虽然孩子可以改变，但极其残酷的犯罪需要更深入的干预。",
+    answer: "The article argues that although children can change, extremely cruel crimes require stronger intervention.",
+    core: "although ...",
+    meaning: "虽然……",
+    vocabulary: [
+      { word: "argue", ipa: "/ˈɑːrɡjuː/", meaning: "主张；认为" },
+      { word: "cruel", ipa: "/ˈkruːəl/", meaning: "残酷的" },
+      { word: "intervention", ipa: "/ˌɪntərˈvenʃn/", meaning: "干预" }
+    ],
+    keywords: "文章 the article · 认为 argues that · 虽然 although · 孩子可以改变 children can change · 极其残酷的犯罪 extremely cruel crimes · 需要更深入的干预 require stronger intervention",
+    frame: "The article argues that although ..., ... require ...",
+    note: "argue 后接 that 宾语从句；although 在宾语从句内引出让步状语从句。",
+    analysis: "主句是 The article + argues。that 引出认为的内容；其中 although 先承认孩子能改变，再给出作者的主要判断。",
+    syntaxDiagram: { label: "句子结构图", note: "that 宾语从句内嵌 although 让步从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "The article", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "argues", kind: "verb" }] }
+    ], branches: [{ kind: "embedded", label: "that · 宾语从句", relation: "说明文章观点", parts: [
+      { type: "object", mark: "A", label: "although 让步从句", tokens: [{ text: "although children can change", kind: "link" }] },
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "extremely cruel crimes", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "require", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "stronger intervention", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "宾语从句", href: "/grammar/chapter-12.html#noun-clause" }, { label: "让步状语从句", href: "/grammar/chapter-12.html#adverbial" }],
+    source: "Children can change. Rehabilitation is a worthy goal. But some crimes are particularly heinous ... Certain levels of depravity and violent inhumanity require extensive intervention."
+  },
+  {
+    chinese: "民选官员必须支持受害者，否则选民就必须采取行动。",
+    answer: "Elected officials must support victims, or voters must take action.",
+    core: "take action",
+    meaning: "采取行动",
+    vocabulary: [
+      { word: "elected", ipa: "/ɪˈlektɪd/", meaning: "民选的" },
+      { word: "official", ipa: "/əˈfɪʃl/", meaning: "官员" },
+      { word: "victim", ipa: "/ˈvɪktɪm/", meaning: "受害者" }
+    ],
+    keywords: "民选官员 elected officials · 必须支持 must support · 受害者 victims · 否则 or · 选民 voters · 必须采取行动 must take action",
+    frame: "... must support ..., or ... must take action.",
+    note: "or 连接两个并列分句，在这里表示“否则”；must 后用动词原形。",
+    analysis: "两个分句都是 SVO。or 不是简单选择，而是给出前一件事不做时的后果。",
+    syntaxDiagram: { label: "句子结构图", note: "or 连接两个结果并列分句", mainLabel: "分句 A", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Elected officials", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "must support", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "victims", kind: "noun" }] }
+    ], branches: [{ kind: "parallel", label: "分句 B", relation: "or · 否则", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "voters", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "must take", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "action", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "并列与逻辑", href: "/grammar/chapter-13.html#logic" }, { label: "情态动词", href: "/grammar/chapter-02.html#statement" }],
+    source: "If elected officials are not supporting victims, voters must act."
+  }
+];
+
 const december7Exercises = [
   {
     chinese: "牛津大学出版社把“slopaganda”评为2026年度词汇。",
@@ -3055,6 +3212,14 @@ const november13Exercises = [
 ];
 
 const translationProcesses = {
+  "20261208": [
+    { grammar: "after 引出时间状语从句；袭击动作由梁承受，所以用被动语态。", words: "chef（厨师）、attack（袭击）、subway（地铁）。", order: "先写谁去世，再用 nine days after 交代时间，最后写遭袭地点。" },
+    { grammar: "because 说明原因；feel 后的 that 宾语从句表达具体感受。", words: "killing（杀害事件）、anger（愤怒）、dangerous（危险的）。", order: "先写事件引发什么，再用 because 写公众的担忧。" },
+    { grammar: "arrested for... 后置修饰 people；had been arrested 用过去完成时被动。", words: "major crime（重大犯罪）、arrest（逮捕）、at least（至少）。", order: "先确定主语是超过一半的被捕者，再写他们更早之前的被捕经历。" },
+    { grammar: "with 表携带；that read... 是修饰 whistles 的定语从句。", words: "demonstrator（示威者）、protest（抗议）、whistle（口哨）。", order: "先写参加人数和行动，再写携带的物品及口哨上的文字。" },
+    { grammar: "argue 后接 that 宾语从句；although 在其中引出让步状语从句。", words: "argue（认为）、cruel（残酷的）、intervention（干预）。", order: "先写文章的观点，再承认孩子能改变，最后落到极端暴力需要干预。" },
+    { grammar: "or 连接两个 SVO 分句并表示‘否则’；must 后接动词原形。", words: "elected official（民选官员）、victim（受害者）、take action（采取行动）。", order: "先写官员必须做什么，再用 or 引出不做时选民的回应。" }
+  ],
   "20261207": [
     { grammar: "name + 宾语 + 名词宾补，表示把某物评为某种身份。", words: "name（评选）、slopaganda（AI低质宣传）、word of the year（年度词汇）。", order: "先写评选机构和动作，再放入选词，最后补评选结果。" },
     { grammar: "and 连接两个谓语；made by AI 是过去分词短语，后置修饰 content。", words: "combine（组合）、propaganda（宣传）、refer to（指的是）。", order: "先说明词的构成，再写它指代什么，最后补制作方式。" },
@@ -4159,6 +4324,15 @@ const november3Exercises = [
 
 const issues = [
   {
+    date: "20261208",
+    displayDate: "2026.12.08",
+    title: "地铁悲剧，<br>华人追问公道",
+    optionTitle: "地铁悲剧，华人追问公道",
+    summary: "用6句话梳理梁杰才遇害经过、纽约地铁治安争议、华人社区抗议，以及文章对少年司法和受害者权益的思考。",
+    storageKey: "beibei-translation-20261208-v1",
+    exercises: december8Exercises
+  },
+  {
     date: "20261207",
     displayDate: "2026.12.07",
     title: "AI泔水泛滥，<br>理性如何自救",
@@ -4431,6 +4605,12 @@ const issues = [
 ];
 
 const coreExamples = {
+  "after ...": { sentence: "We went home after the game ended.", translation: "比赛结束后，我们回了家。" },
+  "cause anger": { sentence: "The unfair decision caused anger among students.", translation: "这个不公平的决定引起了学生的愤怒。" },
+  "more than half of": { sentence: "More than half of the class finished the task.", translation: "班上超过一半的学生完成了任务。" },
+  "join the protest": { sentence: "Many local people joined the peaceful protest.", translation: "许多当地人参加了和平抗议。" },
+  "although ...": { sentence: "Although it was raining, we continued walking.", translation: "虽然在下雨，我们仍然继续步行。" },
+  "take action": { sentence: "We must take action to protect the environment.", translation: "我们必须采取行动保护环境。" },
   "name ...": { sentence: "The class named Mia team leader.", translation: "全班推选米娅担任组长。" },
   "refer to": { sentence: "This word refers to a very short online video.", translation: "这个词指的是一种很短的网络视频。" },
   "care little about": { sentence: "He cares little about what other people think.", translation: "他不太在乎别人怎么想。" },
