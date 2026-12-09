@@ -90,6 +90,7 @@ window.QINYIBIN_PROJECTS = [
     description: "语法思维、学霸例句记忆、分级阅读、中考写作、朗读与场景练习。",
     color: "#7151a2",
     subprojects: [
+      ["初中英语长难句 100 句", "https://english.qinyibin.com/sentence/"],
       ["英语短语动词精选", "https://english.qinyibin.com/phrasal-verbs/"],
       ["贝贝外刊精读", "https://english.qinyibin.com/beibei/"],
       ["极简英语思维", "https://english.qinyibin.com/grammar/"],
