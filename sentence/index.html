@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="初中英语长难句：从及格到满分的100句深度拆解。按题目、语法结构和难度分组学习。">
+  <title>初中英语长难句 · 100句深度拆解</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-top"><a href="/">QINYIBIN</a><span>ENGLISH / SENTENCE</span></div>
+    <p class="eyebrow">MIDDLE SCHOOL ENGLISH · SENTENCE LAB</p>
+    <h1>从及格到满分<br><em>100 句</em>深度拆解</h1>
+    <p class="intro">把长难句拆成可见的结构：先找谓语，再提主干，最后看从句、非谓语和高频陷阱。</p>
+    <div class="hero-meta"><span>100 SENTENCES</span><span>3 LEVELS</span><a href="source.pdf" download>下载学生版 PDF ↗</a></div>
+  </header>
+
+  <main>
+    <section class="toolbar" aria-label="筛选题目">
+      <label class="search"><span>⌕</span><input id="search" type="search" placeholder="搜索句子、语法结构或关键词" aria-label="搜索"></label>
+      <div class="filters" role="tablist" aria-label="难度筛选">
+        <button class="filter active" data-level="全部">全部 <b>100</b></button>
+        <button class="filter" data-level="基础提分">基础提分 <b>30</b></button>
+        <button class="filter" data-level="进阶突破">进阶突破 <b>40</b></button>
+        <button class="filter" data-level="满分冲刺">满分冲刺 <b>30</b></button>
+      </div>
+    </section>
+    <p id="status" class="status">正在加载 100 句……</p>
+    <div id="sentence-list" class="sentence-list"></div>
+  </main>
+  <footer><span>读懂结构，才能读懂长句。</span><span>© 2026 Qinyibin</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
