@@ -3173,6 +3173,16 @@ VOCAB_CORRECTIONS: dict[str, dict[str, str]] = {
 }
 
 VOCAB_CORRECTIONS_BY_DATE: dict[str, dict[str, dict[str, str]]] = {
+    "20261209": {
+        # In "long bedridden stretches", stretch is a period of time.  The
+        # PDF card shows its unrelated money sense, which makes the in-article
+        # tooltip and vocabulary card misleading without this context repair.
+        "stretch": {
+            "definition": "一段时间；连续的一段期间",
+            "definition_en": "a continuous period of time",
+            "example": "He spent long stretches in bed. 他长时间卧床。",
+        },
+    },
     "20261205": {
         # The word is printed at the bottom of page 9, while its numbered
         # definition starts on page 10 after the paragraph translation.
