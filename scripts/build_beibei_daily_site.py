@@ -61,6 +61,32 @@ POS_ATOM_PATTERN = r"(?:n|v|adj|adv|prep|phr|conj|exclamation|abbr)"
 POS_PATTERN = rf"{POS_ATOM_PATTERN}(?:\.(?:,\s*|\s+){POS_ATOM_PATTERN})*"
 
 TOOLTIP_OVERRIDES_BY_DATE: dict[str, dict[str, str]] = {
+    "20261209": {
+        "lionize": "把……奉为英雄",
+        "pay a price": "付出代价",
+        "plead guilty": "认罪",
+        "never mind that": "更不用说；且不管",
+        "instill": "逐渐灌输；使产生",
+        "fall into": "陷入；进入某种状态",
+        "disfavor": "不受欢迎；失宠",
+        "perverse": "反常的；病态的",
+        "cult following": "狂热追随者群体",
+        "crop up": "意外出现；反复出现",
+        "liken": "把……比作……",
+        "surface": "出现；浮现",
+        "compel": "迫使；使不得不",
+        "aftermath": "后果；余波",
+        "deterrence": "震慑作用",
+        "lend weight to": "使……更有说服力",
+        "contemplate": "深思；仔细考虑",
+        "heartthrob": "令人倾心的偶像",
+        "numb": "失去知觉的；麻木的",
+        "debilitating": "使人衰弱的",
+        "aggravate": "加重；使恶化",
+        "bedridden": "长期卧床的",
+        "unhinged": "精神失常的；极端失控的",
+        "gun down": "开枪射杀",
+    },
     "20261208": {
         "boil over": "情绪爆发；局面失控",
         "taunt": "言语嘲弄；挑衅",
@@ -4588,7 +4614,13 @@ LAYOUT_TRANSLATION_PARAGRAPHS: dict[str, set[int]] = {
     "20261205": set(range(1, 100)),
     "20261207": set(range(1, 100)),
     "20261208": set(range(1, 100)),
+    "20261209": set(range(1, 100)),
 }
+
+# Some handouts combine two articles and restart Para. numbering in the
+# second one.  For those issues, address each marker by its physical order in
+# the PDF so Para. 1 of article two does not overwrite Para. 1 of article one.
+LAYOUT_TRANSLATION_BY_MARKER_ORDER = {"20261209"}
 
 
 def layout_translations(path: Path, issue_date: str) -> dict[int, str]:
@@ -4604,7 +4636,7 @@ def layout_translations(path: Path, issue_date: str) -> dict[int, str]:
         re.I,
     )
     for index, marker in enumerate(markers):
-        number = int(marker.group(1))
+        number = index + 1 if issue_date in LAYOUT_TRANSLATION_BY_MARKER_ORDER else int(marker.group(1))
         if number not in wanted:
             continue
         end = markers[index + 1].start() if index + 1 < len(markers) else len(layout)

@@ -1,3 +1,159 @@
+const december9Exercises = [
+  {
+    chinese: "曼焦内在致法官的信中说自己不是英雄，但一些人仍在追捧他。",
+    answer: "Mangione said in a letter to the judge that he was not a hero, but some people still praise him.",
+    core: "say that",
+    meaning: "说……",
+    vocabulary: [
+      { word: "judge", ipa: "/dʒʌdʒ/", meaning: "法官" },
+      { word: "hero", ipa: "/ˈhɪroʊ/", meaning: "英雄" },
+      { word: "praise", ipa: "/preɪz/", meaning: "赞扬；追捧" }
+    ],
+    keywords: "曼焦内 Mangione · 说 said · 在致法官的信中 in a letter to the judge · 自己不是英雄 that he was not a hero · 但 but · 一些人仍追捧他 some people still praise him",
+    frame: "... said ... that ..., but ... still praise ...",
+    note: "that 引出 said 的宾语从句；but 连接两个对比的分句。",
+    analysis: "找谓语：said / was / praise。主句是 Mangione + said，that 从句表达他信中的话；but 再转向一些人的相反反应。",
+    syntaxDiagram: { label: "句子结构图", note: "that 宾语从句 + but 转折并列", mainLabel: "分句 A", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Mangione", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "said", kind: "verb" }] },
+      { type: "object", mark: "A", label: "地点", tokens: [{ text: "in a letter to the judge", kind: "marker" }] },
+      { type: "object", mark: "O", label: "that 宾语从句", tokens: [{ text: "that he was not a hero", kind: "link" }] }
+    ], branches: [{ kind: "parallel", label: "分句 B", relation: "but · 转折", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "some people", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "still praise", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "him", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "宾语从句", href: "/grammar/chapter-12.html#noun-clause" }, { label: "并列与转折", href: "/grammar/chapter-13.html#logic" }],
+    source: "“I am certainly not a hero,” Luigi Mangione wrote in a letter to a federal judge ... Tell that to the people still lionizing him."
+  },
+  {
+    chinese: "超过4.2万名捐款者已向他的法律辩护基金捐出约150万美元。",
+    answer: "More than 42,000 contributors have donated about $1.5 million to his legal defence fund.",
+    core: "donate ... to ...",
+    meaning: "向……捐赠……",
+    vocabulary: [
+      { word: "contributor", ipa: "/kənˈtrɪbjətər/", meaning: "捐款者" },
+      { word: "donate", ipa: "/ˈdoʊneɪt/", meaning: "捐赠" },
+      { word: "defence", ipa: "/dɪˈfens/", meaning: "辩护" }
+    ],
+    keywords: "超过4.2万名捐款者 more than 42,000 contributors · 已捐出 have donated · 约150万美元 about $1.5 million · 向他的法律辩护基金 to his legal defence fund",
+    frame: "More than ... contributors have donated ... to ...",
+    note: "have donated 用现在完成时，强调截至现在的累计结果；donate A to B 表示把A捐给B。",
+    analysis: "只有一套 SVO 骨架：contributors + have donated + $1.5 million。to 介词短语说明捐款去向。",
+    syntaxDiagram: { label: "句子结构图", note: "SVO + 捐赠去向", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "More than 42,000 contributors", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "have donated", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "about $1.5 million", kind: "noun" }] },
+      { type: "object", mark: "A", label: "去向", tokens: [{ text: "to his legal defence fund", kind: "marker" }] }
+    ] },
+    grammarLinks: [{ label: "现在完成时", href: "/grammar/chapter-15.html#perfect" }, { label: "介词短语", href: "/grammar/chapter-06.html#phrase" }],
+    source: "More than 42,000 contributors have given roughly $1.5 million to his legal defense fund."
+  },
+  {
+    chinese: "曼焦内的名字屡次出现在模仿案件中，迫使企业在安保上花费更多。",
+    answer: "Mangione's name has appeared in several copycat cases, forcing companies to spend more on security.",
+    core: "force ... to ...",
+    meaning: "迫使……做……",
+    vocabulary: [
+      { word: "copycat", ipa: "/ˈkɑːpikæt/", meaning: "模仿者；模仿的" },
+      { word: "force", ipa: "/fɔːrs/", meaning: "迫使" },
+      { word: "security", ipa: "/sɪˈkjʊrəti/", meaning: "安保；安全" }
+    ],
+    keywords: "曼焦内的名字 Mangione's name · 已出现 has appeared · 在多起模仿案件中 in several copycat cases · 迫使企业 forcing companies · 在安保上花费更多 to spend more on security",
+    frame: "... has appeared in ..., forcing ... to spend ...",
+    note: "forcing... 是现在分词结果状语；force sb to do 表示迫使某人做某事。",
+    analysis: "主干是 Mangione's name + has appeared。逗号后 forcing 表示前面现象带来的结果，companies 是 forcing 的宾语。",
+    syntaxDiagram: { label: "句子结构图", note: "主句 + 现在分词结果状语", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Mangione's name", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "has appeared", kind: "verb" }] },
+      { type: "object", mark: "A", label: "范围", tokens: [{ text: "in several copycat cases", kind: "marker" }] }
+    ], branches: [{ kind: "embedded", label: "forcing · 结果状语", relation: "说明造成的影响", parts: [
+      { type: "verb", mark: "V", label: "动作", tokens: [{ text: "forcing", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "companies", kind: "noun" }] },
+      { type: "object", mark: "C", label: "宾补", tokens: [{ text: "to spend more on security", kind: "marker" }] }
+    ] }] },
+    grammarLinks: [{ label: "现在分词", href: "/grammar/chapter-14.html#participle" }, { label: "宾语补足语", href: "/grammar/chapter-09.html#object-complement" }],
+    source: "Mangione’s name has cropped up repeatedly in other cases ... corporate boards have felt compelled to spend more on security."
+  },
+  {
+    chinese: "曼焦内的律师请求判处25年监禁，而不是检方所要求的终身监禁。",
+    answer: "Mangione's lawyers are asking for 25 years in prison rather than the life sentence prosecutors want.",
+    core: "rather than",
+    meaning: "而不是",
+    vocabulary: [
+      { word: "lawyer", ipa: "/ˈlɔːjər/", meaning: "律师" },
+      { word: "prison", ipa: "/ˈprɪzn/", meaning: "监狱；监禁" },
+      { word: "prosecutor", ipa: "/ˈprɑːsɪkjuːtər/", meaning: "检察官；检方" }
+    ],
+    keywords: "曼焦内的律师 Mangione's lawyers · 正在请求 are asking for · 25年监禁 25 years in prison · 而不是 rather than · 检方要求的终身监禁 the life sentence prosecutors want",
+    frame: "... are asking for ... rather than ... prosecutors want.",
+    note: "rather than 连接两个量刑选项；prosecutors want 是省略 that 的定语从句，修饰 sentence。",
+    analysis: "主句是 lawyers + are asking for + 25 years。rather than 引出对比项；prosecutors want 说明终身监禁是谁的诉求。",
+    syntaxDiagram: { label: "句子结构图", note: "SVO + rather than 对比 + 定语从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Mangione's lawyers", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "are asking for", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "25 years in prison", kind: "noun" }] },
+      { type: "object", mark: "A", label: "对比", tokens: [{ text: "rather than the life sentence", kind: "marker" }] }
+    ], branches: [{ kind: "embedded", label: "省略 that · 定语从句", relation: "修饰 the life sentence", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "prosecutors", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "want", kind: "verb" }] }
+    ] }] },
+    grammarLinks: [{ label: "并列与对比", href: "/grammar/chapter-13.html#logic" }, { label: "定语从句", href: "/grammar/chapter-12.html#relative" }],
+    source: "Mangione’s lawyers are asking for a 25-year prison sentence ... rather than life imprisonment, which is what prosecutors want."
+  },
+  {
+    chinese: "法官必须考虑他能否改变，以及判决能否震慑其他人。",
+    answer: "The judge must consider whether he can change and whether the sentence can deter others.",
+    core: "consider whether",
+    meaning: "考虑是否……",
+    vocabulary: [
+      { word: "consider", ipa: "/kənˈsɪdər/", meaning: "考虑" },
+      { word: "sentence", ipa: "/ˈsentəns/", meaning: "判决；刑罚" },
+      { word: "deter", ipa: "/dɪˈtɜːr/", meaning: "震慑；阻止" }
+    ],
+    keywords: "法官 the judge · 必须考虑 must consider · 他能否改变 whether he can change · 以及 and · 判决能否震慑其他人 whether the sentence can deter others",
+    frame: "The judge must consider whether ... and whether ...",
+    note: "and 连接两个并列的 whether 宾语从句，共同作 consider 的宾语。",
+    analysis: "主干是 The judge + must consider。后面两个 whether 从句结构平行，分别对应改造可能和刑罚震慑。",
+    syntaxDiagram: { label: "句子结构图", note: "主句 + 两个并列 whether 宾语从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "The judge", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "must consider", kind: "verb" }] }
+    ], branches: [
+      { kind: "embedded", label: "whether · 宾语从句 A", relation: "考虑改造可能", parts: [{ type: "subject", mark: "S", label: "主语", tokens: [{ text: "he", kind: "noun" }] }, { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "can change", kind: "verb" }] }] },
+      { kind: "parallel", label: "whether · 宾语从句 B", relation: "and · 并列", parts: [{ type: "subject", mark: "S", label: "主语", tokens: [{ text: "the sentence", kind: "noun" }] }, { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "can deter", kind: "verb" }] }, { type: "object", mark: "O", label: "宾语", tokens: [{ text: "others", kind: "noun" }] }] }
+    ] },
+    grammarLinks: [{ label: "宾语从句", href: "/grammar/chapter-12.html#noun-clause" }, { label: "并列结构", href: "/grammar/chapter-13.html#parallel" }],
+    source: "Mangione’s prospects for rehabilitation will be one consideration ... Federal law also obliges the judge to consider deterrence."
+  },
+  {
+    chinese: "尽管手术消除了疼痛，他的腰部以下却仍然麻木。",
+    answer: "Although the surgery removed the pain, it left him numb below the waist.",
+    core: "leave ... + adjective",
+    meaning: "使……处于某种状态",
+    vocabulary: [
+      { word: "surgery", ipa: "/ˈsɜːrdʒəri/", meaning: "手术" },
+      { word: "remove", ipa: "/rɪˈmuːv/", meaning: "消除" },
+      { word: "numb", ipa: "/nʌm/", meaning: "失去知觉的；麻木的" }
+    ],
+    keywords: "尽管 although · 手术 the surgery · 消除了疼痛 removed the pain · 它 it · 使他仍然麻木 left him numb · 腰部以下 below the waist",
+    frame: "Although ... removed ..., it left ... numb ...",
+    note: "although 引出让步状语从句；leave + 宾语 + 形容词表示使某人保持某种状态。",
+    analysis: "两套骨架是 surgery + removed + pain 和 it + left + him + numb。although 让步从句强调“疼痛消失但麻木仍在”的反差。",
+    syntaxDiagram: { label: "句子结构图", note: "although 让步从句 + SVOC 主句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "it", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "left", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "him", kind: "noun" }] },
+      { type: "object", mark: "C", label: "宾补", tokens: [{ text: "numb below the waist", kind: "marker" }] }
+    ], branches: [{ kind: "embedded", label: "although · 让步状语从句", relation: "先承认手术效果", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "the surgery", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "removed", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "the pain", kind: "noun" }] }
+    ] }] },
+    grammarLinks: [{ label: "让步状语从句", href: "/grammar/chapter-12.html#adverbial" }, { label: "宾语补足语", href: "/grammar/chapter-09.html#object-complement" }],
+    source: "Even though the back surgery was successful in removing the pain, Mangione was left with numbness."
+  }
+];
+
 const december8Exercises = [
   {
     chinese: "华人厨师梁杰才在纽约地铁遭到袭击九天后去世。",
@@ -3212,6 +3368,14 @@ const november13Exercises = [
 ];
 
 const translationProcesses = {
+  "20261209": [
+    { grammar: "say 后接 that 宾语从句；but 连接说话者自我定位与公众追捧两个相反信息。", words: "judge（法官）、hero（英雄）、praise（追捧）。", order: "先写曼焦内说了什么，再用 but 转向一些人的反应。" },
+    { grammar: "have donated 是现在完成时；donate A to B 表示把A捐给B。", words: "contributor（捐款者）、donate（捐赠）、defence fund（辩护基金）。", order: "先写捐款者数量，再写累计金额和捐款去向。" },
+    { grammar: "forcing... 是现在分词结果状语；force sb to do 用不定式作宾补。", words: "copycat case（模仿案件）、force（迫使）、security（安保）。", order: "先写名字出现在哪里，再写这一现象给企业带来的结果。" },
+    { grammar: "rather than 连接两个量刑选项；prosecutors want 是省略关系代词的定语从句。", words: "lawyer（律师）、prison（监禁）、prosecutor（检施f）。", order: "先写辩方请求的刑期，再对比检方希望的终身监禁。" },
+    { grammar: "consider 后接两个由 and 并列的 whether 宾语从句。", words: "consider（考虑）、sentence（判决）、deter（震慑）。", order: "先确定法官必须考虑，再并列写改造可能与震慑效果。" },
+    { grammar: "although 引出让步状语从句；leave + 宾语 + 形容词构成 SVOC。", words: "surgery（手术）、remove（消除）、numb（麻木的）。", order: "先承认手术消除了疼痛，再转向仍然存在的麻木后果。" }
+  ],
   "20261208": [
     { grammar: "after 引出时间状语从句；袭击动作由梁承受，所以用被动语态。", words: "chef（厨师）、attack（袭击）、subway（地铁）。", order: "先写谁去世，再用 nine days after 交代时间，最后写遭袭地点。" },
     { grammar: "because 说明原因；feel 后的 that 宾语从句表达具体感受。", words: "killing（杀害事件）、anger（愤怒）、dangerous（危险的）。", order: "先写事件引发什么，再用 because 写公众的担忧。" },
@@ -4324,6 +4488,15 @@ const november3Exercises = [
 
 const issues = [
   {
+    date: "20261209",
+    displayDate: "2026.12.09",
+    title: "曼焦内忏悔，<br>追捧仍未散去",
+    optionTitle: "曼焦内忏悔，追捧仍未散去",
+    summary: "用6句话理解曼焦内的非英雄表态、网络捐款、模仿犯罪与安保成本，以及量刑争议和他行凶前的伤病经历。",
+    storageKey: "beibei-translation-20261209-v1",
+    exercises: december9Exercises
+  },
+  {
     date: "20261208",
     displayDate: "2026.12.08",
     title: "地铁悲剧，<br>华人追问公道",
@@ -4605,6 +4778,12 @@ const issues = [
 ];
 
 const coreExamples = {
+  "say that": { sentence: "Mia said that she needed more time.", translation: "米娅说她需要更多时间。" },
+  "donate ... to ...": { sentence: "Our class donated books to the village school.", translation: "我们班向那所乡村学校捐了书。" },
+  "force ... to ...": { sentence: "The heavy rain forced us to stay indoors.", translation: "大雨迫使我们留在室内。" },
+  "rather than": { sentence: "She chose to walk rather than take a bus.", translation: "她选择步行而不是坐公交车。" },
+  "consider whether": { sentence: "We should consider whether the plan is safe.", translation: "我们应该考虑这项计划是否安全。" },
+  "leave ... + adjective": { sentence: "The long walk left us tired.", translation: "长途步行使我们感到疲惫。" },
   "after ...": { sentence: "We went home after the game ended.", translation: "比赛结束后，我们回了家。" },
   "cause anger": { sentence: "The unfair decision caused anger among students.", translation: "这个不公平的决定引起了学生的愤怒。" },
   "more than half of": { sentence: "More than half of the class finished the task.", translation: "班上超过一半的学生完成了任务。" },
