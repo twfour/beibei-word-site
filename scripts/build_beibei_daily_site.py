@@ -61,6 +61,25 @@ POS_ATOM_PATTERN = r"(?:n|v|adj|adv|prep|phr|conj|exclamation|abbr)"
 POS_PATTERN = rf"{POS_ATOM_PATTERN}(?:\.(?:,\s*|\s+){POS_ATOM_PATTERN})*"
 
 TOOLTIP_OVERRIDES_BY_DATE: dict[str, dict[str, str]] = {
+    "20261210": {
+        "long-simmering": "酝酿已久的",
+        "at the helm": "掌舵；掌管",
+        "hit a wall": "碰壁；陷入僵局",
+        "come to terms": "达成协议",
+        "sticking point": "争议焦点；障碍",
+        "on the face of it": "乍看之下",
+        "merger of equals": "对等合并",
+        "premium": "溢价；额外价值",
+        "gobs": "大量；一大堆",
+        "bits and bobs": "零零碎碎的东西",
+        "mind-boggling": "令人难以置信的",
+        "dwell on": "反复思考；纠结于",
+        "wrestle": "努力处理；苦苦思索",
+        "option value": "期权价值；未来选择价值",
+        "staying power": "持久力",
+        "stan": "狂热粉丝",
+        "face up to": "正视；直面",
+    },
     "20261209": {
         "lionize": "把……奉为英雄",
         "pay a price": "付出代价",
@@ -619,9 +638,18 @@ TRANSLATION_OVERRIDES_BY_DATE: dict[str, list[str]] = {
     ],
 }
 
+TRANSLATION_REPLACEMENTS_BY_DATE: dict[str, dict[str, str]] = {
+    "20261210": {
+        "S paceX": "SpaceX",
+    },
+}
+
 # Tight source-text repairs for PDF page markers, broken hyphenation and
 # quotation marks that survive the generic paragraph cleanup.
 ORIGINAL_REPLACEMENTS_BY_DATE: dict[str, dict[str, str]] = {
+    "20261210": {
+        "“ This week": "This week",
+    },
     "20261208": {
         "The year-old accused of stomping": "The 12-year-old accused of stomping",
     },
@@ -677,6 +705,20 @@ ORIGINAL_REPLACEMENTS_BY_DATE: dict[str, dict[str, str]] = {
         "hedgefund manager": "hedge-fund manager",
         "not the case.) 12": "not the case.)",
         "continued 14 reliance": "continued reliance",
+    },
+}
+
+ORIGINAL_SUFFIX_COMPLETIONS_BY_DATE: dict[str, dict[str, str]] = {
+    # PDF page breaks can leave only the first word of a continuation in the
+    # extracted paragraph.  Complete these suffixes only when they are truly
+    # at the end, so a future parser improvement cannot duplicate the text.
+    "20261210": {
+        "was how": "was how much each company was worth.",
+        "how, exactly, would their merger double that genius?": (
+            "how, exactly, would their merger double that genius? Maybe the company boards "
+            "couldn’t come up with a number for a combined Tesla and SpaceX because no man "
+            "could be worth what the market math demanded."
+        ),
     },
 }
 
@@ -3173,6 +3215,19 @@ VOCAB_CORRECTIONS: dict[str, dict[str, str]] = {
 }
 
 VOCAB_CORRECTIONS_BY_DATE: dict[str, dict[str, dict[str, str]]] = {
+    "20261210": {
+        "on the face of": {
+            "term": "on the face of it",
+            "definition": "从表面上看；乍看之下",
+            "definition_en": "based on what is immediately apparent, before considering deeper details",
+            "example": "On the face of it, the proposal seems reasonable. 乍看之下，这项提议似乎合情合理。",
+        },
+        "triumph": {
+            "definition": "获得成功；取得胜利；战胜",
+            "definition_en": "to achieve a great success or victory, especially after a struggle",
+            "example": "The company hopes to triumph over its competitors. 这家公司希望战胜竞争对手。",
+        },
+    },
     "20261209": {
         # In "long bedridden stretches", stretch is a period of time.  The
         # PDF card shows its unrelated money sense, which makes the in-article
@@ -4625,6 +4680,7 @@ LAYOUT_TRANSLATION_PARAGRAPHS: dict[str, set[int]] = {
     "20261207": set(range(1, 100)),
     "20261208": set(range(1, 100)),
     "20261209": set(range(1, 100)),
+    "20261210": set(range(1, 100)),
 }
 
 # Some handouts combine two articles and restart Para. numbering in the
@@ -4737,6 +4793,9 @@ def extract_paragraphs(raw: str, issue_date: str = "", path: Path | None = None)
         english_source = re.sub(r"^[^A-Za-zÀ-ÖØ-öø-ÿ“‘\"']+", "", english_source).strip()
         for source, replacement in ORIGINAL_REPLACEMENTS_BY_DATE.get(issue_date, {}).items():
             english_source = english_source.replace(source, replacement)
+        for suffix, completion in ORIGINAL_SUFFIX_COMPLETIONS_BY_DATE.get(issue_date, {}).items():
+            if english_source.endswith(suffix):
+                english_source = english_source[:-len(suffix)] + completion
         for marker in ORIGINAL_TRAILING_CUTS_BY_DATE.get(issue_date, ()):
             marker_position = english_source.find(marker)
             if marker_position >= 0:
@@ -4766,6 +4825,8 @@ def extract_paragraphs(raw: str, issue_date: str = "", path: Path | None = None)
             while len(translations) < paragraph_number:
                 translations.append("")
             translations[paragraph_number - 1] = translation
+    for source, replacement in TRANSLATION_REPLACEMENTS_BY_DATE.get(issue_date, {}).items():
+        translations = [translation.replace(source, replacement) for translation in translations]
     if len(translations) < len(originals):
         analysis_start = next(
             (position for position in (full_raw.find(marker) for marker in ANALYSIS_HEADINGS) if position >= 0),

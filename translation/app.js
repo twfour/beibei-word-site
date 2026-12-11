@@ -1,3 +1,154 @@
+const december10Exercises = [
+  {
+    chinese: "特斯拉和SpaceX终止了合并谈判，因为它们无法就各自的价值达成一致。",
+    answer: "Tesla and SpaceX ended their merger talks because they could not agree on how much each company was worth.",
+    core: "agree on",
+    meaning: "就……达成一致",
+    vocabulary: [
+      { word: "merger", ipa: "/ˈmɜːrdʒər/", meaning: "合并" },
+      { word: "agree", ipa: "/əˈɡriː/", meaning: "同意；达成一致" },
+      { word: "worth", ipa: "/wɜːrθ/", meaning: "值……钱的" }
+    ],
+    keywords: "特斯拉和SpaceX Tesla and SpaceX · 终止合并谈判 ended their merger talks · 因为 because · 无法达成一致 could not agree · 各自值多少 how much each company was worth",
+    frame: "... ended ... because they could not agree on how much ... was worth.",
+    note: "because 引出原因状语从句；how much 引出 agree on 的间接疑问从句。",
+    analysis: "主句是 Tesla and SpaceX + ended + their merger talks。because 后是原因，其中 how much each company was worth 说明双方不能达成一致的具体内容。",
+    syntaxDiagram: { label: "句子结构图", note: "主句 + because 原因从句，内嵌 how much 从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Tesla and SpaceX", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "ended", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "their merger talks", kind: "noun" }] }
+    ], branches: [{ kind: "embedded", label: "because · 原因状语从句", relation: "解释谈判终止原因", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "they", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "could not agree on", kind: "verb" }] },
+      { type: "object", mark: "O", label: "how much 从句", tokens: [{ text: "how much each company was worth", kind: "link" }] }
+    ] }] },
+    grammarLinks: [{ label: "状语从句", href: "/grammar/chapter-12.html#adverbial" }, { label: "名词性从句", href: "/grammar/chapter-12.html#noun-clause" }],
+    source: "Tesla and SpaceX ended merger discussions because they couldn’t come to terms. The only sticking point ... was how much each company was worth."
+  },
+  {
+    chinese: "特斯拉和SpaceX的市盈率非常高，尽管它们已经成立了二十多年。",
+    answer: "Tesla and SpaceX trade at very high multiples although they are more than twenty years old.",
+    core: "although ...",
+    meaning: "尽管……",
+    vocabulary: [
+      { word: "trade", ipa: "/treɪd/", meaning: "以某价格交易" },
+      { word: "multiple", ipa: "/ˈmʌltɪpəl/", meaning: "估值倍数" },
+      { word: "although", ipa: "/ɔːlˈðoʊ/", meaning: "尽管" }
+    ],
+    keywords: "特斯拉和SpaceX Tesla and SpaceX · 以很高的倍数交易 trade at very high multiples · 尽管 although · 成立二十多年 more than twenty years old",
+    frame: "... trade at ... although they are ...",
+    note: "although 引出让步状语从句，强调“企业已经成熟”与“估值仍极高”的反差。",
+    analysis: "主句用 Tesla and SpaceX + trade + at very high multiples。although 从句中 they 指两家公司，are 是系动词。",
+    syntaxDiagram: { label: "句子结构图", note: "主句 + although 让步状语从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Tesla and SpaceX", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "trade", kind: "verb" }] },
+      { type: "object", mark: "A", label: "估值水平", tokens: [{ text: "at very high multiples", kind: "marker" }] }
+    ], branches: [{ kind: "embedded", label: "although · 让步状语从句", relation: "表示反差", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "they", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "系动词", tokens: [{ text: "are", kind: "verb" }] },
+      { type: "object", mark: "C", label: "表语", tokens: [{ text: "more than twenty years old", kind: "marker" }] }
+    ] }] },
+    grammarLinks: [{ label: "让步状语从句", href: "/grammar/chapter-12.html#adverbial" }],
+    source: "Tesla trades at about 250 times its estimated net income ... SpaceX trades closer to 300 times ... Tesla and SpaceX are huge companies a couple of decades old."
+  },
+  {
+    chinese: "作者估计，特斯拉的四项主要业务合计约值5000亿美元。",
+    answer: "The writer estimates that Tesla's four main businesses are worth about $500 billion together.",
+    core: "be worth",
+    meaning: "价值为……",
+    vocabulary: [
+      { word: "estimate", ipa: "/ˈestəmeɪt/", meaning: "估计" },
+      { word: "business", ipa: "/ˈbɪznəs/", meaning: "业务" },
+      { word: "billion", ipa: "/ˈbɪljən/", meaning: "十亿" }
+    ],
+    keywords: "作者 the writer · 估计 estimates · 特斯拉的四项主要业务 Tesla's four main businesses · 合计 together · 约值5000亿美元 are worth about $500 billion",
+    frame: "The writer estimates that ... are worth ... together.",
+    note: "that 引出 estimates 的宾语从句；be worth + 金额表示“价值为……”。",
+    analysis: "主句只有 The writer + estimates。that 后的宾语从句是 businesses + are worth + $500 billion。",
+    syntaxDiagram: { label: "句子结构图", note: "主句内嵌 that 宾语从句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "The writer", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "estimates", kind: "verb" }] }
+    ], branches: [{ kind: "embedded", label: "that · 宾语从句", relation: "说明估值结果", parts: [
+      { type: "subject", mark: "S", label: "从句主语", tokens: [{ text: "Tesla's four main businesses", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "系动词", tokens: [{ text: "are worth", kind: "verb" }] },
+      { type: "object", mark: "C", label: "价值", tokens: [{ text: "about $500 billion together", kind: "marker" }] }
+    ] }] },
+    grammarLinks: [{ label: "宾语从句", href: "/grammar/chapter-12.html#noun-clause" }, { label: "主系表", href: "/grammar/chapter-09.html#five" }],
+    source: "I calculate that Tesla’s four main businesses are together worth about a half trillion dollars."
+  },
+  {
+    chinese: "市场给特斯拉和SpaceX各自约1万亿美元的马斯克溢价。",
+    answer: "The market gives Tesla and SpaceX about $1 trillion each in Musk premium.",
+    core: "give ... each",
+    meaning: "给……各自……",
+    vocabulary: [
+      { word: "market", ipa: "/ˈmɑːrkɪt/", meaning: "市场" },
+      { word: "trillion", ipa: "/ˈtrɪljən/", meaning: "万亿" },
+      { word: "premium", ipa: "/ˈpriːmiəm/", meaning: "溢价" }
+    ],
+    keywords: "市场 the market · 给 gives · 特斯拉和SpaceX Tesla and SpaceX · 各自约1万亿美元 about $1 trillion each · 马斯克溢价 in Musk premium",
+    frame: "The market gives ... about ... each in ...",
+    note: "give 后先放间接宾语 Tesla and SpaceX，再放金额；each 表示两家各自获得同样的溢价。",
+    analysis: "句子是简单的 SVOO：The market（S）+ gives（V）+ Tesla and SpaceX（间接 O）+ about $1 trillion（直接 O）。",
+    syntaxDiagram: { label: "句子结构图", note: "SVOO + each 分配关系", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "The market", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "gives", kind: "verb" }] },
+      { type: "object", mark: "O₁", label: "间接宾语", tokens: [{ text: "Tesla and SpaceX", kind: "noun" }] },
+      { type: "object", mark: "O₂", label: "直接宾语", tokens: [{ text: "about $1 trillion each in Musk premium", kind: "marker" }] }
+    ] },
+    grammarLinks: [{ label: "双宾语", href: "/grammar/chapter-09.html#double-object" }],
+    source: "The market is awarding Tesla and SpaceX about a trillion dollars each in Musk premium."
+  },
+  {
+    chinese: "如果两家公司合并，马斯克不会因此产生两倍的成功创意。",
+    answer: "If the two companies combine, Musk will not produce twice as many successful ideas.",
+    core: "twice as many",
+    meaning: "两倍数量的……",
+    vocabulary: [
+      { word: "combine", ipa: "/kəmˈbaɪn/", meaning: "合并；结合" },
+      { word: "produce", ipa: "/prəˈduːs/", meaning: "产生" },
+      { word: "successful", ipa: "/səkˈsesfəl/", meaning: "成功的" }
+    ],
+    keywords: "如果 if · 两家公司 the two companies · 合并 combine · 马斯克 Musk · 不会产生 will not produce · 两倍的成功创意 twice as many successful ideas",
+    frame: "If ... combine, ... will not produce twice as many ...",
+    note: "真实条件句中，if 从句用一般现在时，主句用 will；twice as many 后接可数名词复数。",
+    analysis: "if 从句先给出合并条件，主句用 Musk + will not produce + ideas 表达结果。",
+    syntaxDiagram: { label: "句子结构图", note: "if 条件状语从句 + 主句", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Musk", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "will not produce", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "twice as many successful ideas", kind: "noun" }] }
+    ], branches: [{ kind: "embedded", label: "if · 条件状语从句", relation: "设定合并条件", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "the two companies", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "combine", kind: "verb" }] }
+    ] }] },
+    grammarLinks: [{ label: "条件状语从句", href: "/grammar/chapter-12.html#adverbial" }, { label: "倍数表达", href: "/grammar/chapter-13.html#comparison" }],
+    source: "Yet how does he double his successful ideas if the companies combine? It seems that he won’t."
+  },
+  {
+    chinese: "投资者通常通过把伯克希尔的各项资产相加来评估它的价值。",
+    answer: "Investors usually valued Berkshire Hathaway by adding up its different assets.",
+    core: "by doing",
+    meaning: "通过做……",
+    vocabulary: [
+      { word: "investor", ipa: "/ɪnˈvestər/", meaning: "投资者" },
+      { word: "value", ipa: "/ˈvæljuː/", meaning: "评估……的价值" },
+      { word: "asset", ipa: "/ˈæset/", meaning: "资产" }
+    ],
+    keywords: "投资者 investors · 通常 usually · 评估伯克希尔 valued Berkshire Hathaway · 通过 by · 把不同资产相加 adding up its different assets",
+    frame: "Investors usually valued ... by adding up ...",
+    note: "by + 动名词说明做事的方式；add up 表示“把……加起来”。",
+    analysis: "主干是 Investors + valued + Berkshire Hathaway。by adding up... 作方式状语，回答“怎样评估”。",
+    syntaxDiagram: { label: "句子结构图", note: "SVO + by doing 方式状语", parts: [
+      { type: "subject", mark: "S", label: "主语", tokens: [{ text: "Investors", kind: "noun" }] },
+      { type: "verb", mark: "V", label: "谓语", tokens: [{ text: "usually valued", kind: "verb" }] },
+      { type: "object", mark: "O", label: "宾语", tokens: [{ text: "Berkshire Hathaway", kind: "noun" }] },
+      { type: "object", mark: "A", label: "方式", tokens: [{ text: "by adding up its different assets", kind: "marker" }] }
+    ] },
+    grammarLinks: [{ label: "介词短语", href: "/grammar/chapter-06.html#phrase" }, { label: "动名词", href: "/grammar/chapter-14.html#gerund" }],
+    source: "Investors usually valued his company by more or less adding up its parts: the cash, the shares in Apple, See’s Candies, GEICO and so on."
+  }
+];
+
 const december9Exercises = [
   {
     chinese: "曼焦内在致法官的信中说自己不是英雄，但一些人仍在追捧他。",
@@ -3368,6 +3519,14 @@ const november13Exercises = [
 ];
 
 const translationProcesses = {
+  "20261210": [
+    { grammar: "because 引出原因状语从句；how much 引出间接疑问从句。", words: "merger（合并）、agree on（就……达成一致）、worth（值……钱）。", order: "先写谁终止了什么，再用 because 写谈不拢的估值问题。" },
+    { grammar: "although 引出让步状语从句，trade at 后接估值倍数。", words: "trade（以某价格交易）、multiple（估值倍数）、although（尽管）。", order: "先写估值很高，再用 although 补出企业已经成熟的反差。" },
+    { grammar: "estimate 后接 that 宾语从句；be worth + 金额表示价值。", words: "estimate（估计）、business（业务）、billion（十亿）。", order: "先写作者的估计动作，再在 that 从句中写具体价值。" },
+    { grammar: "give 可接间接宾语和直接宾语；each 强调分别获得。", words: "market（市场）、trillion（万亿）、premium（溢价）。", order: "先写市场给谁，再写各自获得多少溢价。" },
+    { grammar: "真实条件句用 if + 一般现在时，主句用 will；twice as many 修饰可数名词复数。", words: "combine（合并）、produce（产生）、successful（成功的）。", order: "先用 if 写合并条件，再写马斯克的创意不会翻倍。" },
+    { grammar: "by + 动名词作方式状语；add up 表示把多项内容加起来。", words: "investor（投资者）、value（评估价值）、asset（资产）。", order: "先写投资者评估伯克希尔，再用 by doing 写评估方法。" }
+  ],
   "20261209": [
     { grammar: "say 后接 that 宾语从句；but 连接说话者自我定位与公众追捧两个相反信息。", words: "judge（法官）、hero（英雄）、praise（追捧）。", order: "先写曼焦内说了什么，再用 but 转向一些人的反应。" },
     { grammar: "have donated 是现在完成时；donate A to B 表示把A捐给B。", words: "contributor（捐款者）、donate（捐赠）、defence fund（辩护基金）。", order: "先写捐款者数量，再写累计金额和捐款去向。" },
@@ -4488,6 +4647,15 @@ const november3Exercises = [
 
 const issues = [
   {
+    date: "20261210",
+    displayDate: "2026.12.10",
+    title: "两巨头谈崩，<br>马斯克溢价难叠加",
+    optionTitle: "两巨头谈崩，马斯克溢价难叠加",
+    summary: "用6句话理解特斯拉与SpaceX合并为何卡在估值、“马斯克溢价”如何构成，以及伯克希尔为何成为对照。",
+    storageKey: "beibei-translation-20261210-v1",
+    exercises: december10Exercises
+  },
+  {
     date: "20261209",
     displayDate: "2026.12.09",
     title: "曼焦内忏悔，<br>追捧仍未散去",
@@ -4778,6 +4946,11 @@ const issues = [
 ];
 
 const coreExamples = {
+  "agree on": { sentence: "The two teams agreed on a new plan.", translation: "两个团队就新计划达成了一致。" },
+  "although ...": { sentence: "Although the task was difficult, Mia finished it.", translation: "尽管任务很难，米娅还是完成了。" },
+  "be worth": { sentence: "This old coin is worth a lot of money.", translation: "这枚古币很值钱。" },
+  "give ... each": { sentence: "The teacher gave us two books each.", translation: "老师给我们每人两本书。" },
+  "twice as many": { sentence: "This room has twice as many chairs as that one.", translation: "这个房间的椅子是那个房间的两倍。" },
   "say that": { sentence: "Mia said that she needed more time.", translation: "米娅说她需要更多时间。" },
   "donate ... to ...": { sentence: "Our class donated books to the village school.", translation: "我们班向那所乡村学校捐了书。" },
   "force ... to ...": { sentence: "The heavy rain forced us to stay indoors.", translation: "大雨迫使我们留在室内。" },
