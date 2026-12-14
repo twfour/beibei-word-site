@@ -4681,6 +4681,9 @@ LAYOUT_TRANSLATION_PARAGRAPHS: dict[str, set[int]] = {
     "20261208": set(range(1, 100)),
     "20261209": set(range(1, 100)),
     "20261210": set(range(1, 100)),
+    "20261211": set(range(1, 100)),
+    "20261212": set(range(1, 100)),
+    "20261214": set(range(1, 100)),
 }
 
 # Some handouts combine two articles and restart Para. numbering in the

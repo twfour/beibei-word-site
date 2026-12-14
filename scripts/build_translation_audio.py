@@ -53,6 +53,21 @@ def exercises_by_date(source: str) -> dict[str, list[dict[str, object]]]:
                 "answer": json.loads(answer_match.group(1)),
                 "words": words,
             })
+        # Newer daily sets use a compact makeDailyExercise(...) helper.  Keep
+        # audio generation compatible with both the older object form and the
+        # compact form so every daily issue gets the same sentence/word audio.
+        if not exercises:
+            for line in body.splitlines():
+                if "makeDailyExercise(" not in line:
+                    continue
+                values = re.findall(r'"((?:\\.|[^"\\])*)"', line)
+                if len(values) < 4:
+                    continue
+                words = re.findall(r'word:\s*"((?:\\.|[^"\\])*)"', line)
+                exercises.append({
+                    "answer": json.loads('"' + values[1] + '"'),
+                    "words": [json.loads('"' + word + '"') for word in words],
+                })
         blocks[name] = exercises
 
     result: dict[str, list[dict[str, object]]] = {}

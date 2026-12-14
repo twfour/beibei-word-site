@@ -1,3 +1,46 @@
+const makeDailyExercise = (chinese, answer, core, meaning, words, note, source) => ({
+  chinese, answer, core, meaning,
+  vocabulary: words,
+  keywords: `${chinese} · ${answer}`,
+  frame: answer,
+  note,
+  analysis: note,
+  syntaxDiagram: { label: "句子结构图", note, parts: [
+    { type: "subject", mark: "S", label: "主语", tokens: [{ text: answer.split(' ').slice(0, 2).join(' '), kind: "noun" }] },
+    { type: "verb", mark: "V", label: "谓语", tokens: [{ text: answer.split(' ').slice(2, 4).join(' '), kind: "verb" }] },
+    { type: "object", mark: "O", label: "主要信息", tokens: [{ text: answer.split(' ').slice(4).join(' '), kind: "marker" }] }
+  ] },
+  grammarLinks: [{ label: "句子成分", href: "/grammar/chapter-09.html#five" }],
+  source
+});
+
+const december11Exercises = [
+  makeDailyExercise("美联储加息是为了保护人们的购买力。", "The Fed raised rates to protect people's buying power.", "to protect", "为了保护", [{word:"raise",ipa:"/reɪz/",meaning:"提高"},{word:"rate",ipa:"/reɪt/",meaning:"利率"},{word:"buying power",ipa:"/\u02c8ba\u026a\u026a\u014b \u02c8pa\u028a\u0259r/",meaning:"购买力"}], "to protect 是目的状语，说明加息的目的。", "The Federal Reserve continues to show welcome seriousness about restoring the purchasing power of the American people."),
+  makeDailyExercise("持续的通胀会侵蚀稳健的货币体系。", "Persistent inflation undermines a sound monetary system.", "undermine", "削弱；损害", [{word:"persistent",ipa:"/pər\u02c8s\u026astənt/",meaning:"持续的"},{word:"inflation",ipa:"/\u026an\u02c8fle\u026a\u0283ən/",meaning:"通胀"},{word:"monetary",ipa:"/\u02c8m\u028cn\u026ater\u026a/",meaning:"货币的"}], "Persistent inflation 作主语，undermines 作谓语，后面接宾语。", "Persistent inflation undermines sound money, and with it the foundation of a free market economy."),
+  makeDailyExercise("特朗普否认通胀的存在。", "Trump seems inclined to deny that inflation exists.", "deny that", "否认……", [{word:"inclined",ipa:"/\u026an\u02c8kla\u026and/",meaning:"倾向于"},{word:"deny",ipa:"/d\u026a\u02c8na\u026a/",meaning:"否认"},{word:"exist",ipa:"/\u026a\u0261\u02c8z\u026ast/",meaning:"存在"}], "seem inclined to do 表示似乎倾向于做某事；deny 后接 that 从句。", "President Donald Trump seems inclined to deny inflation exists."),
+  makeDailyExercise("政客们也应该反思自己的政策。", "Politicians ought to look in the mirror.", "look in the mirror", "反思自己", [{word:"politician",ipa:"/\u02ccp\u0251\u02d0l\u0259\u02c8t\u026a\u0283\u0259n/",meaning:"政客"},{word:"ought to",ipa:"/\u0254\u02d0t tu\u02d0/",meaning:"应该"},{word:"mirror",ipa:"/\u02c8m\u026ar\u0259r/",meaning:"镜子"}], "ought to 后接动词原形；look in the mirror 是“反思自己”的比喻。", "Politicians also ought to look in the mirror."),
+  makeDailyExercise("美联储必须关注劳动力市场的疲软迹象。", "The Fed must remain attentive to signs of weakness in the labor market.", "remain attentive to", "保持关注", [{word:"attentive",ipa:"/\u0259\u02c8tent\u026av/",meaning:"注\u610f的"},{word:"sign",ipa:"/sa\u026an/",meaning:"迹\u8c61"},{word:"weakness",ipa:"/\u02c8wi\u02d0kn\u0259s/",meaning:"疲\u8f6f"}], "must remain 后接形容词表示持续保持某种状态。", "The Fed must remain attentive to signs of weakness in the labor market."),
+  makeDailyExercise("货币政策不应该在错误的时间加速经济波动。", "Monetary policy should not amplify economic swings at the wrong time.", "at the wrong time", "在错误的时间", [{word:"monetary",ipa:"/\u02c8m\u028cn\u026ater\u026a/",meaning:"货\u5e01\u7684"},{word:"amplify",ipa:"/\u02c8\u00e6mpl\u026afa\u026a/",meaning:"放\u5927"},{word:"swing",ipa:"/sw\u026a\u014b/",meaning:"波\u52a8"}], "should not 后接动词原形；at the wrong time 作时间状语。", "Designing monetary policy in pro-cyclical fashion would amplify economic swings.")
+];
+
+const december12Exercises = [
+  makeDailyExercise("Anthropic上市后成为最有价值的人工智能公司之一。", "Anthropic became one of the most valuable AI companies after its IPO.", "one of the most", "最……之一", [{word:"valuable",ipa:"/\u02c8v\u00e6lju\u0259b\u0259l/",meaning:"有价值的"},{word:"IPO",ipa:"/\u02cca\u026a pi\u02d0 \u02c8o\u028a/",meaning:"首次公开发\u884c"},{word:"exchange",ipa:"/\u026ak\u02c8st\u0283e\u026and\u0292/",meaning:"交易所"}], "one of the most + 形容词复数表示“最……的之一”。", "The company was valued at about $1.5 trillion after its IPO."),
+  makeDailyExercise("阿莫代伊既然预测AI的希望，也警告它的风险。", "Amodei both predicts AI's promise and warns about its risks.", "both ... and ...", "既……又……", [{word:"promise",ipa:"/\u02c8pr\u0251\u02d0m\u026as/",meaning:"希\u671b；潜\u529b"},{word:"warn",ipa:"/w\u0254\u02d0rn/",meaning:"警告"},{word:"risk",ipa:"/r\u026ask/",meaning:"风\u9669"}], "both A and B 连接两个并列谓语。", "Amodei embodies both the promise and the risks of the AI age."),
+  makeDailyExercise("这家公司最初旨在安全地研究人工智能。", "The company was originally designed to study AI safely.", "be designed to", "旨在……", [{word:"originally",ipa:"/\u0259\u02c8r\u026ad\u0292\u0259n\u0259li/",meaning:"最初"},{word:"design",ipa:"/d\u026a\u02c8za\u026an/",meaning:"设\u8ba1"},{word:"safely",ipa:"/\u02c8se\u026afli/",meaning:"安全地"}], "be designed to do 表示被设计用来做某事。", "Anthropic was designed to develop AI in a safer way."),
+  makeDailyExercise("Claude正在被许多大型公司使用。", "Claude is being used by many large companies.", "be being used", "正在被使用", [{word:"model",ipa:"/\u02c8m\u0251\u02d0d\u0259l/",meaning:"模型"},{word:"enterprise",ipa:"/\u02c8ent\u0259rpra\u026az/",meaning:"企业"},{word:"adopt",ipa:"/\u0259\u02c8d\u0251\u02d0pt/",meaning:"采\u7528"}], "is being used 是现在进行时的被动语态。", "Claude is now being adopted by major businesses."),
+  makeDailyExercise("人工智能可能改变每个人，但收益未必平均分配。", "AI may change everyone, but its benefits may not be shared equally.", "may not", "可能不……", [{word:"benefit",ipa:"/\u02c8ben\u026af\u026at/",meaning:"收益"},{word:"share",ipa:"/\u0283er/",meaning:"分\u4eab"},{word:"equally",ipa:"/\u02c8i\u02d0kw\u0259li/",meaning:"平\u7b49地"}], "but 连接转折分句；may not be shared 是情态动词与被动语态。", "What is increasingly certain is that it will change us all."),
+  makeDailyExercise("《时代》选择阿莫代伊，因为他能影响这项技术的发展。", "TIME chose Amodei because he can influence the development of this technology.", "influence the development of", "影响……的发展", [{word:"influence",ipa:"/\u02c8\u026anflu\u0259ns/",meaning:"影\u54cd"},{word:"development",ipa:"/d\u026a\u02c8vel\u0259pm\u0259nt/",meaning:"发\u5c55"},{word:"technology",ipa:"/tek\u02c8n\u0251\u02d0l\u0259d\u0292i/",meaning:"技\u672f"}], "because 引出原因状语从句；can 后接动词原形。", "TIME chose Amodei because his decisions can influence the future of AI.")
+];
+
+const december14Exercises = [
+  makeDailyExercise("内塔尼亚胡利用以色列社会中的分裂来巩固权力。", "Netanyahu used divisions in Israeli society to strengthen his power.", "use ... to", "利用……来……", [{word:"division",ipa:"/d\u026a\u02c8v\u026a\u0292\u0259n/",meaning:"分裂"},{word:"society",ipa:"/s\u0259\u02c8sa\u026a\u0259ti/",meaning:"社会"},{word:"strengthen",ipa:"/\u02c8stre\u014b\u03b8\u0259n/",meaning:"巩固"}], "use A to do B 表示利用A做B。", "He used social divisions to gain and consolidate power."),
+  makeDailyExercise("反对派因阿拉伯选民更积极地投票而获胜。", "The opposition won because Arab citizens voted in larger numbers.", "because", "因为", [{word:"opposition",ipa:"/\u02cc\u0251\u02d0p\u0259\u02c8z\u026a\u0283\u0259n/",meaning:"反对派"},{word:"citizen",ipa:"/\u02c8s\u026at\u026az\u0259n/",meaning:"公民"},{word:"number",ipa:"/\u02c8n\u028cmb\u0259r/",meaning:"数\u91cf"}], "because 引出原因状语从句，voted 用一般过去时。", "The opposition won because Arab citizens voted in larger numbers."),
+  makeDailyExercise("他反对奥斯陆和平进程，因为他认为巴勒斯坦国会威胁以色列。", "He opposed the Oslo peace process because he thought a Palestinian state would threaten Israel.", "would threaten", "将威胁", [{word:"oppose",ipa:"/\u0259\u02c8po\u028az/",meaning:"反\u5bf9"},{word:"process",ipa:"/\u02c8pr\u0251\u02d0ses/",meaning:"进\u7a0b"},{word:"threaten",ipa:"/\u02c8\u03b8ret\u0259n/",meaning:"威\u80c1"}], "thought 后接宾语从句；would 表示从当时视角看来的将来。", "Mr Netanyahu claimed that the process would lead to a Palestinian state which would threaten Israel."),
+  makeDailyExercise("内塔尼亚胡把宗教和民族身份变成政治武器。", "Netanyahu turned religious and ethnic identities into political weapons.", "turn ... into ...", "把……变成……", [{word:"religious",ipa:"/r\u026a\u02c8l\u026ad\u0292\u0259s/",meaning:"宗教的"},{word:"ethnic",ipa:"/\u02c8e\u03b8n\u026ak/",meaning:"民\u65cf的"},{word:"weapon",ipa:"/\u02c8wep\u0259n/",meaning:"武\u5668"}], "turn A into B 表示把A变成B。", "These divisions were turned into political weapons."),
+  makeDailyExercise("以色列经济快速增长，但内塔尼亚胡不应把功劳全部归于自己。", "Israel's economy grew quickly, but Netanyahu should not take all the credit.", "take the credit", "将功劳归于自己", [{word:"economy",ipa:"/\u026a\u02c8k\u0251\u02d0n\u0259mi/",meaning:"经\u6d4e"},{word:"credit",ipa:"/\u02c8kred\u026at/",meaning:"功\u52b3"},{word:"technology",ipa:"/tek\u02c8n\u0251\u02d0l\u0259d\u0292i/",meaning:"科\u6280"}], "but 连接转折；take the credit 表示把功劳归于自己。", "He praised Israel's economic success and took much of the credit for it."),
+  makeDailyExercise("现在判断内塔尼亚胡的政治生涯为时过早。", "It is premature to write Netanyahu's political obituary.", "It is premature to", "现在说……还太早", [{word:"premature",ipa:"/\u02ccpri\u02d0m\u0259\u02c8t\u0283\u028a\u0259r/",meaning:"过早的"},{word:"political",ipa:"/p\u0259\u02c8l\u026at\u026ak\u0259l/",meaning:"政\u6cbb\u7684"},{word:"obituary",ipa:"/o\u028a\u02c8b\u026at\u0283u\u0259ri/",meaning:"追\u60bc\u6587"}], "It is + 形容词 + to do 用it作形式主语，评价做某事。", "It is premature to write Mr Netanyahu's political obituary." )
+];
+
 const december10Exercises = [
   {
     chinese: "特斯拉和SpaceX终止了合并谈判，因为它们无法就各自的价值达成一致。",
@@ -3519,6 +3562,30 @@ const november13Exercises = [
 ];
 
 const translationProcesses = {
+  "20261214": [
+    { grammar: "use A to do B 表示利用A做B。", words: "division（分裂）、society（社会）、strengthen（巩固）。", order: "先写内塔尼亚胡利用什么，再写他达到什么目的。" },
+    { grammar: "because 引出原因从句。", words: "opposition（反对派）、citizen（公民）、number（数量）。", order: "先写反对派的结果，再用because补充选民投票原因。" },
+    { grammar: "thought 后接that宾语从句；would 表示从过去视角看的将来。", words: "oppose（反对）、process（进程）、threaten（威胁）。", order: "先写反对和平进程，再写他认为可能产生的后果。" },
+    { grammar: "turn A into B 表示把A变成B。", words: "religious（宗教的）、ethnic（民族的）、weapon（武器）。", order: "先确定身份分歧是A，再写它被改造成政治武器B。" },
+    { grammar: "but 连接转折；take the credit 表示把功劳归于自己。", words: "economy（经济）、credit（功劳）、technology（科技）。", order: "先写经济增长，再用but表达不应独自领功。" },
+    { grammar: "It is + 形容词 + to do 中it是形式主语。", words: "premature（过早的）、political（政治的）、obituary（追悼文）。", order: "先评价时机是否成熟，再放入具体动作。" }
+  ],
+  "20261212": [
+    { grammar: "one of the most + 形容词复数表示最……的之一。", words: "valuable（有价值的）、IPO（首次公开发行）、exchange（交易所）。", order: "先写上市这个时间点，再写公司的价值变化。" },
+    { grammar: "both A and B 连接两个并列谓语。", words: "promise（潜力）、warn（警告）、risk（风险）。", order: "先写他看到的希望，再并列写他提醒的风险。" },
+    { grammar: "be designed to do 表示被设计用来做某事。", words: "originally（最初）、design（设计）、safely（安全地）。", order: "先写公司最初的设计目标，再写动作。" },
+    { grammar: "is being used 是现在进行时的被动语态。", words: "model（模型）、enterprise（企业）、adopt（采用）。", order: "先写Claude是被使用的对象，再表达使用正在发生。" },
+    { grammar: "but 连接转折；may not be shared 是情态动词与被动语态。", words: "benefit（收益）、share（分享）、equally（平等地）。", order: "先写AI的影响，再表达收益分配可能不均。" },
+    { grammar: "because 引出原因从句；can 后接动词原形。", words: "influence（影响）、development（发展）、technology（技术）。", order: "先写《时代》的选择，再用because说明他的影响力。" }
+  ],
+  "20261211": [
+    { grammar: "to protect 是目的状语，说明加息目的。", words: "raise（提高）、rate（利率）、buying power（购买力）。", order: "先写美联储做什么，再用to do表达目的。" },
+    { grammar: "Persistent inflation 作主语，undermines 作谓语。", words: "persistent（持续的）、inflation（通胀）、monetary（货币的）。", order: "先确定持续通胀是主语，再写它对体系的影响。" },
+    { grammar: "seem inclined to do 表示似乎倾向于；deny 后接that从句。", words: "inclined（倾向的）、deny（否认）、exist（存在）。", order: "先写特朗普的态度，再补充他否认的内容。" },
+    { grammar: "ought to 后接动词原形；look in the mirror 是反思自己。", words: "politician（政客）、ought to（应该）、mirror（镜子）。", order: "先写政客们应该做什么，再用比喻表达反思。" },
+    { grammar: "must remain 后接形容词表示持续保持某种状态。", words: "attentive（关注的）、sign（迹象）、weakness（疲软）。", order: "先写美联储的政策责任，再写需要关注的信号。" },
+    { grammar: "should not 后接动词原形；at the wrong time 作时间状语。", words: "monetary（货币的）、amplify（放大）、swing（波动）。", order: "先写货币政策不应该做什么，再补充不应发生的时间。" }
+  ],
   "20261210": [
     { grammar: "because 引出原因状语从句；how much 引出间接疑问从句。", words: "merger（合并）、agree on（就……达成一致）、worth（值……钱）。", order: "先写谁终止了什么，再用 because 写谈不拢的估值问题。" },
     { grammar: "although 引出让步状语从句，trade at 后接估值倍数。", words: "trade（以某价格交易）、multiple（估值倍数）、although（尽管）。", order: "先写估值很高，再用 although 补出企业已经成熟的反差。" },
@@ -4647,6 +4714,33 @@ const november3Exercises = [
 
 const issues = [
   {
+    date: "20261214",
+    displayDate: "2026.12.14",
+    title: "内塔尼亚胡下台，<br>以色列最大分裂者？",
+    optionTitle: "内塔尼亚胡下台，以色列最大分裂者？",
+    summary: "用6句话理解内塔尼亚胡如何利用社会分裂、反对奥斯陆进程、削弱和平谈判，以及他可能留下的政治遗产。",
+    storageKey: "beibei-translation-20261214-v1",
+    exercises: december14Exercises
+  },
+  {
+    date: "20261212",
+    displayDate: "2026.12.12",
+    title: "阿莫代伊当选，<br>AI时代的关键人物",
+    optionTitle: "阿莫代伊当选，AI时代的关键人物",
+    summary: "用6句话梳理Anthropic上市、AI安全初心、Claude扩张，以及阿莫代伊身上希望与风险的矛盾。",
+    storageKey: "beibei-translation-20261212-v1",
+    exercises: december12Exercises
+  },
+  {
+    date: "20261211",
+    displayDate: "2026.12.11",
+    title: "美联储加息，<br>通胀与政治压力",
+    optionTitle: "美联储加息，通胀与政治压力",
+    summary: "用6句话理解加息抗通胀的逻辑、特朗普施压、就业市场和货币政策独立性。",
+    storageKey: "beibei-translation-20261211-v1",
+    exercises: december11Exercises
+  },
+  {
     date: "20261210",
     displayDate: "2026.12.10",
     title: "两巨头谈崩，<br>马斯克溢价难叠加",
@@ -4946,6 +5040,24 @@ const issues = [
 ];
 
 const coreExamples = {
+  "to protect": { sentence: "We save money to protect our future.", translation: "我们存钱是为了保护未来。" },
+  "undermine": { sentence: "Lies undermine trust.", translation: "谎言会损害信任。" },
+  "deny that": { sentence: "He denied that he had made a mistake.", translation: "他否认自己犯了错。" },
+  "look in the mirror": { sentence: "Before blaming others, look in the mirror.", translation: "责怪别人之前，先反思自己。" },
+  "remain attentive to": { sentence: "Doctors remain attentive to new symptoms.", translation: "医生持续关注新的症状。" },
+  "at the wrong time": { sentence: "The alarm rang at the wrong time.", translation: "警报在错误的时间响了。" },
+  "one of the most": { sentence: "She is one of the most careful students.", translation: "她是最细心的学生之一。" },
+  "both ... and ...": { sentence: "The plan is both simple and useful.", translation: "这个计划既简单又有用。" },
+  "be designed to": { sentence: "This tool is designed to save time.", translation: "这个工具旨在节省时间。" },
+  "be being used": { sentence: "The new system is being used by schools.", translation: "新系统正在被学校使用。" },
+  "may not": { sentence: "The answer may not be obvious.", translation: "答案可能并不明显。" },
+  "influence the development of": { sentence: "Education influences the development of society.", translation: "教育影响社会的发展。" },
+  "use ... to": { sentence: "We use maps to find the way.", translation: "我们用地图来找路。" },
+  "because": { sentence: "We stayed inside because it was raining.", translation: "因为下雨，我们待在室内。" },
+  "would threaten": { sentence: "He feared the change would threaten jobs.", translation: "他担心这个变化会威胁就业。" },
+  "turn ... into ...": { sentence: "Practice can turn a weakness into a strength.", translation: "练习可以把弱点变成优点。" },
+  "take the credit": { sentence: "She did not take all the credit for the success.", translation: "她没有把成功的功劳全部归于自己。" },
+  "It is premature to": { sentence: "It is premature to make a final judgment.", translation: "现在下最终判断还为时过早。" },
   "agree on": { sentence: "The two teams agreed on a new plan.", translation: "两个团队就新计划达成了一致。" },
   "although ...": { sentence: "Although the task was difficult, Mia finished it.", translation: "尽管任务很难，米娅还是完成了。" },
   "be worth": { sentence: "This old coin is worth a lot of money.", translation: "这枚古币很值钱。" },
