@@ -1,17 +1,58 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="第二次月赛代码课堂精读：枚举、数组、方向模拟与单调段统计。"><title>第二次月赛 · 课堂代码精读</title><link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../monthly-contest-2.css"></head><body class="mc-article"><div class="progress" id="progress"></div><header class="hero mc-hero" id="top"><nav class="nav"><a class="brand" href="../">CODE / 编程周刊</a><div class="nav-links"><a href="#bridge">方法地图</a><a href="#cases">四道代码</a><a href="#patterns">解题模式</a><a href="#practice">在线编程</a></div></nav><div class="hero-grid"><div><p class="kicker">CODE WEEKLY · VOL. 007</p><h1>月赛题不贵<br><span>贵在看清过程</span></h1></div><div class="hero-note"><p>第二次月赛 · 代码课堂详解</p><p>从方程的可行解，到补给站和金币的时间轴，再到山路的峰谷分段：每道题都是把题意翻译成状态更新。</p></div></div><div class="stats"><span><b>04</b> 道月赛代码</span><span><b>05</b> 个解题模式</span><span><b>15</b> 页课堂资料</span></div></header><main><section class="section" id="bridge"><div class="section-head"><span>01 / SOLUTION MAP</span><h2>四道题，<br>四种“变量视角”</h2></div><div class="map-grid"><article><b>01</b><span>魔法阵</span><h3>枚举 x<br>反推 y</h3><p>固定一个变量，用等式直接计算另一个，再检查整除和正数。</p></article><article><b>02</b><span>补给物资</span><h3>枚举起点<br>向后模拟</h3><p>每个站点都可作为起点，重置 sum 与 cnt 后重新走一遍。</p></article><article><b>03</b><span>天降金币</span><h3>按秒更新<br>位置</h3><p>字符 W/A/S/D 对应坐标变化，移动后再判断是否拾到金币。</p></article><article class="accent"><b>04</b><span>爬山</span><h3>峰谷分段<br>统计高度</h3><p>用三个相邻海拔识别山峰、山谷，分别累计亲自上下的高度。</p></article></div></section><section class="section mc-flow"><div class="section-head"><span>02 / THINK IN VARIABLES</span><h2>每个变量，<br>都应该有一个角色</h2></div><div class="roles"><div><code>flag</code><strong>是否找到</strong><p>无解时输出 -1，有解时记录状态。</p></div><div><code>sum / cnt</code><strong>累计状态</strong><p>物资重量、金币数、步数都需要边走边更新。</p></div><div><code>last</code><strong>段的起点</strong><p>爬山时保留当前单调段的起点海拔。</p></div></div><div class="warning"><b>三个边界提醒</b><span>整除要先判断余数</span><span>数组下标要和时间对应</span><span>最后一段路线要补算</span></div></section><section class="section" id="cases"><div class="section-head"><span>03 / CLASSROOM CODE</span><h2>课堂四题，<br>从循环读懂意图</h2></div><div class="case-list"><article><b>T1</b><div><span>枚举 + 整除</span><h3>魔法阵</h3><p>枚举 x=1—1000000，用 y=(c-a·x)/b 反推 y，输出所有正整数解。</p></div><em>long long</em></article><article><b>T2</b><div><span>枚举起点 + 贪心式模拟</span><h3>补给物资</h3><p>从每个补给站出发，只要 sum+w[j]≤c 就收集，最后取最大 cnt。</p></div><em>max(res,cnt)</em></article><article><b>T3</b><div><span>方向字符 + 时间轴</span><h3>天降金币</h3><p>按字符一秒一秒更新 x,y，与同一秒的金币坐标比较。</p></div><em>O(k)</em></article><article><b>T4</b><div><span>单调段 + 峰谷</span><h3>爬山</h3><p>三点判断山峰与山谷，不是按相邻差值逐个累加，而是按整段判断缆车。</p></div><em>long long</em></article></div></section><section class="section source-reading" id="source"><div class="section-head"><span>03 / ORIGINAL READING</span><h2>原文课堂详解</h2></div><p class="lead">下面保留课堂资料中的题意、核心思路和易错点，只对标题、代码块和信息层级做了排版优化。</p>
-<article class="lesson-card"><header><b>T1</b><div><span>魔法阵</span><h3>枚举 x，反推 y</h3></div></header><h4>这段代码在做什么？</h4><p>题目给出魔力方程 <code>ax+by=c</code>，要找所有正整数解 <code>(x,y)</code>。代码从小到大枚举 <code>x</code>，再根据 <code>y=(c-a*x)/b</code> 直接算出 <code>y</code>。只有 <code>(c-a*x)%b==0</code> 且 <code>y&gt;=1</code> 时，这一组才是合法答案。</p><h4>核心思路</h4><ol><li>枚举 <code>x=1</code> 到 <code>1000000</code>。</li><li>用取余判断 <code>y</code> 是否为整数。</li><li>判断 <code>y</code> 是否为正整数并输出。</li><li>用 <code>flag</code> 记录是否找到过解，无解输出 <code>-1</code>。</li></ol><pre><code>if((c-a*x)%b==0){
-    int y=(c-a*x)/b;
-    if(y&gt;=1) cout&lt;&lt;x&lt;&lt;" "&lt;&lt;y&lt;&lt;"\n";
-}</code></pre><div class="pitfall"><b>易错点</b><span>忘记判断整除</span><span>输出 y=0 或负数</span><span>a*x 可能较大，要用 long long</span></div></article>
-<article class="lesson-card"><header><b>T2</b><div><span>补给物资</span><h3>枚举起点，模拟收集</h3></div></header><h4>核心思路</h4><p>有 <code>n</code> 个补给站，背包容量是 <code>c</code>。可以从任意站点出发并向后走。枚举每个起点，重置 <code>sum</code> 与 <code>cnt</code>，如果 <code>sum+w[j]&lt;=c</code> 就收集，最后取所有起点中最大的 <code>cnt</code>。</p><h4>关键语句</h4><pre><code>for(int i=1;i&lt;=n;i++){
-    int cnt=0,sum=0;
-    for(int j=i;j&lt;=n;j++){
-        if(sum+w[j]&lt;=c){ cnt++; sum+=w[j]; }
+<article class="lesson-card"><header><b>T1</b><div><span>魔法阵</span><h3>枚举 x，反推 y</h3></div></header><h4>完整代码</h4><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+int main(){
+    long long a, b, c, flag = 0;
+    cin &gt;&gt; a &gt;&gt; b &gt;&gt; c;
+    for(int x = 1; x &lt;= 1000000; x++){
+        if((c - a * x) % b == 0){
+            int y = (c - a * x) / b;
+            if(y &gt;= 1){
+                cout &lt;&lt; x &lt;&lt; " " &lt;&lt; y &lt;&lt; "\n";
+                flag = 1;
+            }
+        }
     }
-    res=max(res,cnt);
-}</code></pre><div class="pitfall"><b>易错点</b><span>每个起点都要重新初始化</span><span>容量刚好等于 c 也可以装下</span><span>不能只从第一个站点出发</span></div></article>
-<article class="lesson-card"><header><b>T3</b><div><span>天降金币</span><h3>方向字符与时间轴</h3></div></header><h4>核心思路</h4><p>哪吒初始在 <code>(1,1)</code>。每秒根据 <code>W/A/S/D</code> 更新坐标，移动后与当秒金币坐标比较；<code>O</code> 不进入分支，位置保持不变。每个字符只处理一次，时间复杂度是 <code>O(k)</code>。</p><div class="pitfall"><b>易错点</b><span>先移动，再判断是否捡到金币</span><span>上下改变 x，左右改变 y</span><span>第 i 个字符对应第 i 个金币坐标</span></div></article>
-<article class="lesson-card"><header><b>T4</b><div><span>爬山</span><h3>峰谷分段，统计亲自上下的高度</h3></div></header><h4>完整代码</h4><pre><code>#include &lt;bits/stdc++.h&gt;
+    if(flag == 0) cout &lt;&lt; -1;
+    return 0;
+}</code></pre><h4>这段代码在做什么？</h4><p>题目给出魔力方程 <code>ax+by=c</code>，其中 <code>a、b、c</code> 已知，要求找到所有满足条件的正整数解 <code>(x,y)</code>，并且 <code>x</code>、<code>y</code> 不能超过 1000000。代码从小到大枚举 <code>x</code>，通过 <code>by=c-a*x</code> 反推出 <code>y=(c-a*x)/b</code>。</p><h4>核心思路</h4><ol><li>确定枚举对象：枚举正整数 <code>x</code>。</li><li>明确范围：<code>x</code> 从 1 到 1000000。</li><li>筛选答案：先判断 <code>c-a*x</code> 能否被 <code>b</code> 整除，再判断算出的 <code>y</code> 是否至少为 1。</li><li>用 <code>flag</code> 记录是否找到过解，全部试完仍无解时输出 -1。</li></ol><h4>关键语句讲解</h4><div class="explain-grid"><p><code>long long a,b,c</code>：防止 <code>a*x</code> 的乘法结果过大。</p><p><code>(c-a*x)%b==0</code>：只有整除时，<code>y</code> 才是整数。</p><p><code>for(int x=1;x&lt;=1000000;x++)</code>：保证按 <code>x</code> 从小到大输出。</p><p><code>if(flag==0) cout&lt;&lt;-1</code>：统一处理无解情况。</p></div><div class="pitfall"><b>容易出错的点</b><span>忘记判断整除</span><span>忘记判断 y≥1</span><span>变量类型不够大</span><span>输出顺序写错</span></div></article><article class="lesson-card"><header><b>T2</b><div><span>补给物资</span><h3>枚举起点，模拟收集</h3></div></header><h4>完整代码</h4><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+int main(){
+    int w[1010] = {}, n, c;
+    cin &gt;&gt; n &gt;&gt; c;
+    for(int i = 1; i &lt;= n; i++) cin &gt;&gt; w[i];
+    int res = 0;
+    for(int i = 1; i &lt;= n; i++){
+        int cnt = 0, sum = 0;
+        for(int j = i; j &lt;= n; j++){
+            if(sum + w[j] &lt;= c){
+                cnt++;
+                sum += w[j];
+            }
+        }
+        res = max(res, cnt);
+    }
+    cout &lt;&lt; res;
+    return 0;
+}</code></pre><h4>这段代码在做什么？</h4><p>有 <code>n</code> 个补给站，每个站点有一定重量的物资，背包容量是 <code>c</code>。探险家可以从任意一个补给站出发，沿路线向后走；到达站点时，如果当前总重量加上该站物资不超过 <code>c</code>，就收集它。目标是找出最多能收集多少个站点。</p><h4>核心思路</h4><ol><li>用数组 <code>w</code> 保存每个补给站的物资重量。</li><li>外层循环枚举出发点 <code>i</code>。</li><li>每个起点都重新令 <code>sum=0、cnt=0</code>，从 <code>i</code> 向后模拟。</li><li>若 <code>sum+w[j]&lt;=c</code>，就收集并更新重量和数量。</li><li>用 <code>res=max(res,cnt)</code> 保留所有起点中的最大值。</li></ol><h4>关键语句讲解</h4><div class="explain-grid"><p><code>int w[1010]</code>：题目中 <code>n≤1000</code>，数组开到 1010。</p><p><code>int cnt=0,sum=0</code>：换起点后必须重新统计。</p><p><code>sum+w[j]&lt;=c</code>：刚好等于容量也允许收集，不能写成 <code>&lt;c</code>。</p><p><code>res=max(res,cnt)</code>：输出所有起点中最大的收集数量。</p></div><div class="pitfall"><b>容易出错的点</b><span>只从第一个补给站出发</span><span>忘记重置 sum 和 cnt</span><span>容量判断写成 &lt; c</span><span>输出某次 cnt 而不是 res</span></div></article><article class="lesson-card"><header><b>T3</b><div><span>天降金币</span><h3>方向字符与时间轴</h3></div></header><h4>完整代码</h4><pre><code>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+int main(){
+    int a[1000010] = {}, b[1000010] = {}, n, m, k;
+    cin &gt;&gt; n &gt;&gt; m &gt;&gt; k;
+    for(int i = 0; i &lt; k; i++) cin &gt;&gt; a[i] &gt;&gt; b[i];
+    string s;
+    cin &gt;&gt; s;
+    int x = 1, y = 1, cnt = 0;
+    for(int i = 0; i &lt; s.size(); i++){
+        if(s[i] == 'W') x--;
+        else if(s[i] == 'A') y--;
+        else if(s[i] == 'S') x++;
+        else if(s[i] == 'D') y++;
+        if(x == a[i] &amp;&amp; y == b[i]) cnt++;
+    }
+    cout &lt;&lt; cnt;
+    return 0;
+}</code></pre><h4>这段代码在做什么？</h4><p>哪吒一开始在矩阵左上角，也就是第 1 行第 1 列。接下来每秒有一枚金币掉落，哪吒按照轨迹字符串移动一步，也可能原地不动。移动后，如果位置刚好等于当秒金币的位置，就能捡到金币。</p><h4>核心思路</h4><ol><li><code>x</code> 表示当前行号，<code>y</code> 表示当前列号，初始为 <code>(1,1)</code>。</li><li>读取第 <code>i</code> 个方向字符并更新一次位置。</li><li>更新后与第 <code>i</code> 个金币坐标比较。</li><li>相同则 <code>cnt++</code>。整个过程只遍历字符串一次，时间复杂度是 <code>O(k)</code>。</li></ol><h4>方向对应关系</h4><div class="explain-grid"><p><code>W</code> 向上：<code>x--</code></p><p><code>A</code> 向左：<code>y--</code></p><p><code>S</code> 向下：<code>x++</code></p><p><code>D</code> 向右：<code>y++</code></p><p><code>O</code> 原地不动：不进入任何分支，坐标保持不变。</p><p><code>if(x==a[i]&amp;&amp;y==b[i])</code>：移动后再判断是否捡到。</p></div><div class="pitfall"><b>容易出错的点</b><span>先移动，再判断金币</span><span>上下改变 x，左右改变 y</span><span>数组下标和时间一一对应</span><span>字符串可能很长，只需一次模拟</span></div></article><article class="lesson-card"><header><b>T4</b><div><span>爬山</span><h3>峰谷分段，统计亲自上下的高度</h3></div></header><h4>完整代码</h4><pre><code>#include &lt;bits/stdc++.h&gt;
 using namespace std;
 const int N = 1e5 + 10;
 long long a[N], n, m;
