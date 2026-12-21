@@ -3215,6 +3215,21 @@ VOCAB_CORRECTIONS: dict[str, dict[str, str]] = {
 }
 
 VOCAB_CORRECTIONS_BY_DATE: dict[str, dict[str, dict[str, str]]] = {
+    "20261215": {
+        "occupant": {
+            "definition": "居住者；占用者；（职位或场所的）占用者",
+        },
+    },
+    "20261216": {
+        "grill": {
+            "definition": "（在审讯中）严厉盘问；烧烤",
+        },
+    },
+    "20261217": {
+        "capture": {
+            "definition": "占据；获得；赢得（市场份额、优势等）",
+        },
+    },
     "20261210": {
         "on the face of": {
             "term": "on the face of it",
@@ -4683,7 +4698,12 @@ LAYOUT_TRANSLATION_PARAGRAPHS: dict[str, set[int]] = {
     "20261210": set(range(1, 100)),
     "20261211": set(range(1, 100)),
     "20261212": set(range(1, 100)),
-    "20261214": set(range(1, 100)),
+"20261214": set(range(1, 100)),
+"20261215": set(range(1, 100)),
+"20261216": set(range(1, 100)),
+"20261217": set(range(1, 100)),
+"20261218": set(range(1, 100)),
+"20261219": set(range(1, 100)),
 }
 
 # Some handouts combine two articles and restart Para. numbering in the

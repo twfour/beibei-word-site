@@ -41,6 +41,51 @@ const december14Exercises = [
   makeDailyExercise("现在判断内塔尼亚胡的政治生涯为时过早。", "It is premature to write Netanyahu's political obituary.", "It is premature to", "现在说……还太早", [{word:"premature",ipa:"/\u02ccpri\u02d0m\u0259\u02c8t\u0283\u028a\u0259r/",meaning:"过早的"},{word:"political",ipa:"/p\u0259\u02c8l\u026at\u026ak\u0259l/",meaning:"政\u6cbb\u7684"},{word:"obituary",ipa:"/o\u028a\u02c8b\u026at\u0283u\u0259ri/",meaning:"追\u60bc\u6587"}], "It is + 形容词 + to do 用it作形式主语，评价做某事。", "It is premature to write Mr Netanyahu's political obituary." )
 ];
 
+const december15Exercises = [
+  makeDailyExercise("婴儿潮一代主导美国政治已经三十多年。", "The baby-boomer generation has dominated American politics for more than thirty years.", "dominate", "主导", [{word:"generation",ipa:"/ˌdʒenəˈreɪʃən/",meaning:"世代"},{word:"dominate",ipa:"/ˈdɑːməneɪt/",meaning:"主导"},{word:"politics",ipa:"/ˈpɑːlətɪks/",meaning:"政治"}], "has dominated 是现在完成时，表示过去开始并持续到现在。", "The baby-boomer generation has dominated American politics for more than thirty years."),
+  makeDailyExercise("千禧一代可能更有希望接掌权力。", "Millennials may now be more likely to take power.", "be likely to", "很可能……", [{word:"millennial",ipa:"/mɪˈleniəl/",meaning:"千禧一代的人"},{word:"likely",ipa:"/ˈlaɪkli/",meaning:"可能的"},{word:"power",ipa:"/ˈpaʊər/",meaning:"权力"}], "may 表示可能，be likely to 表示更有可能做某事。", "Millennials may now be more likely to take power."),
+  makeDailyExercise("如果千禧一代在2028年获胜，X世代可能会被跳过。", "If a millennial wins in 2028, Generation X may be skipped.", "If ... may ...", "如果……可能……", [{word:"win",ipa:"/wɪn/",meaning:"获胜"},{word:"skip",ipa:"/skɪp/",meaning:"跳过"},{word:"transfer",ipa:"/trænsˈfɜːr/",meaning:"交接"}], "真实条件句用if加一般现在时，主句用may表示可能结果。", "If a millennial wins in 2028, Generation X may be skipped."),
+  makeDailyExercise("婴儿潮一代有效地利用电视，而千禧一代学会了使用互联网。", "Boomers used television effectively, while millennials learned to use the internet.", "while", "而；同时", [{word:"effectively",ipa:"/ɪˈfektɪvli/",meaning:"有效地"},{word:"television",ipa:"/ˈtelɪvɪʒən/",meaning:"电视"},{word:"internet",ipa:"/ˈɪntərnet/",meaning:"互联网"}], "while 连接两个对比分句。", "Boomers used television effectively, while millennials learned to use the internet."),
+  makeDailyExercise("现在判断未来会发生什么还为时过早。", "It is still too early to know what will happen.", "It is too early to", "现在还太早，无法……", [{word:"early",ipa:"/ˈɜːrli/",meaning:"早的"},{word:"know",ipa:"/noʊ/",meaning:"知道"},{word:"happen",ipa:"/ˈhæpən/",meaning:"发生"}], "It is + 形容词 + to do 中it是形式主语，what will happen是宾语从句。", "It is still too early to know what will happen."),
+  makeDailyExercise("X世代的政治人物必须找到吸引注意力的方法。", "Generation X politicians must find a way to attract attention.", "find a way to", "找到……的方法", [{word:"politician",ipa:"/ˌpɑːləˈtɪʃən/",meaning:"政治人物"},{word:"attract",ipa:"/əˈtrækt/",meaning:"吸引"},{word:"attention",ipa:"/əˈtenʃən/",meaning:"注意力"}], "find a way to do 表示找到做某事的方法。", "Generation X politicians must find a way to attract attention.")
+];
+
+const december16Exercises = [
+  makeDailyExercise("这场峰会看起来更像是一场以特朗普为中心的表演。", "The event looks more like a performance centred on Trump.", "look more like", "更像是……", [{word:"event",ipa:"/ɪˈvent/",meaning:"活动"},{word:"performance",ipa:"/pərˈfɔːrməns/",meaning:"表演"},{word:"centre",ipa:"/ˈsentər/",meaning:"以……为中心"}], "look more like 后接名词，比较活动的实际性质。", "The event looks more like a performance centred on Trump."),
+  makeDailyExercise("全球领导人真正需要关注的议题可能会得到更少关注。", "Important global issues may receive less attention.", "receive less attention", "得到更少关注", [{word:"global",ipa:"/ˈɡloʊbəl/",meaning:"全球的"},{word:"issue",ipa:"/ˈɪʃuː/",meaning:"议题"},{word:"attention",ipa:"/əˈtenʃən/",meaning:"关注"}], "may receive 表示可能得到，less 修饰不可数名词attention。", "Important global issues may receive less attention."),
+  makeDailyExercise("特朗普希望延长与中国达成的贸易休战。", "Trump wants to extend the trade truce with China.", "want to extend", "希望延长", [{word:"extend",ipa:"/ɪkˈstend/",meaning:"延长"},{word:"trade",ipa:"/treɪd/",meaning:"贸易"},{word:"truce",ipa:"/truːs/",meaning:"休战"}], "want to do 后接动词原形，with China修饰贸易休战。", "Trump wants to extend the trade truce with China."),
+  makeDailyExercise("美国国会正在推动收紧对华芯片销售限制。", "Congress is trying to restrict chip sales to China.", "try to restrict", "试图限制", [{word:"Congress",ipa:"/ˈkɑːŋɡres/",meaning:"美国国会"},{word:"restrict",ipa:"/rɪˈstrɪkt/",meaning:"限制"},{word:"sales",ipa:"/seɪlz/",meaning:"销售"}], "is trying to do 是现在进行时，to China说明销售对象。", "Congress is trying to restrict chip sales to China."),
+  makeDailyExercise("这场峰会在很大程度上只是礼仪性的。", "The summit is mostly ceremonial.", "be mostly ceremonial", "主要是礼仪性的", [{word:"summit",ipa:"/ˈsʌmɪt/",meaning:"峰会"},{word:"mostly",ipa:"/ˈmoʊstli/",meaning:"主要地"},{word:"ceremonial",ipa:"/ˌserəˈmoʊniəl/",meaning:"礼仪性的"}], "be + 副词 + 形容词构成系表结构。", "The summit is mostly ceremonial."),
+  makeDailyExercise("英国明年接任G20领导权。", "Britain will take over the G20 leadership next year.", "take over", "接管；接任", [{word:"Britain",ipa:"/ˈbrɪtən/",meaning:"英国"},{word:"take over",ipa:"/teɪk ˈoʊvər/",meaning:"接任"},{word:"leadership",ipa:"/ˈliːdərʃɪp/",meaning:"领导权"}], "will take over 表示将来的接任，next year作时间状语。", "Britain will take over the G20 leadership next year.")
+];
+
+const december17Exercises = [
+  makeDailyExercise("比亚迪希望在2030年成为全球最大的汽车制造商。", "BYD wants to become the world's largest carmaker by 2030.", "want to become", "希望成为", [{word:"carmaker",ipa:"/ˈkɑːrmeɪkər/",meaning:"汽车制造商"},{word:"largest",ipa:"/ˈlɑːrdʒɪst/",meaning:"最大的"},{word:"by",ipa:"/baɪ/",meaning:"不晚于"}], "want to do后接动词原形，by 2030表示截止时间。", "BYD wants to become the world's largest carmaker by 2030."),
+  makeDailyExercise("比亚迪的销量仍远低于丰田。", "BYD's sales are still far below Toyota's.", "far below", "远低于", [{word:"sales",ipa:"/seɪlz/",meaning:"销量"},{word:"below",ipa:"/bɪˈloʊ/",meaning:"低于"},{word:"still",ipa:"/stɪl/",meaning:"仍然"}], "are below 是比较结构，Toyota's省略了sales。", "BYD's sales are still far below Toyota's."),
+  makeDailyExercise("比亚迪正在扩大巴西、匈牙利和泰国的工厂。", "BYD is expanding factories in Brazil, Hungary and Thailand.", "expand factories", "扩大工厂", [{word:"expand",ipa:"/ɪkˈspænd/",meaning:"扩大"},{word:"factory",ipa:"/ˈfæktəri/",meaning:"工厂"},{word:"overseas",ipa:"/ˌoʊvərˈsiːz/",meaning:"海外的"}], "is expanding是现在进行时，列举三个地点作后置修饰。", "BYD is expanding factories in Brazil, Hungary and Thailand."),
+  makeDailyExercise("美国市场可能会对中国汽车关闭。", "The American market may be closed to Chinese cars.", "be closed to", "对……关闭", [{word:"market",ipa:"/ˈmɑːrkɪt/",meaning:"市场"},{word:"closed",ipa:"/kloʊzd/",meaning:"关闭的"},{word:"Chinese",ipa:"/ˌtʃaɪˈniːz/",meaning:"中国的"}], "may be closed是情态动词加被动语态，to引出对象。", "The American market may be closed to Chinese cars."),
+  makeDailyExercise("海外销售可能成为公司的主要增长来源。", "Overseas sales could become the company's main source of growth.", "become a source of", "成为……的来源", [{word:"overseas",ipa:"/ˌoʊvərˈsiːz/",meaning:"海外的"},{word:"source",ipa:"/sɔːrs/",meaning:"来源"},{word:"growth",ipa:"/ɡroʊθ/",meaning:"增长"}], "could表示可能，become后接名词补语。", "Overseas sales could become the company's main source of growth."),
+  makeDailyExercise("即使比亚迪没有在2030年击败丰田，它也已经改变了汽车行业。", "Even if BYD does not beat Toyota by 2030, it has already changed the car industry.", "Even if", "即使……", [{word:"beat",ipa:"/biːt/",meaning:"击败"},{word:"industry",ipa:"/ˈɪndəstri/",meaning:"行业"},{word:"already",ipa:"/ɔːlˈredi/",meaning:"已经"}], "even if引导让步条件从句，主句用现在完成时强调已经产生的影响。", "Even if BYD does not beat Toyota by 2030, it has already changed the car industry.")
+];
+
+const december18Exercises = [
+  makeDailyExercise("美国限制向中国出售英伟达最强大的芯片。", "The United States restricts sales of Nvidia's most powerful chips to China.", "restrict sales of", "限制销售……", [{word:"restrict",ipa:"/rɪˈstrɪkt/",meaning:"限制"},{word:"powerful",ipa:"/ˈpaʊərfəl/",meaning:"强大的"},{word:"chip",ipa:"/tʃɪp/",meaning:"芯片"}], "restrict sales of后接被限制销售的物品，to China说明对象。", "The United States restricts sales of Nvidia's most powerful chips to China."),
+  makeDailyExercise("中国公司通过海外数据中心租用算力。", "Chinese companies rent computing power from data centres overseas.", "rent ... from ...", "从……租用……", [{word:"rent",ipa:"/rent/",meaning:"租用"},{word:"computing power",ipa:"/kəmˈpjuːtɪŋ ˈpaʊər/",meaning:"算力"},{word:"data centre",ipa:"/ˈdeɪtə ˌsentər/",meaning:"数据中心"}], "rent A from B表示从B租用A。", "Chinese companies rent computing power from data centres overseas."),
+  makeDailyExercise("最大的瓶颈仍然是先进算力的供应。", "The biggest problem is still the supply of advanced computing power.", "the supply of", "……的供应", [{word:"bottleneck",ipa:"/ˈbɑːtlnek/",meaning:"瓶颈"},{word:"advanced",ipa:"/ədˈvænst/",meaning:"先进的"},{word:"supply",ipa:"/səˈplaɪ/",meaning:"供应"}], "the biggest problem is是主系表结构，of短语修饰supply。", "The biggest problem is still the supply of advanced computing power."),
+  makeDailyExercise("公司正在尝试让许多较弱的芯片一起工作。", "Companies are trying to make many weaker chips work together.", "make ... work", "使……工作", [{word:"weaker",ipa:"/ˈwiːkər/",meaning:"较弱的"},{word:"work together",ipa:"/wɜːrk təˈɡeðər/",meaning:"一起工作"},{word:"efficiently",ipa:"/ɪˈfɪʃəntli/",meaning:"高效地"}], "make + 宾语 + 动词原形构成使役结构。", "Companies are trying to make many weaker chips work together."),
+  makeDailyExercise("中国企业也依赖美国人工智能模型进行训练。", "Chinese companies also depend on American AI models for training.", "depend on", "依赖", [{word:"depend",ipa:"/dɪˈpend/",meaning:"依赖"},{word:"model",ipa:"/ˈmɑːdl/",meaning:"模型"},{word:"training",ipa:"/ˈtreɪnɪŋ/",meaning:"训练"}], "depend on后接依赖对象，for training说明用途。", "Chinese companies also depend on American AI models for training."),
+  makeDailyExercise("压力最终可能推动中国建立更强大的本土人工智能系统。", "The pressure may eventually push China to build a stronger local AI system.", "push ... to do", "推动……做……", [{word:"eventually",ipa:"/ɪˈventʃuəli/",meaning:"最终"},{word:"push",ipa:"/pʊʃ/",meaning:"推动"},{word:"local",ipa:"/ˈloʊkəl/",meaning:"本土的"}], "push + 宾语 + to do表示推动某人或某物做某事。", "The pressure may eventually push China to build a stronger local AI system.")
+];
+
+const december19Exercises = [
+  makeDailyExercise("《经济学人》每年评选年度国家。", "The Economist chooses a country of the year every December.", "choose ... of the year", "评选年度……", [{word:"choose",ipa:"/tʃuːz/",meaning:"选择"},{word:"country",ipa:"/ˈkʌntri/",meaning:"国家"},{word:"December",ipa:"/dɪˈsembər/",meaning:"十二月"}], "一般现在时描述每年重复发生的事实，every December作时间状语。", "The Economist chooses a country of the year every December."),
+  makeDailyExercise("它奖励过去一年进步最大的国家。", "It rewards the country that has improved the most during the past year.", "the country that", "……的国家", [{word:"reward",ipa:"/rɪˈwɔːrd/",meaning:"奖励"},{word:"improve",ipa:"/ɪmˈpruːv/",meaning:"进步"},{word:"during",ipa:"/ˈdʊrɪŋ/",meaning:"在……期间"}], "that引导定语从句修饰country，has improved用现在完成时。", "It rewards the country that has improved the most during the past year."),
+  makeDailyExercise("尼泊尔民众通过抗议赶走了旧的统治集团。", "Nepalis removed the old ruling group through protests.", "through protests", "通过抗议", [{word:"remove",ipa:"/rɪˈmuːv/",meaning:"赶走"},{word:"ruling",ipa:"/ˈruːlɪŋ/",meaning:"统治的"},{word:"protest",ipa:"/ˈproʊtest/",meaning:"抗议"}], "through + 名词表示实现动作的方式。", "Nepalis removed the old ruling group through protests."),
+  makeDailyExercise("加拿大顶住了特朗普的羞辱并推动贸易多元化。", "Canada resisted Trump's insults and promoted trade diversification.", "resist ... and promote ...", "抵制……并推动……", [{word:"resist",ipa:"/rɪˈzɪst/",meaning:"抵制"},{word:"insult",ipa:"/ɪnˈsʌlt/",meaning:"侮辱"},{word:"diversification",ipa:"/daɪˌvɜːrsɪfɪˈkeɪʃən/",meaning:"多元化"}], "and连接同一主语的两个并列过去时谓语。", "Canada resisted Trump's insults and promoted trade diversification."),
+  makeDailyExercise("今年的奖项授予了匈牙利，因为它罢免了欧尔班。", "This year's prize went to Hungary because it removed Viktor Orban.", "go to", "授予；归于", [{word:"prize",ipa:"/praɪz/",meaning:"奖项"},{word:"remove",ipa:"/rɪˈmuːv/",meaning:"罢免"},{word:"because",ipa:"/bɪˈkɔːz/",meaning:"因为"}], "go to表示奖项授予某人或某国，because引出原因。", "This year's prize went to Hungary because it removed Viktor Orban."),
+  makeDailyExercise("新政府迅速采取行动打击腐败并恢复欧洲的支持。", "The new government acted quickly to fight corruption and restore European support.", "act to do", "采取行动做……", [{word:"government",ipa:"/ˈɡʌvərnmənt/",meaning:"政府"},{word:"corruption",ipa:"/kəˈrʌpʃən/",meaning:"腐败"},{word:"restore",ipa:"/rɪˈstɔːr/",meaning:"恢复"}], "to fight和restore并列，说明act quickly的目的。", "The new government acted quickly to fight corruption and restore European support.")
+];
+
 const december10Exercises = [
   {
     chinese: "特斯拉和SpaceX终止了合并谈判，因为它们无法就各自的价值达成一致。",
@@ -3562,6 +3607,46 @@ const november13Exercises = [
 ];
 
 const translationProcesses = {
+  "20261219": [
+    { grammar: "一般现在时描述每年重复发生的事实。", words: "choose（选择）、country（国家）、December（十二月）。", order: "先写《经济学人》做什么，再补充发生的时间。" },
+    { grammar: "that 引导定语从句修饰 country；has improved 用现在完成时。", words: "reward（奖励）、improve（进步）、during（在……期间）。", order: "先写奖励对象，再补充这个国家为什么被选中。" },
+    { grammar: "through + 名词表示实现动作的方式。", words: "remove（赶走）、ruling（统治的）、protest（抗议）。", order: "先写尼泊尔民众做了什么，再写他们通过什么方式实现。" },
+    { grammar: "and 连接同一主语的两个并列过去时谓语。", words: "resist（抵制）、insult（侮辱）、diversification（多元化）。", order: "先写加拿大抵制什么，再并列写它推动的贸易变化。" },
+    { grammar: "go to 表示奖项授予某人或某国；because 引出原因。", words: "prize（奖项）、remove（罢免）、because（因为）。", order: "先写奖项归属，再用because说明匈牙利获奖的理由。" },
+    { grammar: "to fight 和 restore 并列，说明 acted quickly 的目的。", words: "government（政府）、corruption（腐败）、restore（恢复）。", order: "先写政府迅速行动，再列出它要完成的两个目标。" }
+  ],
+  "20261218": [
+    { grammar: "restrict sales of 后接被限制销售的物品，to China 说明对象。", words: "restrict（限制）、powerful（强大的）、chip（芯片）。", order: "先写谁限制，再写限制的芯片和销售对象。" },
+    { grammar: "rent A from B 表示从B租用A。", words: "rent（租用）、computing power（算力）、data centre（数据中心）。", order: "先写中国企业租用什么，再写算力来自哪里。" },
+    { grammar: "The biggest problem is 是主系表结构，of 短语修饰 supply。", words: "bottleneck（瓶颈）、advanced（先进的）、supply（供应）。", order: "先确定最大的困难，再补充具体是哪种供应不足。" },
+    { grammar: "make + 宾语 + 动词原形构成使役结构。", words: "weaker（较弱的）、work together（一起工作）、efficiently（高效地）。", order: "先写公司尝试做什么，再写被要求协同工作的芯片。" },
+    { grammar: "depend on 后接依赖对象，for training 说明用途。", words: "depend（依赖）、model（模型）、training（训练）。", order: "先写中国企业依赖什么，再补充依赖这些模型的目的。" },
+    { grammar: "push + 宾语 + to do 表示推动某人或某物做某事。", words: "eventually（最终）、push（推动）、local（本土的）。", order: "先写压力产生的结果，再写中国要建设什么。" }
+  ],
+  "20261217": [
+    { grammar: "want to do 后接动词原形，by 2030 表示截止时间。", words: "carmaker（汽车制造商）、largest（最大的）、by（不晚于）。", order: "先写比亚迪的目标，再补充实现目标的时间。" },
+    { grammar: "are below 是比较结构，Toyota's 省略了 sales。", words: "sales（销量）、below（低于）、still（仍然）。", order: "先确定比较双方，再写比亚迪销量低于丰田。" },
+    { grammar: "is expanding 是现在进行时，地点短语说明工厂在哪里。", words: "expand（扩大）、factory（工厂）、overseas（海外的）。", order: "先写比亚迪正在扩张，再列出工厂所在国家。" },
+    { grammar: "may be closed 是情态动词加被动语态，to 引出对象。", words: "market（市场）、closed（关闭的）、Chinese（中国的）。", order: "先写美国市场可能关闭，再说明被排除的是中国汽车。" },
+    { grammar: "could 表示可能，become 后接名词补语。", words: "overseas（海外的）、source（来源）、growth（增长）。", order: "先写海外销售，再说明它可能成为公司增长的来源。" },
+    { grammar: "even if 引导让步条件从句，主句用现在完成时强调已经产生的影响。", words: "beat（击败）、industry（行业）、already（已经）。", order: "先写即使未击败丰田的条件，再写比亚迪已经造成的结果。" }
+  ],
+  "20261216": [
+    { grammar: "look more like 后接名词，比较活动的实际性质。", words: "event（活动）、performance（表演）、centre（以……为中心）。", order: "先写这场活动看起来像什么，再说明中心人物。" },
+    { grammar: "may receive 表示可能得到，less 修饰不可数名词 attention。", words: "global（全球的）、issue（议题）、attention（关注）。", order: "先写真正重要的全球议题，再说明它们可能被忽视。" },
+    { grammar: "want to do 后接动词原形，with China 修饰 trade truce。", words: "extend（延长）、trade（贸易）、truce（休战）。", order: "先写特朗普希望做什么，再补充协议涉及的国家。" },
+    { grammar: "is trying to do 是现在进行时，to China 说明销售对象。", words: "Congress（国会）、restrict（限制）、sales（销售）。", order: "先写美国国会正在推动的行动，再写限制的具体内容。" },
+    { grammar: "be + 副词 + 形容词构成系表结构。", words: "summit（峰会）、mostly（主要地）、ceremonial（礼仪性的）。", order: "先确定主语是峰会，再用系表结构评价它的性质。" },
+    { grammar: "will take over 表示将来的接任，next year 作时间状语。", words: "Britain（英国）、take over（接任）、leadership（领导权）。", order: "先写英国接任什么，再补充接任时间。" }
+  ],
+  "20261215": [
+    { grammar: "has dominated 是现在完成时，表示过去开始并持续到现在。", words: "generation（世代）、dominate（主导）、politics（政治）。", order: "先写哪个世代，再写它长期主导的领域。" },
+    { grammar: "may 表示可能，be likely to 表示更有可能做某事。", words: "millennial（千禧一代的人）、likely（可能的）、power（权力）。", order: "先写千禧一代，再说明它接掌权力的可能性。" },
+    { grammar: "真实条件句用 if 加一般现在时，主句用 may 表示可能结果。", words: "win（获胜）、skip（跳过）、transfer（交接）。", order: "先写2028年获胜的条件，再写X世代可能被跳过的结果。" },
+    { grammar: "while 连接两个对比分句。", words: "effectively（有效地）、television（电视）、internet（互联网）。", order: "先写婴儿潮一代的传播技术，再用while对比千禧一代。" },
+    { grammar: "It is + 形容词 + to do 中it是形式主语，what will happen 是宾语从句。", words: "early（早的）、know（知道）、happen（发生）。", order: "先评价现在的时机，再写尚不能确定的事情。" },
+    { grammar: "find a way to do 表示找到做某事的方法。", words: "politician（政治人物）、attract（吸引）、attention（注意力）。", order: "先写X世代政治人物，再说明他们必须找到什么方法。" }
+  ],
   "20261214": [
     { grammar: "use A to do B 表示利用A做B。", words: "division（分裂）、society（社会）、strengthen（巩固）。", order: "先写内塔尼亚胡利用什么，再写他达到什么目的。" },
     { grammar: "because 引出原因从句。", words: "opposition（反对派）、citizen（公民）、number（数量）。", order: "先写反对派的结果，再用because补充选民投票原因。" },
@@ -4714,6 +4799,51 @@ const november3Exercises = [
 
 const issues = [
   {
+    date: "20261219",
+    displayDate: "2026.12.19",
+    title: "匈牙利逆袭，<br>年度国家为何是它？",
+    optionTitle: "匈牙利逆袭，年度国家为何是它？",
+    summary: "用6句话理解《经济学人》如何评选年度国家，以及委内瑞拉、尼泊尔、加拿大、塞尔维亚和匈牙利的政治转型。",
+    storageKey: "beibei-translation-20261219-v1",
+    exercises: december19Exercises
+  },
+  {
+    date: "20261218",
+    displayDate: "2026.12.18",
+    title: "芯片禁令之下，<br>中国AI如何突围？",
+    optionTitle: "芯片禁令之下，中国AI如何突围？",
+    summary: "用6句话理解英伟达芯片限制、黑市算力、国产芯片替代，以及中国AI公司的长期选择。",
+    storageKey: "beibei-translation-20261218-v1",
+    exercises: december18Exercises
+  },
+  {
+    date: "20261217",
+    displayDate: "2026.12.17",
+    title: "比亚迪冲击全球第一，<br>能否超越丰田？",
+    optionTitle: "比亚迪冲击全球第一，能否超越丰田？",
+    summary: "用6句话梳理比亚迪的销量目标、海外扩张、贸易壁垒、产能瓶颈和丰田式全球化道路。",
+    storageKey: "beibei-translation-20261217-v1",
+    exercises: december17Exercises
+  },
+  {
+    date: "20261216",
+    displayDate: "2026.12.16",
+    title: "特朗普主场办G20，<br>峰会能谈成什么？",
+    optionTitle: "特朗普主场办G20，峰会能谈成什么？",
+    summary: "用6句话理解特朗普式G20外交、中美会晤、芯片限制，以及英国接任轮值主席国后的挑战。",
+    storageKey: "beibei-translation-20261216-v1",
+    exercises: december16Exercises
+  },
+  {
+    date: "20261215",
+    displayDate: "2026.12.15",
+    title: "老人政治将结束？<br>千禧一代或接掌白宫",
+    optionTitle: "老人政治将结束？千禧一代或接掌白宫",
+    summary: "用6句话理解婴儿潮、X世代与千禧一代如何更替，以及电视和互联网如何塑造美国政治。",
+    storageKey: "beibei-translation-20261215-v1",
+    exercises: december15Exercises
+  },
+  {
     date: "20261214",
     displayDate: "2026.12.14",
     title: "内塔尼亚胡下台，<br>以色列最大分裂者？",
@@ -5040,6 +5170,36 @@ const issues = [
 ];
 
 const coreExamples = {
+  "dominate": { sentence: "Large companies dominate the market.", translation: "大公司主导市场。" },
+  "be likely to": { sentence: "Young people are likely to use new technology.", translation: "年轻人很可能使用新技术。" },
+  "If ... may ...": { sentence: "If prices rise, people may spend less.", translation: "如果价格上涨，人们可能会少花钱。" },
+  "while": { sentence: "Some people save money, while others spend it.", translation: "一些人存钱，而另一些人花钱。" },
+  "It is too early to": { sentence: "It is too early to make a final decision.", translation: "现在下最终决定还为时过早。" },
+  "find a way to": { sentence: "We must find a way to solve the problem.", translation: "我们必须找到解决问题的方法。" },
+  "look more like": { sentence: "The meeting looked more like a party.", translation: "这次会议看起来更像一场聚会。" },
+  "receive less attention": { sentence: "Small problems often receive less attention.", translation: "小问题往往得到更少关注。" },
+  "want to extend": { sentence: "They want to extend the agreement.", translation: "他们希望延长协议。" },
+  "try to restrict": { sentence: "The rule tries to restrict pollution.", translation: "这项规定试图限制污染。" },
+  "be mostly ceremonial": { sentence: "The ceremony was mostly ceremonial.", translation: "这场活动主要是礼仪性的。" },
+  "take over": { sentence: "Britain will take over the chair next year.", translation: "英国明年将接任主席国。" },
+  "want to become": { sentence: "She wants to become a doctor.", translation: "她想成为一名医生。" },
+  "far below": { sentence: "The result is far below our hopes.", translation: "结果远低于我们的期待。" },
+  "expand factories": { sentence: "The company plans to expand factories overseas.", translation: "公司计划扩大海外工厂。" },
+  "be closed to": { sentence: "The road is closed to traffic.", translation: "这条路禁止车辆通行。" },
+  "become a source of": { sentence: "Tourism became a source of income.", translation: "旅游业成为收入来源。" },
+  "Even if": { sentence: "Even if it rains, we will go.", translation: "即使下雨，我们也会去。" },
+  "restrict sales of": { sentence: "The country restricts sales of dangerous chemicals.", translation: "这个国家限制危险化学品的销售。" },
+  "rent ... from ...": { sentence: "We rent a room from a local family.", translation: "我们向当地家庭租了一间房。" },
+  "the supply of": { sentence: "The supply of clean water is limited.", translation: "清洁水的供应有限。" },
+  "make ... work": { sentence: "The engineer made the machine work again.", translation: "工程师让机器重新运转起来。" },
+  "depend on": { sentence: "Our plans depend on the weather.", translation: "我们的计划取决于天气。" },
+  "push ... to do": { sentence: "The crisis pushed them to act.", translation: "危机推动他们采取行动。" },
+  "choose ... of the year": { sentence: "The magazine chose her as its person of the year.", translation: "这本杂志选她为年度人物。" },
+  "the country that": { sentence: "We visited the country that won the prize.", translation: "我们访问了获得奖项的国家。" },
+  "through protests": { sentence: "They changed the law through protests.", translation: "他们通过抗议改变了法律。" },
+  "resist ... and promote ...": { sentence: "The city resisted pressure and promoted reform.", translation: "这座城市抵制压力并推动改革。" },
+  "go to": { sentence: "The prize went to a young scientist.", translation: "奖项授予了一位年轻科学家。" },
+  "act to do": { sentence: "The government acted to protect workers.", translation: "政府采取行动保护工人。" },
   "to protect": { sentence: "We save money to protect our future.", translation: "我们存钱是为了保护未来。" },
   "undermine": { sentence: "Lies undermine trust.", translation: "谎言会损害信任。" },
   "deny that": { sentence: "He denied that he had made a mistake.", translation: "他否认自己犯了错。" },
