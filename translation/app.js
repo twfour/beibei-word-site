@@ -86,6 +86,60 @@ const december19Exercises = [
   makeDailyExercise("新政府迅速采取行动打击腐败并恢复欧洲的支持。", "The new government acted quickly to fight corruption and restore European support.", "act to do", "采取行动做……", [{word:"government",ipa:"/ˈɡʌvərnmənt/",meaning:"政府"},{word:"corruption",ipa:"/kəˈrʌpʃən/",meaning:"腐败"},{word:"restore",ipa:"/rɪˈstɔːr/",meaning:"恢复"}], "to fight和restore并列，说明act quickly的目的。", "The new government acted quickly to fight corruption and restore European support.")
 ];
 
+const december21Exercises = [
+  makeDailyExercise("如果人工智能终结匮乏，人类将不再需要打卡上班。", "If artificial intelligence ends scarcity, humans will no longer need to punch a clock.", "no longer need to", "不再需要……", [{word:"scarcity",ipa:"/ˈskersəti/",meaning:"匮乏"},{word:"human",ipa:"/ˈhjuːmən/",meaning:"人类"},{word:"punch a clock",ipa:"/pʌntʃ ə klɑːk/",meaning:"打卡上班"}], "if 从句用一般现在时，主句用 will；need to 表示需要做某事。", "The article asks what people will do if AI creates abundance and removes the need to work."),
+  makeDailyExercise("人工智能和机器人可能会给所有人带来丰富的财富。", "AI and robots may deliver fabulous abundance to everyone.", "deliver ... to", "把……带给……", [{word:"deliver",ipa:"/dɪˈlɪvər/",meaning:"带来；交付"},{word:"abundance",ipa:"/əˈbʌndəns/",meaning:"丰富；充足"},{word:"fabulous",ipa:"/ˈfæbjələs/",meaning:"极大的；惊人的"}], "may 表示可能，deliver A to B 表示把 A 带给 B。", "AI and robots may deliver fabulous abundance to everyone."),
+  makeDailyExercise("即使人们很富有，他们也可能继续工作。", "Even if people are rich, they may continue to work.", "Even if", "即使……", [{word:"rich",ipa:"/rɪtʃ/",meaning:"富有的"},{word:"continue",ipa:"/kənˈtɪnjuː/",meaning:"继续"},{word:"work",ipa:"/wɜːrk/",meaning:"工作"}], "even if 引导让步条件从句，主句用 may 表示可能结果。", "Even if people are rich, they may continue to work."),
+  makeDailyExercise("工作不仅带来收入，也带来目标感和成就感。", "Work provides not only income but also a sense of purpose and accomplishment.", "not only ... but also ...", "不仅……而且……", [{word:"provide",ipa:"/prəˈvaɪd/",meaning:"提供"},{word:"purpose",ipa:"/ˈpɜːrpəs/",meaning:"目标；意义"},{word:"accomplishment",ipa:"/əˈkɑːmplɪʃmənt/",meaning:"成就"}], "not only A but also B 连接两个并列宾语。", "Work provides not only income but also a sense of purpose and accomplishment."),
+  makeDailyExercise("有些人会竞争稀缺的地位和资源。", "Some people will compete for scarce status and resources.", "compete for", "为……竞争", [{word:"compete",ipa:"/kəmˈpiːt/",meaning:"竞争"},{word:"scarce",ipa:"/skers/",meaning:"稀缺的"},{word:"resource",ipa:"/ˈriːsɔːrs/",meaning:"资源"}], "compete for 后接竞争的目标，scarce 修饰 status and resources。", "Some people will compete for scarce status and resources."),
+  makeDailyExercise("真正的问题是人们如何在没有工作的世界里找到意义。", "The real question is how people will find meaning in a world without work.", "how ... will ...", "如何……", [{word:"meaning",ipa:"/ˈmiːnɪŋ/",meaning:"意义"},{word:"without",ipa:"/wɪˈðaʊt/",meaning:"没有"},{word:"real",ipa:"/riːl/",meaning:"真正的"}], "how 引导表语从句；without work 是介词短语作后置修饰。", "The real question is how people will find meaning in a world without work.")
+];
+
+const december22Exercises = [
+  makeDailyExercise("人工智能似乎每天都在用新的能力给我们带来惊喜。", "AI seems to surprise us with a new ability every day.", "seem to do", "似乎做……", [{word:"seem",ipa:"/siːm/",meaning:"似乎"},{word:"ability",ipa:"/əˈbɪləti/",meaning:"能力"},{word:"surprise",ipa:"/sərˈpraɪz/",meaning:"使惊讶"}], "seem to do 表示似乎做某事，with 短语说明带来惊喜的方式。", "AI seems to surprise us with a new ability every day."),
+  makeDailyExercise("人工智能可以从一堆碎纸中还原文件。", "AI can reconstruct documents from a pile of shredded paper.", "reconstruct ... from ...", "从……中还原……", [{word:"reconstruct",ipa:"/ˌriːkənˈstrʌkt/",meaning:"重建；还原"},{word:"document",ipa:"/ˈdɑːkjəmənt/",meaning:"文件"},{word:"shredded",ipa:"/ˈʃredɪd/",meaning:"被撕碎的"}], "can 后接动词原形，from 引出材料来源。", "AI can reconstruct documents from a pile of shredded paper."),
+  makeDailyExercise("这个过程需要人类先把纸片摆在桌子上。", "The process requires a human to arrange the fragments on a table first.", "require sb to do", "要求某人做……", [{word:"require",ipa:"/rɪˈkwaɪər/",meaning:"需要；要求"},{word:"arrange",ipa:"/əˈreɪndʒ/",meaning:"排列"},{word:"fragment",ipa:"/ˈfræɡmənt/",meaning:"碎片"}], "require sb to do 是要求某人做某事的结构，first 作时间副词。", "The process requires a human to arrange the fragments on a table first."),
+  makeDailyExercise("它能识别每张纸片应该放在哪里。", "It can identify where each scrap of paper belongs.", "identify where", "识别……在哪里；判断……归属", [{word:"identify",ipa:"/aɪˈdentɪfaɪ/",meaning:"识别"},{word:"scrap",ipa:"/skræp/",meaning:"小片；碎片"},{word:"belong",ipa:"/bɪˈlɔːŋ/",meaning:"属于；应放在"}], "where 引导 identify 的宾语从句，belongs 表示应当放置的位置。", "It can identify where each scrap of paper belongs."),
+  makeDailyExercise("这项演示并不意味着所有碎纸机都已经过时。", "The demonstration does not mean that every shredder is obsolete.", "does not mean that", "并不意味着……", [{word:"demonstration",ipa:"/ˌdemənˈstreɪʃən/",meaning:"演示"},{word:"shredder",ipa:"/ˈʃredər/",meaning:"碎纸机"},{word:"obsolete",ipa:"/ˌɑːbsəˈliːt/",meaning:"过时的"}], "that 引导 mean 的宾语从句，does not mean 表示否定含义。", "The demonstration does not mean that every shredder is obsolete."),
+  makeDailyExercise("人工智能甚至可能在摄像头看不见的情况下推断敏感信息。", "AI may infer sensitive information even when it is not visible to a camera.", "even when", "即使在……时", [{word:"infer",ipa:"/ɪnˈfɜːr/",meaning:"推断"},{word:"sensitive",ipa:"/ˈsensətɪv/",meaning:"敏感的"},{word:"visible",ipa:"/ˈvɪzəbəl/",meaning:"可见的"}], "even when 引导让步时间从句，it 指代信息或相关内容。", "AI may infer sensitive information even when it is not visible to a camera.")
+];
+
+const december23Exercises = [
+  makeDailyExercise("特朗普的权力正在从第二任期总统身上流失。", "Power is draining away from the president in his second term.", "drain away from", "从……逐渐流失", [{word:"drain",ipa:"/dreɪn/",meaning:"逐渐减少"},{word:"president",ipa:"/ˈprezɪdənt/",meaning:"总统"},{word:"term",ipa:"/tɜːrm/",meaning:"任期"}], "现在进行时表示正在发生的变化，from 引出权力流失的对象。", "Power is draining away from the president in his second term."),
+  makeDailyExercise("共和党人曾经认为反对特朗普等同于政治自杀。", "Republicans once thought that opposing Trump meant political suicide.", "think that", "认为……", [{word:"oppose",ipa:"/əˈpoʊz/",meaning:"反对"},{word:"mean",ipa:"/miːn/",meaning:"意味着"},{word:"suicide",ipa:"/ˈsuːɪsaɪd/",meaning:"自杀"}], "that 引导宾语从句，opposing Trump 是动名词短语作主语。", "Republicans once thought that opposing Trump meant political suicide."),
+  makeDailyExercise("中期选举的惨败打破了特朗普身上的魔咒。", "The midterm defeat has broken Trump's spell.", "break one's spell", "打破某人的魔咒；使某人失去控制力", [{word:"midterm",ipa:"/ˈmɪdtɜːrm/",meaning:"中期选举"},{word:"defeat",ipa:"/dɪˈfiːt/",meaning:"惨败"},{word:"spell",ipa:"/spel/",meaning:"魔力；影响"}], "现在完成时强调选举结果对现在的影响，break one's spell 是固定表达。", "The midterm defeat has broken Trump's spell."),
+  makeDailyExercise("国会将调查特朗普及其家人的商业交易。", "Congress will investigate the business dealings of Trump and his family.", "investigate the dealings of", "调查……的交易", [{word:"Congress",ipa:"/ˈkɑːŋɡres/",meaning:"美国国会"},{word:"investigate",ipa:"/ɪnˈvestɪɡeɪt/",meaning:"调查"},{word:"dealing",ipa:"/ˈdiːlɪŋ/",meaning:"交易；经营活动"}], "will investigate 表示将要调查，of 短语修饰 business dealings。", "Congress will investigate the business dealings of Trump and his family."),
+  makeDailyExercise("参议院一致通过了收紧人工智能芯片出口管制的法案。", "The Senate unanimously passed a bill tightening controls on AI-chip exports.", "pass a bill", "通过法案", [{word:"Senate",ipa:"/ˈsenət/",meaning:"参议院"},{word:"unanimously",ipa:"/juːˈnænɪməsli/",meaning:"一致地"},{word:"export",ipa:"/ˈekspɔːrt/",meaning:"出口"}], "passed 是一般过去时，tightening 分词短语补充说明法案内容。", "The Senate unanimously passed a bill tightening controls on AI-chip exports."),
+  makeDailyExercise("随着白宫压力增加，政府成员可能会互相攻击。", "As pressure on the White House mounts, members of the administration may turn on one another.", "turn on one another", "互相攻击", [{word:"mount",ipa:"/maʊnt/",meaning:"增加；加剧"},{word:"administration",ipa:"/ədˌmɪnɪˈstreɪʃən/",meaning:"政府；行政部门"},{word:"one another",ipa:"/wʌn əˈnʌðər/",meaning:"彼此"}], "as 引导时间或原因状语从句，may turn on 表示可能互相攻击。", "As pressure on the White House mounts, members of the administration may turn on one another.")
+];
+
+const december24Exercises = [
+  makeDailyExercise("有史以来第一次，一枚火箭进入轨道后完整返回地球。", "For the first time ever, a rocket has gone to orbit and returned to Earth whole.", "for the first time ever", "有史以来第一次", [{word:"orbit",ipa:"/ˈɔːrbɪt/",meaning:"轨道"},{word:"return",ipa:"/rɪˈtɜːrn/",meaning:"返回"},{word:"whole",ipa:"/hoʊl/",meaning:"完整的"}], "现在完成时 has gone and returned 表示历史上刚刚实现的成就。", "For the first time ever, a rocket has gone to orbit and returned to Earth whole."),
+  makeDailyExercise("星舰的上面级重新点燃发动机并落入发射塔的机械臂中。", "The Starship's upper stage relit its engines and fell into the launch tower's arms.", "relight ... and fall into", "重新点燃……并落入……", [{word:"upper stage",ipa:"/ˈʌpər steɪdʒ/",meaning:"上面级"},{word:"relight",ipa:"/ˌriːˈlaɪt/",meaning:"重新点燃"},{word:"launch tower",ipa:"/lɔːntʃ ˈtaʊər/",meaning:"发射塔"}], "and 连接同一主语的两个过去时谓语。", "The Starship's upper stage relit its engines and fell into the launch tower's arms."),
+  makeDailyExercise("SpaceX以前分别完成过这两项任务，但从未在一次任务中同时完成。", "SpaceX had completed the two feats separately before, but never in one mission.", "separately before", "以前分别地", [{word:"feat",ipa:"/fiːt/",meaning:"壮举"},{word:"separately",ipa:"/ˈseprətli/",meaning:"分别地"},{word:"mission",ipa:"/ˈmɪʃən/",meaning:"任务"}], "had completed 表示过去某一时点以前已经完成，but 引出转折。", "SpaceX had completed the two feats separately before, but never in one mission."),
+  makeDailyExercise("超级重型助推器在起飞后六分半钟被发射塔从半空中夹住。", "The Super Heavy booster was caught by the tower six and a half minutes after liftoff.", "be caught by", "被……抓住；捕获", [{word:"booster",ipa:"/ˈbuːstər/",meaning:"助推器"},{word:"catch",ipa:"/kætʃ/",meaning:"捕获"},{word:"liftoff",ipa:"/ˈlɪftɔːf/",meaning:"升空；发射"}], "was caught 是一般过去时的被动语态，after liftoff 表示时间。", "The Super Heavy booster was caught by the tower six and a half minutes after liftoff."),
+  makeDailyExercise("回收火箭并不等于重复使用火箭。", "Catching a rocket is not the same as reusing one.", "not the same as", "不同于；不等同于", [{word:"catch",ipa:"/kætʃ/",meaning:"捕获"},{word:"reuse",ipa:"/ˌriːˈjuːz/",meaning:"重复使用"},{word:"same",ipa:"/seɪm/",meaning:"相同的"}], "动名词短语作主语，not the same as 表示两者并不等同。", "Catching a rocket is not the same as reusing one."),
+  makeDailyExercise("隔热罩能否经受住炽热的再入过程，可能和捕获本身一样重要。", "How well the heat shield survives re-entry may be as critical as the catch itself.", "as ... as", "和……一样……", [{word:"heat shield",ipa:"/hiːt ʃiːld/",meaning:"隔热罩"},{word:"survive",ipa:"/sərˈvaɪv/",meaning:"经受住"},{word:"critical",ipa:"/ˈkrɪtɪkəl/",meaning:"关键的"}], "how well 引导主语从句，as critical as 表示同等重要。", "How well the heat shield survives re-entry may be as critical as the catch itself.")
+];
+
+const december25Exercises = [
+  makeDailyExercise("许多商业帝国建立在可信品牌可以收取更高价格这一理念之上。", "Many business empires have been built on the idea that a trusted brand can charge higher prices.", "be built on the idea that", "建立在……理念之上", [{word:"empire",ipa:"/ˈempaɪər/",meaning:"帝国；商业集团"},{word:"trusted",ipa:"/ˈtrʌstɪd/",meaning:"值得信赖的"},{word:"charge",ipa:"/tʃɑːrdʒ/",meaning:"收取（价格）"}], "have been built 是现在完成时被动语态，that 引导 idea 的同位语从句。", "Many business empires have been built on the idea that a trusted brand can charge higher prices."),
+  makeDailyExercise("中国企业正在挑战高品质必须高溢价这一观念。", "Chinese companies are challenging the notion that quality must come at a hefty premium.", "challenge the notion that", "挑战……的观念", [{word:"notion",ipa:"/ˈnoʊʃən/",meaning:"观念"},{word:"quality",ipa:"/ˈkwɑːləti/",meaning:"品质"},{word:"premium",ipa:"/ˈpriːmiəm/",meaning:"溢价"}], "that 引导 notion 的同位语从句，must come at 表示必须以某种代价获得。", "Chinese companies are challenging the notion that quality must come at a hefty premium."),
+  makeDailyExercise("汽车制造商正在用简单的理念建立声誉：价格实惠但配置齐全。", "Carmakers are building their reputation on a simple idea: all the extras at affordable prices.", "build one's reputation on", "把声誉建立在……之上", [{word:"carmaker",ipa:"/ˈkɑːrmeɪkər/",meaning:"汽车制造商"},{word:"reputation",ipa:"/ˌrepjuˈteɪʃən/",meaning:"声誉"},{word:"affordable",ipa:"/əˈfɔːrdəbəl/",meaning:"价格可承受的"}], "are building 表示正在建立，冒号后解释 simple idea 的具体内容。", "Carmakers are building their reputation on a simple idea: all the extras at affordable prices."),
+  makeDailyExercise("它们提供配置丰富的车型，价格低于根基深厚的品牌。", "They offer well-equipped models at prices that undercut established names.", "undercut established names", "以更低价格胜过老牌品牌", [{word:"well-equipped",ipa:"/ˌwel ɪˈkwɪpt/",meaning:"配置齐全的"},{word:"undercut",ipa:"/ˌʌndərˈkʌt/",meaning:"以更低价胜过"},{word:"established",ipa:"/ɪˈstæblɪʃt/",meaning:"知名的；成熟的"}], "that 引导定语从句修饰 prices，undercut 表示价格竞争。", "They offer well-equipped models at prices that undercut established names."),
+  makeDailyExercise("价格与品质的结合也能打动其他行业的买家。", "That combination of price and quality resonates with buyers in other sectors.", "resonate with", "引起……共鸣；打动……", [{word:"combination",ipa:"/ˌkɑːmbɪˈneɪʃən/",meaning:"结合"},{word:"resonate",ipa:"/ˈrezəneɪt/",meaning:"引起共鸣"},{word:"sector",ipa:"/ˈsektər/",meaning:"行业"}], "that combination 作主语，resonate with 后接产生共鸣的对象。", "That combination of price and quality resonates with buyers in other sectors."),
+  makeDailyExercise("中国品牌有潜力在几乎每个高端消费类别中创造全球竞争者。", "Brand China has the potential to produce global competitors in almost every premium consumer category.", "have the potential to", "有潜力做……", [{word:"potential",ipa:"/pəˈtenʃəl/",meaning:"潜力"},{word:"competitor",ipa:"/kəmˈpetɪtər/",meaning:"竞争者"},{word:"premium",ipa:"/ˈpriːmiəm/",meaning:"高端的"}], "have the potential to do 表示有潜力做某事，in 引出范围。", "Brand China has the potential to produce global competitors in almost every premium consumer category.")
+];
+
+const december26Exercises = [
+  makeDailyExercise("尽管股市动荡，全球经济预计仍将增长超过3%。", "Despite stock-market jitters, global GDP is expected to grow by more than 3%.", "be expected to", "预计……", [{word:"despite",ipa:"/dɪˈspaɪt/",meaning:"尽管"},{word:"jitter",ipa:"/ˈdʒɪtər/",meaning:"紧张；剧烈波动"},{word:"GDP",ipa:"/ˌdʒiː diː ˈpiː/",meaning:"国内生产总值"}], "despite 后接名词短语，is expected to grow 是被动结构表示预计。", "Despite stock-market jitters, global GDP is expected to grow by more than 3%."),
+  makeDailyExercise("人工智能投资热潮支撑了全球经济增长。", "The artificial-intelligence investment boom has supported global economic growth.", "support economic growth", "支撑经济增长", [{word:"investment",ipa:"/ɪnˈvestmənt/",meaning:"投资"},{word:"boom",ipa:"/buːm/",meaning:"繁荣；热潮"},{word:"support",ipa:"/səˈpɔːrt/",meaning:"支撑"}], "现在完成时 has supported 表示过去发生并对现在仍有影响。", "The artificial-intelligence investment boom has supported global economic growth."),
+  makeDailyExercise("今年表现最佳的经济体是只有两百万人口的斯洛文尼亚。", "This year's best-performing economy is Slovenia, a country of just two million people.", "best-performing economy", "表现最佳的经济体", [{word:"best-performing",ipa:"/ˌbest pərˈfɔːrmɪŋ/",meaning:"表现最佳的"},{word:"Slovenia",ipa:"/sloʊˈviːniə/",meaning:"斯洛文尼亚"},{word:"population",ipa:"/ˌpɑːpjuˈleɪʃən/",meaning:"人口"}], "best-performing 是复合形容词，逗号后同位语补充说明 Slovenia。", "This year's best-performing economy is Slovenia, a country of just two million people."),
+  makeDailyExercise("韩国受益于人工智能基础设施热潮。", "South Korea has benefited from the AI-infrastructure bonanza.", "benefit from", "从……中受益", [{word:"benefit",ipa:"/ˈbenəfɪt/",meaning:"受益"},{word:"infrastructure",ipa:"/ˈɪnfrəstrʌktʃər/",meaning:"基础设施"},{word:"bonanza",ipa:"/bəˈnænzə/",meaning:"意外的巨大收益"}], "has benefited from 是现在完成时，from 后接受益来源。", "South Korea has benefited from the AI-infrastructure bonanza."),
+  makeDailyExercise("冰岛今年表现最差，GDP大幅下降，核心通胀接近7%。", "Iceland performed worst this year, with GDP tumbling and core inflation close to 7%.", "with + 名词 + 分词", "伴随……", [{word:"perform",ipa:"/pərˈfɔːrm/",meaning:"表现"},{word:"tumble",ipa:"/ˈtʌmbəl/",meaning:"大幅下降"},{word:"core inflation",ipa:"/kɔːr ɪnˈfleɪʃən/",meaning:"核心通胀"}], "with 复合结构补充说明 Iceland 表现最差时的伴随情况。", "Iceland performed worst this year, with GDP tumbling and core inflation close to 7%."),
+  makeDailyExercise("在人工智能受到热议之际，波兰的经济增长表现最佳。", "For all the fuss about AI, Poland takes the cake for economic growth.", "for all the fuss about", "尽管围绕……有很多议论", [{word:"fuss",ipa:"/fʌs/",meaning:"大惊小怪；热议"},{word:"take the cake",ipa:"/teɪk ðə keɪk/",meaning:"最突出；夺冠"},{word:"economic growth",ipa:"/ˌiːkəˈnɑːmɪk ɡroʊθ/",meaning:"经济增长"}], "for all 表示尽管，take the cake 是‘最突出、夺冠’的习语。", "For all the fuss about AI, Poland takes the cake for economic growth.")
+];
+
 const december10Exercises = [
   {
     chinese: "特斯拉和SpaceX终止了合并谈判，因为它们无法就各自的价值达成一致。",
@@ -3607,6 +3661,54 @@ const november13Exercises = [
 ];
 
 const translationProcesses = {
+  "20261226": [
+    { grammar: "despite 后接名词短语；is expected to grow 是被动结构。", words: "despite（尽管）、GDP（国内生产总值）、grow（增长）。", order: "先写全球GDP的预期，再用despite补充不利背景。" },
+    { grammar: "现在完成时 has supported 表示过去发生并持续影响现在。", words: "investment（投资）、boom（热潮）、support（支撑）。", order: "先写人工智能投资热潮，再写它支撑的结果。" },
+    { grammar: "best-performing 是复合形容词，逗号后是同位语。", words: "perform（表现）、Slovenia（斯洛文尼亚）、population（人口）。", order: "先确定表现最佳的经济体，再补充国家规模。" },
+    { grammar: "has benefited from 是现在完成时，from引出受益来源。", words: "benefit（受益）、infrastructure（基础设施）、bonanza（巨大收益）。", order: "先写韩国，再说明它从什么热潮中受益。" },
+    { grammar: "with + 名词 + 分词/形容词是伴随结构。", words: "perform（表现）、tumble（下降）、core inflation（核心通胀）。", order: "先写冰岛表现最差，再补充GDP和通胀的状态。" },
+    { grammar: "for all 表示尽管；take the cake 是‘最突出’的习语。", words: "fuss（热议）、take the cake（夺冠）、growth（增长）。", order: "先承认AI热议，再突出波兰的经济增长成绩。" }
+  ],
+  "20261225": [
+    { grammar: "have been built 是现在完成时被动语态；that引导同位语从句。", words: "empire（商业集团）、trusted（可信的）、charge（收取价格）。", order: "先写商业帝国，再补充它建立在什么理念之上。" },
+    { grammar: "that 引导 notion 的同位语从句；must come at 表示以某种代价获得。", words: "notion（观念）、quality（品质）、premium（溢价）。", order: "先写中国企业正在挑战什么，再说明被挑战的观念。" },
+    { grammar: "are building 表示正在建立，冒号后解释 simple idea。", words: "carmaker（汽车制造商）、reputation（声誉）、affordable（可承受的）。", order: "先写汽车制造商建立声誉，再列出价格和配置的理念。" },
+    { grammar: "that 引导定语从句修饰 prices，undercut 表示以更低价胜出。", words: "well-equipped（配置齐全的）、undercut（低价胜出）、established（成熟的）。", order: "先写车型特点，再写它们如何与老牌品牌竞争。" },
+    { grammar: "resonate with 后接产生共鸣的对象。", words: "combination（结合）、resonate（引起共鸣）、sector（行业）。", order: "先写价格与品质的组合，再写它打动了谁。" },
+    { grammar: "have the potential to do 表示有潜力做某事。", words: "potential（潜力）、competitor（竞争者）、premium（高端的）。", order: "先写中国品牌的潜力，再说明潜力覆盖的消费领域。" }
+  ],
+  "20261224": [
+    { grammar: "现在完成时表示历史上刚刚实现的成就。", words: "orbit（轨道）、return（返回）、whole（完整的）。", order: "先写有史以来第一次，再写火箭完成了什么。" },
+    { grammar: "and 连接同一主语的两个过去时谓语。", words: "upper stage（上面级）、relight（重新点燃）、launch tower（发射塔）。", order: "先写上面级的两个连续动作，再补充落点。" },
+    { grammar: "had completed 表示过去某一时点以前已经完成，but引出转折。", words: "feat（壮举）、separately（分别地）、mission（任务）。", order: "先写过去分别完成，再强调从未在一次任务中合并完成。" },
+    { grammar: "was caught 是一般过去时被动语态，after短语表示时间。", words: "booster（助推器）、catch（捕获）、liftoff（升空）。", order: "先写助推器被捕获，再补充发生的时间。" },
+    { grammar: "动名词短语作主语；not the same as 表示不等同。", words: "catch（捕获）、reuse（重复使用）、same（相同的）。", order: "先把两个动作名词化，再表达它们的区别。" },
+    { grammar: "how well 引导主语从句；as ... as 表示同等重要。", words: "heat shield（隔热罩）、survive（经受住）、critical（关键的）。", order: "先写隔热罩的表现，再比较它与捕获的重要性。" }
+  ],
+  "20261223": [
+    { grammar: "现在进行时表示权力正在流失，from引出来源。", words: "drain（流失）、president（总统）、term（任期）。", order: "先写权力变化，再限定发生在第二任期。" },
+    { grammar: "that 引导宾语从句，opposing Trump 是动名词作主语。", words: "oppose（反对）、mean（意味着）、suicide（自杀）。", order: "先写共和党人过去的看法，再说明反对特朗普的含义。" },
+    { grammar: "现在完成时强调中期选举对当前局势的影响。", words: "midterm（中期选举）、defeat（惨败）、spell（魔咒）。", order: "先写选举结果，再写它打破了什么。" },
+    { grammar: "will investigate 表示将要调查，of短语修饰 dealings。", words: "Congress（国会）、investigate（调查）、dealing（交易）。", order: "先写国会的行动，再写调查对象。" },
+    { grammar: "过去时主句后用分词短语补充法案内容。", words: "Senate（参议院）、unanimously（一致地）、export（出口）。", order: "先写参议院通过法案，再说明法案收紧什么。" },
+    { grammar: "as 引导时间或原因状语从句，may turn on 表示可能互相攻击。", words: "mount（加剧）、administration（政府）、one another（彼此）。", order: "先写白宫压力增加，再写政府成员可能的反应。" }
+  ],
+  "20261222": [
+    { grammar: "seem to do 表示似乎做某事，with短语补充方式。", words: "seem（似乎）、ability（能力）、surprise（使惊讶）。", order: "先写人工智能的频繁惊喜，再补充发生频率。" },
+    { grammar: "can 后接动词原形，from引出还原所用材料。", words: "reconstruct（还原）、document（文件）、shredded（被撕碎的）。", order: "先写AI能还原什么，再写文件来自哪里。" },
+    { grammar: "require sb to do 表示需要某人做某事。", words: "require（需要）、arrange（排列）、fragment（碎片）。", order: "先写过程的要求，再写人类要完成的动作。" },
+    { grammar: "where 引导 identify 的宾语从句，belongs 表示应放置的位置。", words: "identify（识别）、scrap（碎片）、belong（应放在）。", order: "先写AI识别，再补充每片纸的归属。" },
+    { grammar: "that 引导 mean 的宾语从句，does not mean 表示否定。", words: "demonstration（演示）、shredder（碎纸机）、obsolete（过时的）。", order: "先写演示不代表什么，再写所有碎纸机的情况。" },
+    { grammar: "even when 引导让步时间从句，may表示可能。", words: "infer（推断）、sensitive（敏感的）、visible（可见的）。", order: "先写AI可能推断信息，再补充摄像头看不见的条件。" }
+  ],
+  "20261221": [
+    { grammar: "if 从句用一般现在时，主句用 will；need to 表示需要。", words: "scarcity（匮乏）、human（人类）、punch a clock（打卡上班）。", order: "先写AI终结匮乏的条件，再写人类工作方式的变化。" },
+    { grammar: "may 表示可能，deliver A to B 表示把A带给B。", words: "deliver（带来）、abundance（充足）、fabulous（惊人的）。", order: "先写AI和机器人，再写它们给所有人带来的结果。" },
+    { grammar: "even if 引导让步条件从句，may表示可能结果。", words: "rich（富有的）、continue（继续）、work（工作）。", order: "先写富有这一条件，再写人们可能继续工作的结果。" },
+    { grammar: "not only A but also B 连接两个并列宾语。", words: "provide（提供）、purpose（目标）、accomplishment（成就）。", order: "先写工作带来的收入，再并列写精神收益。" },
+    { grammar: "compete for 后接竞争目标，scarce 修饰并列名词。", words: "compete（竞争）、scarce（稀缺的）、resource（资源）。", order: "先写有些人会竞争，再写竞争的对象。" },
+    { grammar: "how 引导表语从句，without work 是后置修饰。", words: "meaning（意义）、without（没有）、real（真正的）。", order: "先写真正的问题，再说明问题发生在什么世界里。" }
+  ],
   "20261219": [
     { grammar: "一般现在时描述每年重复发生的事实。", words: "choose（选择）、country（国家）、December（十二月）。", order: "先写《经济学人》做什么，再补充发生的时间。" },
     { grammar: "that 引导定语从句修饰 country；has improved 用现在完成时。", words: "reward（奖励）、improve（进步）、during（在……期间）。", order: "先写奖励对象，再补充这个国家为什么被选中。" },
@@ -4798,6 +4900,60 @@ const november3Exercises = [
 ];
 
 const issues = [
+  {
+    date: "20261226",
+    displayDate: "2026.12.26",
+    title: "2026经济成绩单，<br>谁是最佳经济体？",
+    optionTitle: "2026经济成绩单，谁是最佳经济体？",
+    summary: "用6句话理解关税、能源危机和AI投资背景下各国经济表现，看看斯洛文尼亚为何意外夺冠。",
+    storageKey: "beibei-translation-20261226-v1",
+    exercises: december26Exercises
+  },
+  {
+    date: "20261225",
+    displayDate: "2026.12.25",
+    title: "中国品牌出海，<br>告别廉价标签",
+    optionTitle: "中国品牌出海，告别廉价标签",
+    summary: "用6句话理解中国品牌如何用更高配置和更低价格挑战海外老牌企业，并走向高端市场。",
+    storageKey: "beibei-translation-20261225-v1",
+    exercises: december25Exercises
+  },
+  {
+    date: "20261224",
+    displayDate: "2026.12.24",
+    title: "星舰完成全回收，<br>航天告别一次性",
+    optionTitle: "星舰完成全回收，航天告别一次性",
+    summary: "用6句话梳理SpaceX星舰两级回收的历史突破，以及从回收到真正重复使用仍要解决的难题。",
+    storageKey: "beibei-translation-20261224-v1",
+    exercises: december24Exercises
+  },
+  {
+    date: "20261223",
+    displayDate: "2026.12.23",
+    title: "从跛脚鸭到死鸭总统，<br>特朗普还能撑多久？",
+    optionTitle: "从跛脚鸭到死鸭总统，特朗普还能撑多久？",
+    summary: "用6句话理解共和党倒戈、国会调查和白宫内部压力，观察特朗普第二任期的权力变化。",
+    storageKey: "beibei-translation-20261223-v1",
+    exercises: december23Exercises
+  },
+  {
+    date: "20261222",
+    displayDate: "2026.12.22",
+    title: "GPT-6.3有多强？<br>隔屏读懂世界",
+    optionTitle: "GPT-6.3有多强？隔屏读懂世界",
+    summary: "用6句话了解GPT-6.3还原碎纸、推断隐藏信息的能力，以及这些能力带来的隐私与安全问题。",
+    storageKey: "beibei-translation-20261222-v1",
+    exercises: december22Exercises
+  },
+  {
+    date: "20261221",
+    displayDate: "2026.12.21",
+    title: "不用上班的时代，<br>人生意义在哪里？",
+    optionTitle: "不用上班的时代，人生意义在哪里？",
+    summary: "用6句话理解当AI和机器人消除大部分工作后，人们可能如何寻找目标、地位、竞争和生活意义。",
+    storageKey: "beibei-translation-20261221-v1",
+    exercises: december21Exercises
+  },
   {
     date: "20261219",
     displayDate: "2026.12.19",

@@ -3230,6 +3230,13 @@ VOCAB_CORRECTIONS_BY_DATE: dict[str, dict[str, dict[str, str]]] = {
             "definition": "占据；获得；赢得（市场份额、优势等）",
         },
     },
+    "20261224": {
+        "pressure": {
+            "definition": "压力；压迫；施压",
+            "definition_en": "the force or influence that pushes someone or something to act",
+            "example": "The pressure on the launch team was intense. 发射团队承受的压力很大。",
+        },
+    },
     "20261210": {
         "on the face of": {
             "term": "on the face of it",
@@ -4704,6 +4711,12 @@ LAYOUT_TRANSLATION_PARAGRAPHS: dict[str, set[int]] = {
 "20261217": set(range(1, 100)),
 "20261218": set(range(1, 100)),
 "20261219": set(range(1, 100)),
+"20261221": set(range(1, 100)),
+"20261222": set(range(1, 100)),
+"20261223": set(range(1, 100)),
+"20261224": set(range(1, 100)),
+"20261225": set(range(1, 100)),
+"20261226": set(range(1, 100)),
 }
 
 # Some handouts combine two articles and restart Para. numbering in the
